@@ -1,6 +1,7 @@
 export default function Home() {
   const tools = [
     ["/nutricion/calculadora-de-calorias/", "Calculadora de calorías", "Cuánto comer para bajar, mantener o subir de peso."],
+    ["/nutricion/calculadora-deficit-calorico/", "Calculadora de déficit calórico", "Cuánto tardás en llegar a tu peso meta."],
     ["/nutricion/calculadora-de-imc/", "Calculadora de IMC", "Tu índice de masa corporal y tu peso saludable."],
     ["/fuerza/calculadora-1rm/", "Calculadora de 1RM", "Tu repetición máxima y cuánto cargar en cada serie."],
   ];
