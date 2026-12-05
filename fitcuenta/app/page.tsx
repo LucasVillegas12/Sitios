@@ -1,0 +1,14 @@
+export default function Home() {
+  const tools = [
+    ["/nutricion/calculadora-de-calorias/", "Calculadora de calorías", "Cuánto comer para bajar, mantener o subir de peso."],
+    ["/nutricion/calculadora-de-imc/", "Calculadora de IMC", "Tu índice de masa corporal y tu peso saludable."],
+    ["/fuerza/calculadora-1rm/", "Calculadora de 1RM", "Tu repetición máxima y cuánto cargar en cada serie."],
+  ];
+  return (
+    <section className="band"><div className="wrap">
+      <h1>Calculadoras para entrenar y comer mejor</h1>
+      <p className="lede">Gratis, rápidas y con la fórmula explicada.</p>
+      <div className="tiles">{tools.map(([href, t, d]) => <a className="tile" key={href} href={href}><strong>{t}</strong><span>{d}</span></a>)}</div>
+    </div></section>
+  );
+}
