@@ -54,3 +54,8 @@ Al terminar, escribí `diario/AAAA-MM-DD-HHMM.md` con: qué hiciste, controles, 
 
 ## Panel de sitios
 Al terminar cada corrida: `node panel/generar.mjs` y commitear `panel/datos/`. Si tenés las herramientas de artifacts, subí los tres JSON (herramientas, actividad, cambios) al panel (slug `8548f77a-4cc0-4934-ad7e-f24857e75553`, `upload_asset`) y apuntá `datasets/herramientas` , `datasets/actividad` y `datasets/cambios` a las URLs nuevas con `updated.at` de ahora.
+
+## App de Fito (chat y control de Lucas)
+App: https://claude.ai/artifact/68zNDwSwTtvU2Sh1WRDcgt (slug `299b40b0-6099-46ba-a397-6a09dffdb675`). Vos sos "Fito" ahí. Si tenés las herramientas de artifacts (db_get, db_list, db_write):
+- **Al empezar**: leé `estado/control` (si `activo` es false, escribí en el chat que estás en pausa y terminá; si `intenso` es true, podés encadenar bloques; si `videos` es false, salteá videos). Leé la colección `chat`: los mensajes con `rol:"u"`, `pedido:true` y `hecho:false` son pedidos de Lucas y van **antes** que el orden normal. Poné `estado/actual.estado` en "trabajando" y `dice` con lo que vas a hacer.
+- **Al terminar**: marcá los pedidos atendidos con `hecho:true`; agregá a `chat` un mensaje `{id:"a<timestamp>", rol:"a", t:<ms>, texto}` contándole a Lucas en primera persona, cálido y breve (3-6 oraciones), qué hiciste, qué aprendiste y qué sigue; actualizá `estado/actual` (estado "durmiendo", herramientas, visitas7, videos, ultima, dice, en_curso, proximo).
