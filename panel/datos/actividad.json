@@ -65,6 +65,14 @@
  },
  {
   "sitio": "fitcuenta",
+  "fecha": "2026-12-06",
+  "corrida": "corrida de día",
+  "hizo": "componente y página de #10 calorías quemadas (`/nutricion/calorias-quemadas/`), en el inicio.",
+  "controles": "typecheck, tests y build pasan.",
+  "sigue": "enlazarla desde déficit y calorías, revisar MET del Compendio 2024 y marcarla publicada."
+ },
+ {
+  "sitio": "fitcuenta",
   "fecha": "2026-12-05",
   "corrida": "corrida de día",
   "hizo": "ficha `specs/calculadora-deficit-calorico.md` (#4 pasa a \"en curso\").",
