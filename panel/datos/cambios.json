@@ -2,6 +2,12 @@
  {
   "sitio": "fitcuenta",
   "fecha": "2026-12-06",
+  "momento": "2026-12-06T07:09:23+00:00",
+  "mensaje": "FitCuenta: calculadora de proteínas por día"
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-06",
   "momento": "2026-12-06T06:09:38+00:00",
   "mensaje": "FitCuenta: calculadora de macros"
  },

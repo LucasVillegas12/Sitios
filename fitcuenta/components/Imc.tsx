@@ -66,7 +66,7 @@ export default function Imc() {
           <p>El índice de masa corporal es el peso dividido por la altura al cuadrado, con la altura en metros. Es el indicador que usa la Organización Mundial de la Salud para clasificar el peso en adultos.</p>
           <p className="formula">IMC = peso (kg) ÷ altura (m)²</p>
           <p>Ejemplo: 78 kg y 1,75 m dan 78 ÷ 3,06 = 25,5, en el límite del sobrepeso.</p>
-          <p>Si querés bajar hasta un peso saludable, la <a href="/nutricion/calculadora-deficit-calorico/">calculadora de déficit calórico</a> te dice cuánto comer y cuánto vas a tardar.</p>
+          <p>Si querés bajar hasta un peso saludable, la <a href="/nutricion/calculadora-deficit-calorico/">calculadora de déficit calórico</a> te dice cuánto comer y cuánto vas a tardar. Para comparar con otras fórmulas, probá la <a href="/nutricion/calculadora-peso-ideal/">calculadora de peso ideal</a>.</p>
           <p className="note">El IMC no distingue músculo de grasa. Una persona musculosa puede dar sobrepeso sin tener exceso de grasa. Tomalo como una referencia y consultá a un profesional para una evaluación completa.</p>
         </div>
       </section>

@@ -86,7 +86,7 @@ export default function Deficit() {
           <h2>Cómo se calcula</h2>
           <p>Se usa la regla clásica de que bajar 1 kg de peso equivale a un déficit de unas {fmt(KCAL_PER_KG)} kcal (Wishnofsky, American Journal of Clinical Nutrition, 1958).</p>
           <p className="formula">días = kg a bajar × 7700 ÷ déficit diario</p>
-          <p>Tu mantenimiento sale de la ecuación de Mifflin-St Jeor por tu nivel de actividad, igual que en la <a href="/nutricion/calculadora-de-calorias/">calculadora de calorías</a>. Lo que comés por día es ese mantenimiento menos el déficit. Para repartirlo en proteína, grasa y carbohidratos, usá la <a href="/nutricion/calculadora-de-macros/">calculadora de macros</a>.</p>
+          <p>Tu mantenimiento sale de la ecuación de Mifflin-St Jeor por tu nivel de actividad, igual que en la <a href="/nutricion/calculadora-de-calorias/">calculadora de calorías</a>. Lo que comés por día es ese mantenimiento menos el déficit. Para repartirlo en proteína, grasa y carbohidratos, usá la <a href="/nutricion/calculadora-de-macros/">calculadora de macros</a>. Si no sabés qué peso meta poner, mirá la <a href="/nutricion/calculadora-peso-ideal/">calculadora de peso ideal</a>.</p>
           <p className="note">Es una estimación mínima: al bajar de peso el gasto también baja y la pérdida se frena (Hall y colaboradores, The Lancet, 2011). No reemplaza la consulta con un profesional, sobre todo en el embarazo, con enfermedades o antes de los 18 años.</p>
         </div>
       </section>

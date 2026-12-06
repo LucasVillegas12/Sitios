@@ -11,7 +11,7 @@ Orden = prioridad (según Google Trends del 5 dic 2026 y encaje con el sitio).
 | 4 | Calculadora de déficit calórico (cuánto tardo en bajar X kg) | nutricion | publicada |
 | 5 | Calculadora de macros | nutricion | publicada |
 | 6 | Calculadora de proteínas por día | nutricion | publicada |
-| 7 | Calculadora de peso ideal | nutricion | pendiente |
+| 7 | Calculadora de peso ideal | nutricion | publicada |
 | 8 | Calculadora de porcentaje de grasa corporal (método US Navy) | nutricion | pendiente |
 | 9 | Calculadora de agua por día | nutricion | pendiente |
 | 10 | Calorías quemadas por actividad (MET) | nutricion | pendiente |
