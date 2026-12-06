@@ -2,3 +2,7 @@ node_modules/
 .next/
 out/
 *.tsbuildinfo
+
+node_modules/
+.fito.lock
+.fito-vigia.log
