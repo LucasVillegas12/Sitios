@@ -15,6 +15,20 @@ Sos el agente que hace crecer FitCuenta (hoy en https://fitcuenta.pages.dev; la 
 4. Si no, tomá la primera "pendiente" del backlog y marcala "en curso".
 5. Si no queda nada pendiente, investigá 5 herramientas nuevas con demanda real en español y agregalas al backlog con su puntuación.
 
+### Plan v2 (se suma al orden de arriba; un solo bloque por corrida igual)
+Elegí el bloque según `../investigacion/estado.md` (creálo si no existe). Prioridad:
+a. **Investigación profunda pendiente** (lo más importante, hacelo antes que todo lo nuevo):
+   - `../investigacion/metodo-sitio-ganador.md`: cómo se analiza un sitio que gana visitas (palabras clave y volumen, intención, competencia débil en español, qué tienen los sitios de herramientas con más tráfico, monetización por tema, estacionalidad). Con fuentes. Termina en un ranking de 10 temas con puntaje y porqué.
+   - `../investigacion/metodo-videos.md`: qué hace que un video corto en TikTok, Reels y Shorts se vea hasta el final y se comparta (gancho de 2 s, duración, cortes, subtítulos, voz, música, títulos, hashtags, horarios, frecuencia). Con fuentes y ejemplos reales. Incluye si conviene tener cuentas separadas por temática y cuáles.
+   - `../investigacion/plan-produccion-videos.md`: formatos, plantillas de guion, estilo visual, armado automático (guion, voz, Remotion, subtítulos, portada) y control de calidad.
+   Cada documento puede llevar varias corridas; anotá el avance en `estado.md`.
+b. **Medir** (una vez por día): visitas y Search Console si hay acceso; guardá en `datos/`.
+c. **Mejorar una página publicada** (1 de cada 3 corridas): la de más impresiones con pocos clics o posición 8-20. Anotá el cambio y medilo a los 14 días.
+d. **Guías**: 1 o 2 por herramienta, enlazadas a ella, con fuentes y sin relleno.
+e. **Sitio nuevo**: el agente elige el primero del ranking, lo anota con el porqué y lo crea en su carpeta `../<sitio>/` con su propio AGENTE.md y backlog. Máximo un sitio nuevo cada 2 semanas.
+f. **Videos**: según el plan de producción, en `../videos/<cuenta>/`. Publicar en Instagram, TikTok y YouTube solo cuando existan las credenciales (ver `estado.md`); si no, dejarlos listos y anotarlo. Máximo 1 video por día por cuenta. No crear cuentas: las crea Lucas.
+Dominio: proponé comprarlo solo cuando un sitio supere ~1.000 visitas/mes durante 2 meses.
+
 ## Cómo construir una herramienta
 1. Ficha en `specs/<slug>.md`: búsqueda principal, competidores y sus huecos (al menos 2 ventajas nuestras), fórmulas con fuente primaria, entradas con rangos, casos de prueba calculados a mano (mínimo 10), límites.
 2. Fórmulas puras en `lib/formulas.ts` (o un archivo nuevo en `lib/`) y tests en `lib/*.test.ts` con los casos de la ficha y propiedades lógicas.
