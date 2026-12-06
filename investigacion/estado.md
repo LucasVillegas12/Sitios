@@ -1,7 +1,7 @@
-# Estado de la investigación y de las cuentas
+﻿# Estado de la investigación y de las cuentas
 
 ## Investigación
-- metodo-sitio-ganador.md: pendiente
+- metodo-sitio-ganador.md: v1 hecha (2026-12-06). Falta validar volúmenes con Keyword Planner. Elegido: sueldos y plata en Argentina
 - metodo-videos.md: pendiente
 - plan-produccion-videos.md: pendiente
 
@@ -10,3 +10,4 @@
 
 ## Credenciales de publicación
 - Instagram, TikTok, YouTube: sin conectar.
+
