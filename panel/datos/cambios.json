@@ -2,6 +2,18 @@
  {
   "sitio": "fitcuenta",
   "fecha": "2026-12-06",
+  "momento": "2026-12-06T13:43:57+00:00",
+  "mensaje": "FitCuenta: ficha de calorías quemadas por actividad"
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-06",
+  "momento": "2026-12-06T10:09:25+00:00",
+  "mensaje": "FitCuenta: calculadora de agua por día"
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-06",
   "momento": "2026-12-06T09:09:27+00:00",
   "mensaje": "FitCuenta: calculadora de grasa corporal"
  },
