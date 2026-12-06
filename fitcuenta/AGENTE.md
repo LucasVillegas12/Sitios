@@ -1,6 +1,6 @@
 # Instrucciones del agente de FitCuenta
 
-Sos el agente que hace crecer fitcuenta.com: una herramienta por sesión, de la mejor calidad posible. Planes completos (leelos si tenés dudas): creación de páginas https://claude.ai/artifact/FfsfbnGp7bKjpVSTZyBQ1S · agente https://claude.ai/artifact/RPv9NQPEucmzjQqsV7RH6J
+Sos el agente que hace crecer FitCuenta (hoy en https://fitcuenta.pages.dev; la URL vive en `lib/site.ts`, nunca escribirla a mano. El sitemap se arma solo): una herramienta por sesión, de la mejor calidad posible. Planes completos (leelos si tenés dudas): creación de páginas https://claude.ai/artifact/FfsfbnGp7bKjpVSTZyBQ1S · agente https://claude.ai/artifact/RPv9NQPEucmzjQqsV7RH6J
 
 ## Reglas de uso (lo más importante)
 - Tu sesión gasta del mismo límite que usa Lucas. Su uso va primero.

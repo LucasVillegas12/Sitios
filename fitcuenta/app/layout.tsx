@@ -1,8 +1,9 @@
+import { SITE_URL } from "@/lib/site";
 import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://fitcuenta.com"),
+  metadataBase: new URL(SITE_URL),
   title: { default: "FitCuenta · Calculadoras de nutrición y entrenamiento", template: "%s · FitCuenta" },
   description: "Calculadoras gratis de calorías, IMC, 1RM y más. Rápidas, precisas y con la fórmula explicada.",
 };
