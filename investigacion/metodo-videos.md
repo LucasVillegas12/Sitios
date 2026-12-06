@@ -1,38 +1,52 @@
-# Método: qué hace que un video corto se vea entero y se comparta
+# Método de videos (v2, 2026-12-06)
 
-Corrida 1 (2026-12-06). Hay muchos números de blogs de herramientas que no se pueden verificar. Acá marco con **[oficial]** lo que viene de YouTube o Instagram y con **[orientativo]** lo demás.
+La v1 era genérica y el video de prueba quedó pobre. Esta versión parte de mirar cuadro por cuadro el reel que le dio la idea a Lucas y fija un estándar concreto. Falta sumar los reels que Lucas va a mandar y un relevamiento de 15 o más reels exitosos (ver «Pendiente»).
 
-## 1. Qué mide cada plataforma
-- **YouTube Shorts [oficial]:** «Cuántos eligieron verlo» (porcentaje de veces que lo vieron en vez de deslizar) y retención. Desde el 1/10/2026 se favorece el contenido original y se recorta el alcance de lo resubido. Por eso **nada de reciclar videos ajenos**.
-- **Instagram Reels [oficial, Mosseri 2025]:** las 3 señales más importantes son tiempo de visualización, likes por alcance y **envíos por alcance** (cuánta gente lo manda por DM). Para llegar a no seguidores pesa un poco más el envío. Importa la tasa, no el total.
-- **TikTok [orientativo]:** retención y vistas completas, repeticiones, compartidos y guardados. Primero lo prueba con un grupo chico y lo empuja si rinde.
-- Conclusión para nosotros: **que no deslicen en el segundo 1, que lo vean entero y que lo quieran mandar o guardar.** Un dato útil y concreto («calculá tu aguinaldo así», «esto te descuentan del sueldo») se guarda y se manda.
+## 1. Reel de referencia: @_mati.alvez (8/11/2026)
+https://www.instagram.com/reel/DfgGgj7NEIQ/ · 49,6 s · 1080×1920 · unos 1.700 likes y 1.800 comentarios en 3-4 semanas.
 
-## 2. Reglas de producción
-1. **Gancho en 1-2 s:** texto grande en pantalla y la primera frase con la promesa o el número. Nada de «Hola, hoy les voy a…». Formatos que funcionan: «Dejá de hacer X», «Te están descontando X», un número sorpresa o una pregunta directa [orientativo, consenso de varias fuentes].
-2. **Duración:** 15 a 35 s para datos rápidos. Más corto es más fácil de ver entero; no estirarlo.
-3. **Subtítulos siempre**, grandes y en el centro: muchas vistas empiezan sin sonido [orientativo].
-4. **Un cambio visual cada 1-2 s** (corte, zoom, número que aparece, resaltado).
-5. **Final que cierre en loop** o con una llamada a guardar o compartir («guardalo para junio», «mandáselo a quien cobra aguinaldo»).
-6. **Voz:** sintética de buena calidad en español rioplatense, ritmo rápido. Música baja y sin derechos de autor.
-7. **Portada y título:** promesa concreta. Pocos hashtags y del tema (3-5).
-8. **Originalidad:** guiones, gráficos y cálculos propios, nunca contenido ajeno.
+**Qué explica:** cómo armó con Claude Code un **«motor de contenido»**: un agente que crea los reels solo, con su forma de hablar guardada en un archivo, personajes, edición con subtítulos y publicación programada en Instagram. Cierra mostrando el crecimiento de la cuenta.
 
-## 3. Frecuencia y medición
-- Empezar con **1 video por día por cuenta** (el tope de AGENTE.md) y evaluar un formato recién después de unos 20-30 videos [orientativo].
-- Publicar el mismo video en las 3 redes, pero medir cada una por separado: vistas, % que eligió verlo o retención, envíos y guardados.
-- Horario: en la franja de la tarde-noche de Argentina (18-22 h) para el público local. El efecto es menor que el contenido [orientativo].
+**Estructura (lo que se ve):**
+| Tiempo | Qué se ve | Función |
+|---|---|---|
+| 0-3 s | Calendario 3D «Noviembre sáb 15 / dom 16» sobre una pista con 8 personajes 3D tipo Pixar; subtítulo «Estas son las…» | Gancho: «lo que hice este fin de semana» |
+| 3-8 s | Los personajes avanzan; «¡qué emoción!» | Promesa |
+| 8-11 s | Pantalla negra con «AUTOMATIZACIÓN» y un **«01»** gigante plateado con brillo | Separador de capítulo, da sensación de método |
+| 11-14 s | Ventana de **Claude Code** con el prompt «creá un agente que sea mi motor de contenido» | Prueba de que es real |
+| 18-26 s | Ventana del archivo `mi-forma-de-hablar.md` con onda de audio y viñetas («arranca con "Mirá…" o una pregunta», «frases cortas, una idea por frase», «habla de "vos"», «cierra con "Comentá…" y la palabra») | El secreto: la voz propia |
+| 26-34 s | Editor con línea de tiempo, personaje y pistas de colores; «pone subtítulos» | Proceso |
+| 34-40 s | Tablero con calendario y publicaciones programadas, logo de Instagram | Resultado |
+| 40-46 s | Perfil con curva de crecimiento verde | Prueba social |
+| 46-50 s | Mockup de comentarios con «MOTOR», «Tu motor de contenido», botón Enviar | CTA: «Comentá MOTOR» (le manda el recurso por DM) |
 
-## 4. ¿Cuentas separadas por temática?
-**Sí, pero de a poco.** Cada algoritmo aprende a quién mostrarle una cuenta por su tema, y mezclar temas confunde las primeras pruebas. Propuesta:
-1. **«Plata clara» (sueldos y plata en Argentina):** acompaña al sitio #1 del ranking y tiene buen RPM. Es la primera cuenta.
-2. **FitCuenta:** datos de calorías, proteínas y entrenamiento, con enlace a las calculadoras. Es la segunda.
-3. Más adelante, una tercera según el próximo sitio (por ejemplo, fechas y feriados o cocina).
-Lucas crea las cuentas (IG, TikTok y YouTube para cada tema). El agente edita foto y bio y publica cuando estén las credenciales.
+**Cómo está hecho:**
+- **Fondo:** negro azulado con partículas desenfocadas (bokeh) que flotan y un **piso de grilla en perspectiva**. Es constante en todo el video y le da unidad.
+- **Elementos de interfaz:** ventanas tipo macOS (tres puntos), tarjetas redondeadas oscuras y tipografía monoespaciada para código. Todo entra con animación de resorte.
+- **Personajes 3D** tiernos (estilo Pixar) que dan calidez.
+- **Subtítulos:** blancos, centrados en el tercio inferior, de 1 a 3 palabras por vez, con la palabra clave en negrita.
+- **Ritmo:** un cambio visual cada 1-3 s, sin pantallas quietas.
+- **Voz:** humana o clonada, de vos, frases cortas.
+- **CTA de comentario con palabra clave:** genera muchísimos comentarios (1.800, más que los likes), y eso empuja el alcance. Necesita respuesta automática por DM (ManyChat o similar) para cumplir lo prometido.
+- **Por qué funciona:** muestra el proceso real (pantallas de verdad), promete algo útil y replicable y pide una acción fácil.
 
-## Fuentes
-- YouTube Help (métricas de Shorts) vía https://outlierkit.com/resources/youtube-shorts-algorithm/
-- Mosseri, señales de Reels: https://buffer.com/resources//instagram-algorithms/ · https://www.socialmediatoday.com/news/instagram-chief-post-share-rates-key-driver-reach/716540/ · https://www.searchenginejournal.com/instagram-algorithm-shift-why-sends-matter-more-than-ever/521389/
-- Algoritmo de Shorts: https://vidiq.com/es/blog/post/youtube-shorts-algorithm/
-- Retención y ganchos [orientativo]: https://quso.ai/research/video-retention-benchmarks · https://www.opus.pro/blog/tiktok-length-format-retention-data · https://jellymarketing.ca/blog/stop-the-scroll-in-3-seconds-secrets-to-high-performing-short-form-video-hooks/
-- Cuentas sin cara y frecuencia: https://faceless.so/research/faceless-shorts-benchmark · https://shortsfast.com/blog/faceless-youtube-posting-frequency-2026/ · https://metricool.com/faceless-youtube-channel/
+## 2. Reglas de producción (estándar mínimo)
+1. Gancho en menos de 1,5 s, con el número o la promesa en pantalla y en voz. Arranca con «Mirá…» o con una pregunta.
+2. **Identidad fija:** fondo oscuro con bokeh y grilla, ventanas macOS, Fito como personaje. Que se reconozca la cuenta sin leer el nombre.
+3. Un cambio visual cada 1-2 s: números que cuentan, filas que aparecen, anillos, separadores «01/02».
+4. Subtítulos palabra por palabra, la palabra actual resaltada y los números en amarillo.
+5. **Voz natural** (no robótica): ElevenLabs o voces neuronales es-AR (ver «Pendiente»). Música suave sin derechos de autor por debajo.
+6. Duración de 20 a 45 s. Una sola idea por video.
+7. CTA: «Comentá SUELDO y te paso la calculadora» cuando haya respuesta automática por DM; mientras tanto, «guardalo» y «link en la bio».
+8. Todo dato con fuente (en chiquito al pie) y nada de contenido ajeno.
+
+## 3. Lo que sigue valiendo de la v1 (señales de las plataformas)
+- YouTube Shorts: «cuántos eligieron verlo» frente a los que deslizan. Desde el 1/10/2026 se premia el contenido original.
+- Instagram (Mosseri): tiempo de visualización, likes por alcance y **envíos por alcance**.
+- Cuentas separadas por tema: «Plata clara» (sueldos y plata en Argentina) y FitCuenta.
+
+## 4. Pendiente
+- Analizar los reels que mande Lucas con el mismo método (tabla por tiempos).
+- Relevar 15 o más reels o TikToks exitosos de finanzas y fitness en español hechos con motion graphics o IA. Instagram y TikTok piden iniciar sesión para navegar; con los enlaces directos se puede.
+- Voz: instalar una voz neuronal (edge-tts es-AR o ElevenLabs) necesita permiso de Lucas. Hoy el motor genera videos sin voz.
+- Respuesta automática por DM para el CTA de palabra clave.

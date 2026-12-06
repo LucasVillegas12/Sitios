@@ -1,11 +1,14 @@
 {
-  "gancho": "¿Cobrás $1.000.000 en bruto?",
-  "escenas": [
-    {"texto": "Te descuentan 11% de jubilación", "numero": "-$110.000", "segundos": 3},
-    {"texto": "3% para PAMI", "numero": "-$30.000", "segundos": 2},
-    {"texto": "y 3% de obra social", "numero": "-$30.000", "segundos": 2},
-    {"texto": "Te quedan en mano", "numero": "$830.000", "segundos": 3}
-  ],
-  "cierre": "Guardalo y calculá el tuyo",
-  "fuente": "Aportes del empleado: Ley 24.241, Ley 19.032 y Ley 23.660. Sin Ganancias."
+  "cuenta": "Plata clara",
+  "duracion": 21,
+  "frases": [
+    {"de": 0.1, "a": 2.4, "texto": "Mirá: de $1.000.000 te llegan $830.000"},
+    {"de": 2.4, "a": 4.4, "texto": "Abrí tu recibo y fijate esto"},
+    {"de": 4.6, "a": 6.6, "texto": "11% se va a jubilación"},
+    {"de": 6.8, "a": 8.2, "texto": "3% a PAMI"},
+    {"de": 8.3, "a": 11, "texto": "y 3% a tu obra social"},
+    {"de": 11.1, "a": 14.4, "texto": "o sea, 17% de tu sueldo en aportes"},
+    {"de": 14.5, "a": 17.4, "texto": "y el aguinaldo también lo paga"},
+    {"de": 17.5, "a": 20.8, "texto": "Guardalo y calculá el tuyo en el link"}
+  ]
 }
