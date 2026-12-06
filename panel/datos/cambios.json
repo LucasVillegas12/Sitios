@@ -2,6 +2,12 @@
  {
   "sitio": "fitcuenta",
   "fecha": "2026-12-06",
+  "momento": "2026-12-06T09:09:27+00:00",
+  "mensaje": "FitCuenta: calculadora de grasa corporal"
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-06",
   "momento": "2026-12-06T08:09:25+00:00",
   "mensaje": "FitCuenta: calculadora de peso ideal"
  },

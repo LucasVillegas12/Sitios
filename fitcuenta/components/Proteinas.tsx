@@ -60,7 +60,7 @@ export default function Proteinas() {
           <h2>Cómo se calcula</h2>
           <p className="formula">proteína por día = peso × g/kg · por comida = total ÷ comidas</p>
           <p>Para adultos sedentarios la recomendación mínima es 0,8 g/kg (Institute of Medicine, Dietary Reference Intakes, 2005). Si hacés ejercicio, la Sociedad Internacional de Nutrición Deportiva sugiere 1,4 a 2,0 g/kg (Jäger y colaboradores, 2017). Con entrenamiento de fuerza, un metaanálisis encontró que la ganancia muscular deja de mejorar cerca de 1,6 g/kg, con margen hasta 2,2 g/kg (Morton y colaboradores, 2018). Desde los 65 años, el grupo PROT-AGE recomienda 1,0 a 1,2 g/kg, y 1,2 a 1,5 g/kg si sos activo (Bauer y colaboradores, 2013).</p>
-          <p>Para repartir el resto de tu dieta, usá la <a href="/nutricion/calculadora-de-macros/">calculadora de macros</a> o la <a href="/nutricion/calculadora-de-calorias/">calculadora de calorías</a>.</p>
+          <p>Para repartir el resto de tu dieta, usá la <a href="/nutricion/calculadora-de-macros/">calculadora de macros</a> o la <a href="/nutricion/calculadora-de-calorias/">calculadora de calorías</a>. Y para hidratarte bien, la <a href="/nutricion/calculadora-de-agua/">calculadora de agua</a>.</p>
           <p className="note">Es una guía general. No reemplaza la consulta con un profesional, sobre todo con enfermedad renal, en el embarazo o la lactancia, o antes de los 18 años. Si tenés mucho sobrepeso, calcular con el peso total da de más.</p>
         </div>
       </section>
