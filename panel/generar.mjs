@@ -32,8 +32,8 @@ for (const sitio of readdirSync(raiz)) {
 }
 const cambios = [];
 for (const sitio of [...new Set(herramientas.map((h) => h.sitio))]) {
-  const log = execSync(`git log --date=short --pretty=format:%ad%x09%s -- ${sitio}`, { cwd: raiz, encoding: "utf8" });
-  for (const l of log.split("\n").filter(Boolean)) { const [fecha, ...m] = l.split("\t"); cambios.push({ sitio, fecha, mensaje: m.join("\t") }); }
+  const log = execSync(`git log --date=short --pretty=format:%ad%x09%aI%x09%s -- ${sitio}`, { cwd: raiz, encoding: "utf8" });
+  for (const l of log.split("\n").filter(Boolean)) { const [fecha, momento, ...m] = l.split("\t"); cambios.push({ sitio, fecha, momento, mensaje: m.join("\t") }); }
 }
 actividad.sort((a, b) => (a.fecha < b.fecha ? 1 : a.fecha > b.fecha ? -1 : 0));
 const out = join(raiz, "panel", "datos");

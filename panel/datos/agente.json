@@ -1,0 +1,4 @@
+[
+ {"tarea": "FitCuenta · Noche", "sitio": "fitcuenta", "activa": true, "horario": "Cada hora de 2:07 a 7:07", "horas": "2:07,3:07,4:07,5:07,6:07,7:07", "tipo": "Bloque completo", "aviso": "Mail al terminar"},
+ {"tarea": "FitCuenta · Día", "sitio": "fitcuenta", "activa": true, "horario": "10:43, 15:43 y 19:43", "horas": "10:43,15:43,19:43", "tipo": "Una etapa (más liviana)", "aviso": "Mail al terminar"}
+]
