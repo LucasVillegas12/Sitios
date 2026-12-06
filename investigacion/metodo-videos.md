@@ -36,11 +36,11 @@ Estándar sacado de 3 reels de referencia hechos con Claude que mandó Lucas, mi
 | Ritmo | 3 s por plano | 2 s | 1-2 s (filas, stickers, contadores) | 1-2 s |
 | Sonido | Mudo | Mudo | Voz es-AR (Tomás), música propia, whoosh, pop y stamp | Voz, música y efectos |
 | CTA | «Guardalo» | «Link en la bio» | «Comentá SUELDO» con caja de comentario animada | Comentá X |
-| Brecha que queda | | | Fito es 2D con sombreado (no un 3D real), la música es sintetizada y simple, y no hay escenas 3D con cámara (R2) | |
+| Brecha que queda | | | La música es sintetizada y simple y no hay escenas 3D con cámara (R2). Se sacó la mascota por pedido de Lucas | |
 
 ## 3. Próximas mejoras del motor (en orden)
 1. **Escenas 3D reales** con `@remotion/three` (React Three Fiber): cámara que viaja, luces y bloom, para videos tipo R2.
-2. **Fito 3D**: modelo glTF simple (cabeza, ojos y antena) animado en three.js.
+2. ~~Fito 3D~~: descartado. Lucas no quiere mascota en los videos (6/12/2026).
 3. **Música:** banco de pistas libres de derechos (YouTube Audio Library o Pixabay Music, con licencia anotada) en lugar de la sintetizada.
 4. **Desenfoque de movimiento** real con `@remotion/motion-blur` en los whips.
 5. **Respuesta automática por DM** para el CTA de palabra clave (ManyChat) cuando existan las cuentas.

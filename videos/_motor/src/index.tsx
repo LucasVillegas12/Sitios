@@ -1,6 +1,6 @@
 import React from 'react';
 import {registerRoot, Composition, AbsoluteFill, Sequence, Audio, staticFile, useCurrentFrame, interpolate, Easing} from 'remotion';
-import {Papel, Camara, Encabezado, Titulo, Sticker, Tarjeta3D, Marcador, Fito, Progreso, SFX, F, P, fmt, s2f, FPS} from './lib';
+import {Papel, Camara, Encabezado, Titulo, Sticker, Tarjeta3D, Marcador, Progreso, SFX, F, P, fmt, s2f, FPS} from './lib';
 
 /* Reel: sueldo neto (Plata clara). Escenas con tiempos en segundos. */
 import voz from './voz.json';
@@ -12,11 +12,25 @@ for (const id of ORDEN) { const d = (voz as Record<string, {dur: number}>)[id].d
 const DUR = _t;
 const at = (id: string, t: number) => E[id].de + t;
 const V = (id: string) => (voz as Record<string, {texto: string}>)[id].texto;
-const Esc: React.FC<{e: Esc; children: React.ReactNode; whip?: boolean}> = ({e, children, whip = true}) => (
-  <Sequence from={s2f(e.de)} durationInFrames={s2f(e.a - e.de)}>
-    <Camara dur={s2f(e.a - e.de)} whip={whip}>{children}</Camara>
-  </Sequence>
-);
+const Numeral: React.FC<{n: number}> = ({n}) => {
+  const f = useCurrentFrame();
+  const a = interpolate(f, [4, 16], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  return (
+    <div style={{position: 'absolute', right: 60, bottom: 150, textAlign: 'right', opacity: a, transform: `translateY(${(1 - a) * 80}px)`}}>
+      <div style={{fontFamily: F.titulo, fontSize: 520, lineHeight: 0.8, color: 'transparent', WebkitTextStroke: `4px ${P.tinta}`, opacity: 0.16}}>{String(n).padStart(2, '0')}</div>
+      <div style={{fontFamily: F.mono, fontSize: 28, color: P.mut, marginTop: 10}}>{String(n).padStart(2, '0')} / 07 · plata clara</div>
+    </div>
+  );
+};
+let _n = 0;
+const Esc: React.FC<{e: Esc; children: React.ReactNode; whip?: boolean}> = ({e, children, whip = true}) => {
+  const n = ORDEN.findIndex((id) => E[id] === e) + 1;
+  return (
+    <Sequence from={s2f(e.de)} durationInFrames={s2f(e.a - e.de)}>
+      <Camara dur={s2f(e.a - e.de)} whip={whip}><Numeral n={n} />{children}</Camara>
+    </Sequence>
+  );
+};
 const len = (e: Esc) => s2f(e.a - e.de);
 
 const Fila: React.FC<{n: string; p: string; m: string; d: number}> = ({n, p, m, d}) => {
@@ -108,7 +122,6 @@ export const SueldoNeto: React.FC = () => {
         <Titulo texto="830 mil" d={s2f(2.3)} size={300} top={520} color={P.rojo} />
         <Sticker texto="¿y el resto?" x={470} y={880} rot={7} d={s2f(4.3)} fondo={P.tinta} />
         <Billete x={70} y={1060} rot={-6} d={0} tachado />
-        <Fito gesto="senala" />
       </Esc>
       {/* RECIBO */}
       <Esc e={E.recibo}>
@@ -119,7 +132,6 @@ export const SueldoNeto: React.FC = () => {
           <div style={{height: 380, marginTop: 20, background: 'repeating-linear-gradient(#fff 0 44px, #f1ece3 44px 48px)'}} />
         </Tarjeta3D>
         <Sticker texto="paso 1" x={660} y={500} rot={8} d={20} fondo={P.azul} size={60} />
-        <Fito gesto="piensa" habla />
       </Esc>
       {/* DESCUENTOS */}
       <Esc e={E.descuentos}>
@@ -137,7 +149,6 @@ export const SueldoNeto: React.FC = () => {
         <Sticker texto="-11%" x={740} y={330} rot={10} d={s2f(1.8)} />
         <Sticker texto="-3%" x={60} y={1080} rot={-9} d={s2f(3.9)} fondo={P.azul} />
         <Sticker texto="-3%" x={330} y={1110} rot={6} d={s2f(4.9)} fondo={P.azul} />
-        <Fito gesto="senala" x={680} y={1300} size={460} />
       </Esc>
       {/* TOTAL */}
       <Esc e={E.total}>
@@ -145,20 +156,17 @@ export const SueldoNeto: React.FC = () => {
         <Titulo texto="17 se van" d={10} size={250} top={560} color={P.rojo} />
         <Sticker texto="en aportes" x={520} y={880} rot={-6} d={26} fondo={P.amarillo} color={P.tinta} />
         <Grilla100 d={14} />
-        <Fito gesto="saluda" />
       </Esc>
       {/* AGUINALDO */}
       <Esc e={E.aguinaldo}>
         <Encabezado kicker="// ojo con esto" frase={V('aguinaldo')} clave={['aguinaldo']} dur={len(E.aguinaldo)} />
         <Titulo texto="el mismo 17%" d={12} size={210} top={600} />
         <Sticker texto="junio y diciembre" x={110} y={1080} rot={-5} d={30} fondo={P.azul} size={60} />
-        <Fito gesto="piensa" />
       </Esc>
       {/* CALCULADORA */}
       <Esc e={E.calcu}>
         <Encabezado kicker="// hacelo con tu sueldo" frase={V('calcu')} clave={['bruto']} dur={len(E.calcu)} />
         <div style={{position: 'absolute', left: 90, top: 470, transform: 'rotate(-4deg)'}}><Telefono d={6} /></div>
-        <Fito gesto="senala" x={600} y={1180} size={480} />
       </Esc>
       {/* CTA */}
       <Esc e={E.cta}>
@@ -166,7 +174,6 @@ export const SueldoNeto: React.FC = () => {
         <Titulo texto="Comentá" d={8} size={230} top={640} />
         <Sticker texto="SUELDO" x={480} y={880} rot={-6} d={22} size={130} />
         <Comentario d={30} />
-        <Fito gesto="saluda" />
       </Esc>
       {/* SONIDO: whoosh en cada corte, pops en stickers, stamp en títulos */}
       {Object.values(E).slice(1).map((e, i) => <SFX key={i} tipo="whoosh" en={e.de - 0.12} vol={0.5} />)}

@@ -26,7 +26,11 @@ Al empezar: en estado/control pone iniciar:false y corriendo:true; en estado/act
 Antes de cada paso relee estado/control: si parar es true, commit y push a main, pone parar:false y corriendo:false, conta en el chat lo hecho y termina.
 Al terminar cada bloque: commit y push a main, mensaje en el chat, actualiza estado/datos. Al final: corriendo:false, estado:"durmiendo".
 "@
-  claude -p $prompt --dangerously-skip-permissions --output-format text *>> $log
+  # Corrida 1: todo menos videos (esfuerzo normal)
+  claude -p ($prompt + "`nEn esta corrida NO hagas videos: se hacen en una corrida aparte con esfuerzo alto.") --dangerously-skip-permissions --output-format text *>> $log
+  # Corrida 2: videos con esfuerzo alto, si no se pidio parar
+  $vid = "Sos Fito. En C:\Users\lucas\Proyectos\sitios hace git pull y, si estado/control del artifact $slug tiene videos:true y parar no es true, hace el bloque de VIDEOS siguiendo investigacion/plan-produccion-videos.md al nivel de videos/referencias (sin mascota, minimo 3 rondas de autoevaluacion contra la checklist). Respeta parar entre pasos. Al terminar: borrador en Reels de la app, novedad en la coleccion novedades, mensaje en el chat, commit y push a main, corriendo:false."
+  claude -p $vid --effort high --dangerously-skip-permissions --output-format text *>> $log
 } finally {
   Remove-Item $lock -Force -ErrorAction SilentlyContinue
   Log "Fito termino"

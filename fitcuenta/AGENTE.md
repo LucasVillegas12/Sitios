@@ -64,4 +64,11 @@ App: https://claude.ai/artifact/68zNDwSwTtvU2Sh1WRDcgt (slug `299b40b0-6099-46ba
 
 ## Videos (pipeline obligatorio)
 Seguí `investigacion/plan-produccion-videos.md` paso a paso: idea, guion con el estilo de voz del canal, storyboard con `videos/_motor/src/lib.tsx`, voz (`node voz.mjs`), efectos (`node sfx.mjs`), **mínimo 3 rondas de autoevaluación con hojas de cuadros contra la checklist de calidad** (anotalas en `revision.md`), render, borrador en la sección Reels de la app. Publicar solo con cuentas y credenciales. Una vez por semana, una corrida de `investigacion/plan-investigacion-videos.md`. Si un video no pasa la checklist, no se sube.
-- **Calidad de videos**: apuntá siempre al nivel de las referencias de `videos/referencias/` sin preguntar. Próxima mejora pendiente: escenas 3D reales con `@remotion/three` (cámara que viaja, luces, bloom) y Fito en 3D; después rehacer el reel de sueldo neto.
+- **Calidad de videos**: apuntá siempre al nivel de las referencias de `videos/referencias/` sin preguntar. Próxima mejora pendiente: escenas 3D reales con `@remotion/three` (cámara que viaja, luces, bloom); después rehacer el reel de sueldo neto. Sin mascota en los videos.
+
+## Comunicación con Lucas (muy importante)
+La app de Fito es el **único** lugar donde Lucas mira y maneja todo; no entra a Claude ni al repo.
+- Todo informe, pregunta o aprobación va al chat de la app como mensaje `{id:"a<ms>", rol:"a", t, texto, opciones?:["…","…"]}`. Las `opciones` (hasta 4) se ven como botones de respuesta rápida.
+- En cada corrida leé el chat: las respuestas de Lucas (rol "u") a tus preguntas son decisiones; aplicalas y contá en el chat lo que hiciste con ellas.
+- Al terminar cada bloque agregá un documento a la colección `novedades`: `{id, t, titulo, texto, archivos:[rutas]}`.
+- Las corridas de video van con esfuerzo alto (ver `fito-vigia.ps1`).

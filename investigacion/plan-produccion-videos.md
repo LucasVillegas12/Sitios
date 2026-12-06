@@ -2,6 +2,12 @@
 
 Fito hace los videos solo con este proceso. El motor está en `videos/_motor/` y el estándar en `metodo-videos.md`.
 
+## Reglas fijas
+- Siempre al nivel de `videos/referencias/` (no se pregunta).
+- Sin mascota en los videos.
+- Las corridas de video se hacen con **esfuerzo alto** (`claude -p --effort high`, ver `fito-vigia.ps1`).
+- Prioridad del motor: escenas 3D reales con cámara (`@remotion/three`), luces y bloom.
+
 ## Pipeline (por video)
 1. **Idea:** sale de un tema del ranking o de una herramienta publicada, con un dato concreto y verificable. Se anota en `videos/<cuenta>/<fecha-slug>/idea.md` (dato, fuente, por qué lo guardarían o lo mandarían).
 2. **Guion** (`guion.json`): `voz`, `rate` y `escenas: [{id, texto}]`, siguiendo el **estilo de voz del canal**:
@@ -9,7 +15,7 @@ Fito hace los videos solo con este proceso. El motor está en `videos/_motor/` y
    - frases cortas, una idea por escena, hablando de «vos», cifras dichas en palabras
    - 6 a 8 escenas y entre 20 y 40 s en total
    - cierre: «Comentá PALABRA y te paso …» (o «guardalo» mientras no haya DM automático)
-3. **Storyboard:** para cada escena, kicker, título grande, 1 o 2 stickers, una tarjeta o pieza (recibo, teléfono, grilla, billete), gesto de Fito y efecto de sonido. Se escribe como componente en `src/` usando `lib.tsx` (Papel, Camara, Encabezado, Titulo, Sticker, Tarjeta3D, Marcador, Fito, SFX).
+3. **Storyboard:** para cada escena, kicker, título grande, 1 o 2 stickers, una tarjeta o pieza (recibo, teléfono, grilla, billete) y efecto de sonido. Se escribe como componente en `src/` usando `lib.tsx` (Papel, Camara, Encabezado, Titulo, Sticker, Tarjeta3D, Marcador, SFX).
 4. **Voz:** `node voz.mjs <guion.json>` genera `public/voz/<id>.mp3` con edge-tts (es-AR-TomasNeural, +12 %) y `src/voz.json` con las duraciones. Las escenas duran lo que dura su voz.
 5. **Efectos y música:** `node sfx.mjs` (whoosh, pop, stamp, tick y música propia sin derechos). Whoosh en cada corte, pop en cada sticker y stamp en cada título.
 6. **Autoevaluación (mínimo 3 rondas):** renderizar cuadros con `npx remotion still … --frame=N --scale=0.25` cada ~3 s, armar una hoja de contacto, mirarla y pasar la **checklist**. Corregir y repetir. Anotar en `revision.md` qué se corrigió en cada ronda.
@@ -26,7 +32,7 @@ Fito hace los videos solo con este proceso. El motor está en `videos/_motor/` y
 - [ ] Cada cuadro tiene entre 3 y 6 elementos y ninguno se corta sin querer ni se pisa con otro.
 - [ ] Algo cambia o entra cada 1-2 s (revisar cuadros cada 1 s: ninguno igual a los de al lado salvo en contadores).
 - [ ] La cámara se mueve (zoom o paneo) y los cortes llevan transición.
-- [ ] Fito está presente, grande, y su gesto corresponde a la escena.
+- [ ] Sin mascota ni robot (pedido de Lucas): el protagonismo es de los gráficos, las escenas 3D y el texto.
 - [ ] Tipografía del sistema: kicker mono, frase serif y título condensado. Máximo 2 líneas de frase en pantalla.
 - [ ] Márgenes seguros: nada importante en el 8 % de arriba ni en el 20 % de abajo (salvo Fito y la fuente).
 
