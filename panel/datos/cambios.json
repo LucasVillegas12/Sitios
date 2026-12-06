@@ -2,6 +2,12 @@
  {
   "sitio": "fitcuenta",
   "fecha": "2026-12-06",
+  "momento": "2026-12-06T05:08:28+00:00",
+  "mensaje": "FitCuenta: enlazar déficit calórico desde calorías e IMC y publicarla"
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-06",
   "momento": "2026-12-06T00:56:07+00:00",
   "mensaje": "Panel: historial de cambios por sitio"
  },

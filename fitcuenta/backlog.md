@@ -9,7 +9,7 @@ Orden = prioridad (según Google Trends del 5 dic 2026 y encaje con el sitio).
 | 2 | Calculadora de IMC | nutricion | publicada |
 | 3 | Calculadora de 1RM | fuerza | publicada |
 | 4 | Calculadora de déficit calórico (cuánto tardo en bajar X kg) | nutricion | publicada |
-| 5 | Calculadora de macros | nutricion | pendiente |
+| 5 | Calculadora de macros | nutricion | publicada |
 | 6 | Calculadora de proteínas por día | nutricion | pendiente |
 | 7 | Calculadora de peso ideal | nutricion | pendiente |
 | 8 | Calculadora de porcentaje de grasa corporal (método US Navy) | nutricion | pendiente |

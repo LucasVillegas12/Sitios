@@ -9,6 +9,14 @@
  },
  {
   "sitio": "fitcuenta",
+  "fecha": "2026-12-06",
+  "corrida": "corrida de noche",
+  "hizo": "#5 calculadora de macros (ficha, lib/macros.ts con 12 tests, componente, página, inicio, enlaces desde calorías y déficit). Publicada.",
+  "controles": "npm ci, typecheck, 42 tests y build OK.",
+  "sigue": "#6 calculadora de proteínas por día."
+ },
+ {
+  "sitio": "fitcuenta",
   "fecha": "2026-12-05",
   "corrida": "corrida de día",
   "hizo": "ficha `specs/calculadora-deficit-calorico.md` (#4 pasa a \"en curso\").",
