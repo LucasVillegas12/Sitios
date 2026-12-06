@@ -2,6 +2,7 @@
 // Uso: node panel/generar.mjs  → escribe panel/datos/herramientas.json y actividad.json
 import { readdirSync, readFileSync, existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { join, dirname } from "node:path";
+import { execSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -29,9 +30,15 @@ for (const sitio of readdirSync(raiz)) {
     }
   }
 }
+const cambios = [];
+for (const sitio of [...new Set(herramientas.map((h) => h.sitio))]) {
+  const log = execSync(`git log --date=short --pretty=format:%ad%x09%s -- ${sitio}`, { cwd: raiz, encoding: "utf8" });
+  for (const l of log.split("\n").filter(Boolean)) { const [fecha, ...m] = l.split("\t"); cambios.push({ sitio, fecha, mensaje: m.join("\t") }); }
+}
 actividad.sort((a, b) => (a.fecha < b.fecha ? 1 : a.fecha > b.fecha ? -1 : 0));
 const out = join(raiz, "panel", "datos");
 mkdirSync(out, { recursive: true });
 writeFileSync(join(out, "herramientas.json"), JSON.stringify(herramientas, null, 1));
+writeFileSync(join(out, "cambios.json"), JSON.stringify(cambios, null, 1));
 writeFileSync(join(out, "actividad.json"), JSON.stringify(actividad, null, 1));
-console.log(`${herramientas.length} herramientas, ${actividad.length} corridas`);
+console.log(`${cambios.length} cambios, ${herramientas.length} herramientas, ${actividad.length} corridas`);
