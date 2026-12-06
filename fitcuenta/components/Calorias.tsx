@@ -76,6 +76,7 @@ export default function Calorias() {
           <p>El metabolismo basal sale de la ecuación de Mifflin-St Jeor (1990), la más precisa en adultos según la Academia de Nutrición y Dietética de Estados Unidos.</p>
           <p className="formula">10 × peso + 6,25 × altura − 5 × edad + 5 (hombres) o − 161 (mujeres)</p>
           <p>Ese valor se multiplica por tu nivel de actividad. Para bajar se resta un 20% y para subir se suma un 10%. Proteínas: 1,8 g por kilo. Grasas: 25% de las calorías. Carbohidratos: el resto.</p>
+          <p>¿Querés saber cuánto vas a tardar en llegar a tu peso? Probá la <a href="/nutricion/calculadora-deficit-calorico/">calculadora de déficit calórico</a>.</p>
           <p className="note">Es una estimación para adultos sanos. No reemplaza la consulta con un profesional, sobre todo en el embarazo, con enfermedades o antes de los 18 años.</p>
         </div>
       </section>

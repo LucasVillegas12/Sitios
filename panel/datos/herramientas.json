@@ -32,8 +32,8 @@
   "orden": 4,
   "herramienta": "Calculadora de déficit calórico (cuánto tardo en bajar X kg)",
   "categoria": "nutricion",
-  "estado": "en curso",
-  "detalle": "en curso (falta enlazar desde calorías e IMC y publicar)"
+  "estado": "publicada",
+  "detalle": "publicada"
  },
  {
   "sitio": "fitcuenta",

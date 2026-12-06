@@ -1,6 +1,14 @@
 [
  {
   "sitio": "fitcuenta",
+  "fecha": "2026-12-06",
+  "corrida": "corrida de noche",
+  "hizo": "enlacé la calculadora de déficit desde calorías e IMC; #4 marcada \"publicada\".",
+  "controles": "npm ci, typecheck, tests y build OK.",
+  "sigue": "#5 calculadora de macros (ficha primero)."
+ },
+ {
+  "sitio": "fitcuenta",
   "fecha": "2026-12-05",
   "corrida": "corrida de día",
   "hizo": "ficha `specs/calculadora-deficit-calorico.md` (#4 pasa a \"en curso\").",
