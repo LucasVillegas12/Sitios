@@ -37,3 +37,6 @@ Commit en `main` con mensaje claro y `git push`. Marcá la herramienta "publicad
 
 ## Diario
 Al terminar, escribí `diario/AAAA-MM-DD-HHMM.md` con: qué hiciste, controles, si pudiste ver el uso de la cuenta, y qué sigue. Máximo 10 líneas. Commiteá también eso.
+
+## Panel de sitios
+Al terminar cada corrida: `node panel/generar.mjs` y commitear `panel/datos/`. Si tenés las herramientas de artifacts, subí los dos JSON al panel (slug `8548f77a-4cc0-4934-ad7e-f24857e75553`, `upload_asset`) y apuntá `datasets/herramientas` y `datasets/actividad` a las URLs nuevas con `updated.at` de ahora.

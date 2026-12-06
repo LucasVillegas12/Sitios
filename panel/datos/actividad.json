@@ -1,0 +1,26 @@
+[
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-05",
+  "corrida": "corrida de día",
+  "hizo": "ficha `specs/calculadora-deficit-calorico.md` (#4 pasa a \"en curso\").",
+  "controles": "no aplica (solo documento, sin código).",
+  "sigue": "fórmulas + tests en `lib/`, luego componente y página."
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-05",
+  "corrida": "corrida de día (2)",
+  "hizo": "fórmulas `lib/deficit.ts` + 17 tests en `lib/deficit.test.ts` (casos de la ficha).",
+  "controles": "typecheck y tests OK (30/30). Build no aplica aún.",
+  "sigue": "componente y página de la calculadora de déficit."
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-05",
+  "corrida": "corrida de día (3)",
+  "hizo": "componente `Deficit.tsx`, página `/nutricion/calculadora-deficit-calorico/` y enlace en el inicio.",
+  "controles": "typecheck, tests (30/30) y build OK.",
+  "sigue": "enlazar desde calorías e IMC, revisión final y marcar \"publicada\"."
+ }
+]
