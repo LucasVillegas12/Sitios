@@ -63,6 +63,7 @@ export default function Rm() {
           <p className="formula">Epley: peso × (1 + reps ÷ 30)</p>
           <p className="formula">Brzycki: peso × 36 ÷ (37 − reps)</p>
           <p className="formula">Lombardi: peso × reps<sup>0,1</sup></p>
+          <p>Para acompañar el entrenamiento con la alimentación, mirá cuánta proteína necesitás en la <a href="/nutricion/calculadora-de-proteinas/">calculadora de proteínas</a>.</p>
           <p className="note">Las fórmulas pierden precisión por encima de 10 repeticiones y varían según el ejercicio y la persona. La tabla de porcentajes sigue la referencia de la NSCA (Baechle y Earle, Essentials of Strength Training and Conditioning).</p>
         </div>
       </section>

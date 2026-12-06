@@ -93,7 +93,7 @@ export default function Macros() {
           <p>Las calorías salen de la ecuación de Mifflin-St Jeor por tu nivel de actividad y objetivo, igual que en la <a href="/nutricion/calculadora-de-calorias/">calculadora de calorías</a>.</p>
           <p className="formula">proteína = peso × g/kg · grasa = calorías × % ÷ 9 · carbohidratos = resto ÷ 4</p>
           <p>La proteína va por kilo de peso, entre 1,4 y 2,0 g/kg, el rango que sugiere la Sociedad Internacional de Nutrición Deportiva para personas que entrenan (Jäger y colaboradores, 2017). La grasa va entre el 20 y el 35% de las calorías, y los carbohidratos se recomiendan entre el 45 y el 65% (Institute of Medicine, Dietary Reference Intakes, 2005). Cada gramo de proteína o carbohidrato aporta 4 kcal y cada gramo de grasa, 9 kcal.</p>
-          <p>Si querés saber en cuánto tiempo llegás a tu peso, probá la <a href="/nutricion/calculadora-deficit-calorico/">calculadora de déficit calórico</a>.</p>
+          <p>Si querés saber en cuánto tiempo llegás a tu peso, probá la <a href="/nutricion/calculadora-deficit-calorico/">calculadora de déficit calórico</a>. Para ver tu proteína según edad y actividad, usá la <a href="/nutricion/calculadora-de-proteinas/">calculadora de proteínas</a>.</p>
           <p className="note">Es una guía general. No reemplaza la consulta con un profesional, sobre todo en el embarazo, con enfermedad renal u otras enfermedades, o antes de los 18 años.</p>
         </div>
       </section>
