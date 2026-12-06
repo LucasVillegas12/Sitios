@@ -6,3 +6,5 @@ out/
 node_modules/
 .fito.lock
 .fito-vigia.log
+
+videos/**/*.mp4

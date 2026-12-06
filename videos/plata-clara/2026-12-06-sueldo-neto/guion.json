@@ -1,14 +1,15 @@
 {
   "cuenta": "Plata clara",
-  "duracion": 21,
-  "frases": [
-    {"de": 0.1, "a": 2.4, "texto": "Mirá: de $1.000.000 te llegan $830.000"},
-    {"de": 2.4, "a": 4.4, "texto": "Abrí tu recibo y fijate esto"},
-    {"de": 4.6, "a": 6.6, "texto": "11% se va a jubilación"},
-    {"de": 6.8, "a": 8.2, "texto": "3% a PAMI"},
-    {"de": 8.3, "a": 11, "texto": "y 3% a tu obra social"},
-    {"de": 11.1, "a": 14.4, "texto": "o sea, 17% de tu sueldo en aportes"},
-    {"de": 14.5, "a": 17.4, "texto": "y el aguinaldo también lo paga"},
-    {"de": 17.5, "a": 20.8, "texto": "Guardalo y calculá el tuyo en el link"}
-  ]
+  "voz": "es-AR-TomasNeural",
+  "rate": "+12%",
+  "escenas": [
+    {"id": "gancho", "texto": "Mirá: de un millón bruto, te llegan ochocientos treinta mil. ¿Y el resto?"},
+    {"id": "recibo", "texto": "Agarrá tu recibo de sueldo."},
+    {"id": "descuentos", "texto": "Antes de cobrar salen tres aportes: once por ciento de jubilación, tres de PAMI y tres de obra social."},
+    {"id": "total", "texto": "O sea, de cada cien pesos, diecisiete se van en aportes."},
+    {"id": "aguinaldo", "texto": "Y ojo: el aguinaldo paga el mismo diecisiete por ciento."},
+    {"id": "calcu", "texto": "Para saber el tuyo, ponés tu bruto en la calculadora y listo."},
+    {"id": "cta", "texto": "Comentá SUELDO y te paso la calculadora."}
+  ],
+  "fuente": "Aportes del empleado: Ley 24.241 (11%), Ley 19.032 (3%), Ley 23.660 (3%). No incluye Ganancias."
 }

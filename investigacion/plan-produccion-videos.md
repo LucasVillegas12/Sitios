@@ -1,39 +1,43 @@
-# Plan de producción de videos (v1, 2026-12-06)
+# Plan de producción de videos (v2, 2026-12-06)
 
-Se basa en `metodo-videos.md`. Todo lo arma el agente. Lucas solo crea las cuentas y conecta las credenciales.
+Fito hace los videos solo con este proceso. El motor está en `videos/_motor/` y el estándar en `metodo-videos.md`.
 
-## Formatos (rotan)
-1. **El número que no sabías** (20-30 s): «Si cobrás $1.000.000, te descuentan $170.000». Gancho con el número, 3 pasos del cálculo y un cierre con «calculalo en el link».
-2. **Dejá de hacer X** (20-30 s): un error común (por ejemplo, contar mal las calorías de la fruta o comparar mal plazo fijo vs. inflación) y la forma correcta.
-3. **Calculadora en acción** (15-25 s): grabación de pantalla de nuestra herramienta con zoom en el resultado y voz.
-4. **Mito o verdad** (15-20 s): pregunta en pantalla, 1 s de suspenso y la respuesta con su fuente.
-5. **Fecha clave** (estacional): aguinaldo, paritarias, Ganancias, «año nuevo, dieta nueva». Se publica 3-7 días antes.
+## Pipeline (por video)
+1. **Idea:** sale de un tema del ranking o de una herramienta publicada, con un dato concreto y verificable. Se anota en `videos/<cuenta>/<fecha-slug>/idea.md` (dato, fuente, por qué lo guardarían o lo mandarían).
+2. **Guion** (`guion.json`): `voz`, `rate` y `escenas: [{id, texto}]`, siguiendo el **estilo de voz del canal**:
+   - gancho en la primera frase: «Mirá: …» o una pregunta con el número
+   - frases cortas, una idea por escena, hablando de «vos», cifras dichas en palabras
+   - 6 a 8 escenas y entre 20 y 40 s en total
+   - cierre: «Comentá PALABRA y te paso …» (o «guardalo» mientras no haya DM automático)
+3. **Storyboard:** para cada escena, kicker, título grande, 1 o 2 stickers, una tarjeta o pieza (recibo, teléfono, grilla, billete), gesto de Fito y efecto de sonido. Se escribe como componente en `src/` usando `lib.tsx` (Papel, Camara, Encabezado, Titulo, Sticker, Tarjeta3D, Marcador, Fito, SFX).
+4. **Voz:** `node voz.mjs <guion.json>` genera `public/voz/<id>.mp3` con edge-tts (es-AR-TomasNeural, +12 %) y `src/voz.json` con las duraciones. Las escenas duran lo que dura su voz.
+5. **Efectos y música:** `node sfx.mjs` (whoosh, pop, stamp, tick y música propia sin derechos). Whoosh en cada corte, pop en cada sticker y stamp en cada título.
+6. **Autoevaluación (mínimo 3 rondas):** renderizar cuadros con `npx remotion still … --frame=N --scale=0.25` cada ~3 s, armar una hoja de contacto, mirarla y pasar la **checklist**. Corregir y repetir. Anotar en `revision.md` qué se corrigió en cada ronda.
+7. **Render:** `npx remotion render src/index.tsx <Comp> <carpeta>/video.mp4`.
+8. **Borrador en la app:** subir el mp4 como asset del artifact de Fito y escribir `videos/<id>` (ver AGENTE.md). Lucas lo ve en la sección Reels.
+9. **Publicación:** solo cuando existan las cuentas y las credenciales, con un máximo de 1 por día por cuenta. Medir a las 24 h y a los 7 días.
 
-## Plantilla de guion (JSON por video, en `videos/<cuenta>/AAAA-MM-DD-slug/guion.json`)
-`gancho` (≤ 8 palabras en pantalla y en voz) · `escenas` [{texto_pantalla, voz, visual, segundos}] · `cierre` (guardar, compartir o loop) · `fuente` · `titulo` · `hashtags` (3-5) · `descripcion` con el enlace a la herramienta.
-Regla: cada cifra sale de nuestras fórmulas o de una fuente citada. Si hay duda, no se publica.
+## Checklist de calidad (todo tiene que ser «sí»)
+**Gancho**
+- [ ] En el cuadro 0 ya hay algo que mirar (no hay pantalla vacía).
+- [ ] El número o la promesa se ve y se oye antes de 2,5 s.
 
-## Estilo visual
-- Vertical 1080×1920, 30 fps, márgenes seguros (dejar libre el 15 % de arriba y el 20 % de abajo por la interfaz de las redes).
-- Estilo iPhone como los sitios: fondo claro u oscuro liso, tipografía del sistema muy grande, números animados y anillos de progreso como los de las calculadoras.
-- Fito aparece como mascota en una esquina (opcional, le da identidad a las cuentas).
-- Subtítulos palabra por palabra, centrados y resaltando la palabra clave en color.
+**Imagen**
+- [ ] Cada cuadro tiene entre 3 y 6 elementos y ninguno se corta sin querer ni se pisa con otro.
+- [ ] Algo cambia o entra cada 1-2 s (revisar cuadros cada 1 s: ninguno igual a los de al lado salvo en contadores).
+- [ ] La cámara se mueve (zoom o paneo) y los cortes llevan transición.
+- [ ] Fito está presente, grande, y su gesto corresponde a la escena.
+- [ ] Tipografía del sistema: kicker mono, frase serif y título condensado. Máximo 2 líneas de frase en pantalla.
+- [ ] Márgenes seguros: nada importante en el 8 % de arriba ni en el 20 % de abajo (salvo Fito y la fuente).
 
-## Armado automático
-1. **Guion:** lo escribe el agente con la plantilla y lo revisa contra las fuentes.
-2. **Voz:** TTS en español latino o rioplatense (a definir y probar 2-3 voces; elegir con Lucas).
-3. **Video:** Remotion (React a MP4) en `videos/_motor/`, con componentes reutilizables (Gancho, NúmeroAnimado, Paso, Anillo, Cierre, Subtítulos). Se renderiza localmente en la notebook.
-4. **Subtítulos:** desde el texto del guion, alineados con los tiempos de la voz.
-5. **Portada:** el fotograma del gancho con el título.
-6. **Publicación:** APIs oficiales (YouTube Data API, Instagram Graph API para cuentas profesionales, TikTok Content Posting API) cuando haya credenciales. Si no, quedan listos en la carpeta y anotados en `estado.md`.
+**Sonido**
+- [ ] La voz se entiende, va sincronizada con el texto en pantalla y no se corta entre escenas.
+- [ ] La música queda debajo de la voz (volumen de 0,15 a 0,25) y hay efectos en cortes y stickers.
 
-## Control de calidad (antes de publicar)
-- El gancho se lee en menos de 2 s y no hay pantalla vacía al inicio.
-- Duración entre 15 y 35 s. Subtítulos sin errores. Cifras verificadas con fuente.
-- Sin música ni imágenes con derechos de autor. Nada de contenido ajeno.
-- Máximo 1 video por día por cuenta.
+**Contenido**
+- [ ] Cada cifra tiene fuente (al pie) y se verificó con nuestras fórmulas.
+- [ ] Dura entre 20 y 40 s y tiene una sola idea.
+- [ ] El CTA es concreto (palabra clave o guardar).
 
-## Próximos pasos
-1. Armar `videos/_motor/` con Remotion y un video de prueba (formato 1, sueldo neto) sin publicarlo.
-2. Lucas crea las cuentas «Plata clara» y «FitCuenta» en IG, TikTok y YouTube (ver `metodo-videos.md`).
-3. Conectar credenciales y publicar los primeros 7 videos, 1 por día.
+**Comparación**
+- [ ] Puesto al lado de los cuadros de referencia (`videos/referencias/`), ¿se ve al mismo nivel? Si no, anotar la brecha y otra ronda.

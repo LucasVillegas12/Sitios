@@ -1,0 +1,30 @@
+{
+ "gancho": {
+  "dur": 5.448,
+  "texto": "Mirá: de un millón bruto, te llegan ochocientos treinta mil. ¿Y el resto?"
+ },
+ "recibo": {
+  "dur": 2.28,
+  "texto": "Agarrá tu recibo de sueldo."
+ },
+ "descuentos": {
+  "dur": 6.192,
+  "texto": "Antes de cobrar salen tres aportes: once por ciento de jubilación, tres de PAMI y tres de obra social."
+ },
+ "total": {
+  "dur": 4.2,
+  "texto": "O sea, de cada cien pesos, diecisiete se van en aportes."
+ },
+ "aguinaldo": {
+  "dur": 3.768,
+  "texto": "Y ojo: el aguinaldo paga el mismo diecisiete por ciento."
+ },
+ "calcu": {
+  "dur": 3.744,
+  "texto": "Para saber el tuyo, ponés tu bruto en la calculadora y listo."
+ },
+ "cta": {
+  "dur": 2.88,
+  "texto": "Comentá SUELDO y te paso la calculadora."
+ }
+}
