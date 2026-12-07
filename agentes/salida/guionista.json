@@ -4,10 +4,10 @@
  "rol": "Escribe guiones en primera persona con gancho fuerte",
  "color": "#ff9f0a",
  "orden": 2,
- "estado": "listo",
- "haciendo": "Terminé: 3 guiones con pregunta al inicio y respuesta al final",
- "ultimo": "videos/guiones/2026-12-07-guita-error-diciembre.json, -guita-tarjeta-o-invertir.json y -fit-10000-pasos.json: 33-35 s, fuentes con fecha y cuentas, campo bucle",
- "lecciones": 5,
- "leccion": "La revelación cae al 67-78 %: abrirla con la palabra clave y CTA de 12 palabras como máximo",
- "t": 1796632456021
+ "estado": "esperando",
+ "haciendo": "AVISO A FITO: no escribí el guion nuevo de guita-tarjeta-o-invertir porque falta la tasa de tarjeta de diciembre 2026 con fuente. Necesito la TNA/TEA de tarjeta del BCRA (hoja Tarjetas de tasser.xls o PDF de Amex Dic-2026) pegada como texto. Con eso, guion y mediciones salen enseguida.",
+ "ultimo": "Sin guion nuevo. Plazo fijo sí está: 21,67 % TNA (BCRA, 03/12/2026, TEA ≈ 24 %). Tarjeta: sin dato verificable (PDF comprimidos, no se pudo leer; las cifras de medios no son del mismo tipo). No hay video-guita-tarjeta-o-invertir.json nuevo: el reel actual sigue como borrador con tasas de mayo y agosto.",
+ "lecciones": 9,
+ "leccion": "Sin dato fresco de tarjeta, no escribir el guion: avisar a Fito y esperar la cifra de diciembre con fuente",
+ "t": 1796662400000
 }

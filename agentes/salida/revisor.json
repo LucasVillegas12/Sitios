@@ -5,9 +5,9 @@
  "color": "#30d158",
  "orden": 4,
  "estado": "listo",
- "haciendo": "Terminé: 2 reels aprobados y 1 devuelto",
- "ultimo": "Aprobé guita-error-diciembre y guita-tarjeta-o-invertir (este, actualizando las tasas antes de publicar). Devolví fit-10000-pasos: la respuesta llega al 68 % y el subtítulo del 47 % se lee como 7 %",
- "lecciones": 7,
- "leccion": "Mido en % el segundo de la revelación: umbral 80 %, hasta 2,5 s antes se tolera, más se devuelve",
- "t": 1796662800000
+ "haciendo": "Devolví guita-tarjeta-o-invertir: no hay guion ni render nuevo; falta la tasa de tarjeta de diciembre",
+ "ultimo": "Anulé mi aprobación con condición del reel viejo y lo dejé devuelto. Dejé en agentes/revision/guita-tarjeta-o-invertir.md qué falta y qué voy a exigir",
+ "lecciones": 9,
+ "leccion": "Si piden rehacer y no llega guion ni mp4 nuevo, no re-aprobar el viejo: devolver y listar qué falta",
+ "t": 1796661409820
 }

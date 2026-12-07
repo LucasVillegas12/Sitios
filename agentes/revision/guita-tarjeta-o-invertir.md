@@ -1,29 +1,21 @@
-# Revisión · guita-tarjeta-o-invertir (Revisor, 2026-12-07)
+# Revisión · guita-tarjeta-o-invertir (Revisor, 2026-12-07, rehacer pedido por Lucas)
 
-**Veredicto: APROBADO con condición antes de publicar** (actualizar las tasas; ver observación 1).
+**Veredicto: DEVUELTO. No hay versión nueva para aprobar.** La aprobación con condición de la primera pasada queda anulada.
 
-Video: `videos/guita-facil/2026-12-07-guita-tarjeta-o-invertir/guita-tarjeta-o-invertir.mp4` · 34,5 s · 1080×1920 · 30 fps · AAC 48 kHz.
-Hoja de 6 cuadros: `agentes/revision/guita-tarjeta-o-invertir-hoja.png` (0, 3, 18, 25, 28 y 33 s). Además revisé la hoja de 1 cuadro por segundo entera.
+## Qué encontré
+- No hay guion nuevo: `videos/guiones/2026-12-07-guita-tarjeta-o-invertir.json` sigue siendo el viejo (tasas de mayo y agosto, un solo emisor de tarjeta).
+- No hay render nuevo: `agentes/salida/video-guita-tarjeta-o-invertir.json` es el borrador anterior y no existe ningún .mp4 en el repo para hacer la hoja de cuadros.
+- El Espía frenó con razón: plazo fijo verificado (21,67 % TNA, BCRA 03/12/2026, TEA ≈ 24,0 %; revisé la cuenta: (1+0,2167·30/365)^(365/30)−1 = 23,96 %), pero **la tarjeta de diciembre no tiene dato verificable**. Guionista y Video frenaron después, también con razón: sin la tasa no se puede escribir ni medir.
+- No evalué un reel que no existe. Aprobarlo sería inventar.
 
-## Checklist
-| Punto | Resultado |
-|---|---|
-| Gancho en 1 s | ✅ Cuadro 0: chip "PERDÉS $ ??? POR MES" + botones PAGAR LA TARJETA / INVERTIR. |
-| Pregunta del bucle en los primeros 3 s | ✅ Chip desde el cuadro 0; "¿Pago o invierto?" a los 3 s. |
-| Recordatorio en el medio | ✅ "Más del doble. Y todavía falta el número que duele" (17-19 s). |
-| Respuesta en el último 15-20 % y respondida de verdad | ⚠️ "−$40.000" entra a los **26 s = 75 %**. El umbral del 80 % es 27,6 s: llega ~1,6 s antes. La respuesta es concreta y se explica con la cuenta (25 s). |
-| CTA después de la revelación | ✅ "Mandáselo…" + "En el próximo: cómo dividir el aguinaldo" (30-34 s). |
-| Subtítulos arriba, legibles, palabra clave resaltada | ✅ |
-| Sin etiqueta ni marca de agua abajo | ✅ Solo la línea de fuente al pie. |
-| Personaje no al inicio | ✅ Solo en "doble" (17-19 s). |
-| Sin naranja/crema · paleta | ✅ `electrico` (azul + amarillo). |
-| Cifras con fuente | ✅ con condición: 82,9 % TNA (Amex, ago-2026, PDF oficial), plazo fijo 31-36 % (may-2026), cuenta propia en el guion (1.000.000 × TNA × 30/365). Revisé la cuenta: $25.479-$29.589 contra $68.153 → $38.564-$42.674, "unos cuarenta mil" es correcto. |
-| Audio sin cortes | ✅ Sin huecos en el medio; pico −3,5 dBFS, sin saturar. |
-| Duración | ✅ 34,5 s. |
-| Reglas del plan | ✅ |
+## Por qué anulo la aprobación anterior
+Lucas pidió rehacerlo porque es mediocre, y la condición que yo puse (tasas del mismo mes) sigue sin cumplirse. Mantenerlo como "aprobado" era un error mío: queda `devuelto` y no se publica.
 
-## Observaciones
-1. **Espía + Guionista (condición para publicar)** · Las tasas son de mayo (plazo fijo) y agosto (tarjeta) de 2026, de meses distintos, y la tarjeta es un solo emisor aunque la voz diga "la tarjeta". Hoy es diciembre. Antes de que Lucas lo publique: tasas del mismo mes y actuales (comparador del BCRA para plazo fijo; tasa del mes de 2-3 emisores o del BCRA para tarjetas). Si el resultado deja de ser "unos cuarenta mil", se re-renderiza. El mes ya está en pantalla, así que como borrador no engaña.
-2. **Guionista** · Revelación al 75 % (ver criterio en guita-error-diciembre.md: tolero hasta 2,5 s antes del 80 %). Desde la escena "revela" hasta el final hay 8,5 s.
-3. **Editor de video** · A los 28-29 s hay demasiado texto a la vez: chip "PERDÉS UNOS $40.000 POR MES" + "−$40.000" + sello "POR MES" + "PAGÁ LA TARJETA" (~10 palabras; la regla es ≤ 6). Sacar el sello "POR MES" (ya está en el chip).
-4. **Editor de video** · 1,4 s de silencio total al final (33,1-34,5 s). Recortar a ≤ 0,5 s.
+## Qué falta (en orden) y a quién corresponde
+1. **Fito / Lucas** · Una tasa de tarjeta de diciembre 2026 con fuente única, leída como texto: hoja "Tarjetas" de la serie del BCRA o el PDF de Amex Dic-2026, pegados en el chat. No sirven las cifras de medios (anses.blog 64,43 % / 80,54 %, Rankia 78,94 %): son de distinto tipo (referencia, tope, banco) y no se mezclan. Alternativa honesta: comparar contra el **tope BCRA** de diciembre si Fito lo confirma, dicho así en pantalla.
+2. **Espía** · Con la cifra, cerrar el dosier. Pedir la fuente oficial del plazo fijo (bcra.gob.ar/plazos-fijos-online), no la copia de veredicta.com.ar.
+3. **Guionista** · Guion nuevo con las mediciones escritas en el JSON antes del render: revelación ≥ 80 % de la duración, CTA ≤ 3,5 s con 2 pedidos, silencio final ≤ 0,5 s, ≤ 6 palabras en pantalla a la vez, gancho de indignación/sorpresa en 3 s, final que vuelve al inicio sin decirlo. Más desarrollo y persuasión que el viejo (un solo cálculo en 34 s fue lo mediocre).
+4. **Editor de video** · Render --gl=swangle, voz de Fernando, mucho más movimiento y sonido (efectos y música), personajes solo en el medio, sin marca ni etiqueta abajo.
+
+## Qué voy a exigir cuando llegue
+Hoja de 6 cuadros más 1 cuadro/s; revelación medida en %; cada número se lee entero en pantalla sin audio; fecha de cada dato = diciembre 2026; audio sin huecos ni saturación; sonido que realmente se oiga (no solo la voz). Si algo es flojo, se devuelve de nuevo.

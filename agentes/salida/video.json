@@ -4,10 +4,10 @@
  "rol": "Arma los reels con el motor (estilo de referencia, voz de Fernando)",
  "color": "#ff453a",
  "orden": 3,
- "estado": "listo",
- "haciendo": "Terminé: 3 reels listos para el Revisor",
- "ultimo": "3 reels con la voz de Fernando: guita-error-diciembre (billete), guita-tarjeta-o-invertir (electrico) y fit-10000-pasos (pulso), con 4-5 rondas de hoja de cuadros",
- "lecciones": 8,
- "leccion": "El elemento principal de cada escena entra antes del corte (d negativo) para que ningún corte quede vacío",
- "t": 1796652986114
+ "estado": "esperando",
+ "haciendo": "AVISO A FITO: no renderizo guita-tarjeta-o-invertir porque no hay guion nuevo. Falta la tasa de tarjeta de diciembre 2026 con fuente (TNA/TEA, BCRA hoja Tarjetas o PDF de Amex Dic-2026, pegada como texto). Con el guion nuevo y sus mediciones, renderizo con voz de Fernando, más movimiento y sonido, --gl=swangle.",
+ "ultimo": "Sin render nuevo. La clave de voz llegó bien. El borrador anterior (tasas de mayo y agosto) queda como estaba, marcado no publicar; no lo toqué.",
+ "lecciones": 10,
+ "leccion": "Si piden rehacer un reel y no hay guion nuevo con datos de hoy, no renderizar el guion viejo: dejar estado esperando y avisar a Fito",
+ "t": 1796661368802
 }

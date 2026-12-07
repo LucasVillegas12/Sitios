@@ -13,3 +13,4 @@ Formato: - AAAA-MM-DD · qué pasó → qué hago distinto (fuente: revisor / Lu
 - 2026-12-07 · Social no tenía datos de horario y el Analista no estuvo en la noche → pedirle al Espía el horario de publicación del nicho y sumar al Analista al plan apenas haya algo publicado (fuente: social)
 - 2026-12-07 · Lucas pidió un resumen sin poner a nadie a trabajar → leer los json de salida y responder con correr vacío, sin tocar el plan (fuente: Lucas)
 - 2026-12-07 · Lucas dijo que los videos son mediocres y poco desarrollados → al pedir un rehacer, poner en la tarea sus reglas concretas (sin bucle explícito, cortes rápidos, datos de hoy) y pedir un Revisor exigente (fuente: Lucas)
+- 2026-12-07 · Lucas pidió rehacer un video ya hecho → arrancar por el Espía con datos del mes y pasar al equipo las reglas medibles en la tarea, no solo "rehacer" (fuente: Lucas)

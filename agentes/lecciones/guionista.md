@@ -10,3 +10,4 @@ Formato: - AAAA-MM-DD · qué pasó → qué hago distinto (fuente: revisor / Lu
 
 - 2026-12-07 · Lucas: el bucle no tiene que ser explícito ('aguantá hasta el final', 'al final te digo') → la tensión se arma con la historia: pregunta implícita, dato que falta, giro; nunca anunciar que la respuesta viene al final. Usar persuasión fuerte: curiosidad, contraste, pérdida, prueba social, especificidad (fuente: Lucas)
 - 2026-12-07 · Lucas: a los videos les falta desarrollo → más conflicto y escalada, cada escena suma algo nuevo (fuente: Lucas)
+- 2026-12-07 · Pidieron rehacer el reel de tasas con datos de diciembre, pero el dosier del Espía no trae la tarjeta verificada (PDF de BCRA y Amex ilegibles acá) → no escribo un guion con cifras de otro mes ni de un solo emisor: dejo el estado "esperando", aviso a Fito y espero que alguien pegue la tasa de diciembre con fuente (fuente: yo)
