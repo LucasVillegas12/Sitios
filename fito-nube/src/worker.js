@@ -39,10 +39,8 @@ async function responder(env, msg) {
   const { results: ag } = await env.DB.prepare("SELECT data FROM docs WHERE path LIKE 'agentes/%'").all();
   const { results: vi } = await env.DB.prepare("SELECT path,data FROM docs WHERE path LIKE 'videos/%' ORDER BY t DESC LIMIT 8").all();
   const { results: ch } = await env.DB.prepare("SELECT data FROM docs WHERE path LIKE 'chat/%' ORDER BY t DESC LIMIT 12").all();
-  const equipo = ag.map(r => JSON.parse(r.data)).map(a => `${a.nombre}: ${a.estado || ''} · ${a.haciendo || a.ultimo || ''}`).join('
-');
-  const videos = vi.map(r => JSON.parse(r.data)).map(v => `${v.titulo} (${v.cuenta}, ${v.estado}${v.nota ? ', ' + v.nota : ''})`).join('
-');
+  const equipo = ag.map(r => JSON.parse(r.data)).map(a => `${a.nombre}: ${a.estado || ''} · ${a.haciendo || a.ultimo || ''}`).join('\n');
+  const videos = vi.map(r => JSON.parse(r.data)).map(v => `${v.titulo} (${v.cuenta}, ${v.estado}${v.nota ? ', ' + v.nota : ''})`).join('\n');
   const hist = ch.map(r => JSON.parse(r.data)).reverse().filter(m => m.rol === 'u' || m.rol === 'a').map(m => ({ role: m.rol === 'u' ? 'user' : 'assistant', content: String(m.texto).slice(0, 600) }));
   const sys = `Sos Fito, el agente de Lucas (Argentina) que maneja un equipo de agentes: Espía (investiga lo viral), Guionista, Editor de video (voz de Fernando), Revisor, Social (textos para publicar), Analista (métricas) y Constructor (sitios de herramientas como FitCuenta). Cuentas: Guita fácil (finanzas, IG/TikTok/YouTube @guitafacil.oficial) y FitCuenta. Hablás en español rioplatense, cálido y MUY breve (1 a 3 oraciones), sin emojis. Nunca inventes resultados: usá solo estos datos.
 Estado: ${JSON.stringify(actual || {}).slice(0, 600)}
