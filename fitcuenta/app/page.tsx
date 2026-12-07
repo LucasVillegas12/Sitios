@@ -9,6 +9,7 @@ export default function Home() {
     ["/nutricion/calculadora-grasa-corporal/", "Calculadora de grasa corporal", "Tu porcentaje de grasa con cinta métrica."],
     ["/nutricion/calculadora-ffmi/", "Calculadora de FFMI", "Tu masa magra y tu índice de masa libre de grasa."],
     ["/nutricion/calorias-quemadas/", "Calorías quemadas", "Cuánto gastás caminando, corriendo o en bici."],
+    ["/cardio/calorias-por-pasos/", "Calorías por pasos", "Tus pasos del día en km y calorías."],
     ["/cardio/zonas-frecuencia-cardiaca/", "Zonas de frecuencia cardíaca", "Tus latidos para cada zona de entrenamiento."],
     ["/cardio/calculadora-ritmo-carrera/", "Ritmo de carrera", "Tu ritmo por km y tu tiempo en 5K, 10K y maratón."],
     ["/cardio/test-de-cooper/", "Test de Cooper", "Tu VO2 máx. con los metros que corrés en 12 minutos."],

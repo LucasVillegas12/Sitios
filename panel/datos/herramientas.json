@@ -151,5 +151,50 @@
   "categoria": "nutricion",
   "estado": "publicada",
   "detalle": "publicada"
+ },
+ {
+  "sitio": "fitcuenta",
+  "url": "https://fitcuenta.pages.dev",
+  "orden": 18,
+  "herramienta": "Calorías por pasos (pasos a km y kcal) — 8/10",
+  "categoria": "cardio",
+  "estado": "publicada",
+  "detalle": "publicada"
+ },
+ {
+  "sitio": "fitcuenta",
+  "url": "https://fitcuenta.pages.dev",
+  "orden": 19,
+  "herramienta": "Índice cintura-cadera y cintura-altura (OMS) — 7/10",
+  "categoria": "nutricion",
+  "estado": "pendiente",
+  "detalle": "pendiente"
+ },
+ {
+  "sitio": "fitcuenta",
+  "url": "https://fitcuenta.pages.dev",
+  "orden": 20,
+  "herramienta": "Calculadora de sueño (ciclos de 90 min) — 7/10",
+  "categoria": "salud",
+  "estado": "pendiente",
+  "detalle": "pendiente"
+ },
+ {
+  "sitio": "fitcuenta",
+  "url": "https://fitcuenta.pages.dev",
+  "orden": 21,
+  "herramienta": "Aumento de peso en el embarazo (IOM 2009) — 6/10",
+  "categoria": "nutricion",
+  "estado": "pendiente",
+  "detalle": "pendiente"
+ },
+ {
+  "sitio": "fitcuenta",
+  "url": "https://fitcuenta.pages.dev",
+  "orden": 22,
+  "herramienta": "Volumen de entrenamiento semanal (series por músculo) — 6/10",
+  "categoria": "fuerza",
+  "estado": "pendiente",
+  "detalle": "pendiente"
  }
 ]

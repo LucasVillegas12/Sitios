@@ -65,6 +65,22 @@
  },
  {
   "sitio": "fitcuenta",
+  "fecha": "2026-12-07",
+  "corrida": "corrida de videos (hora local: 6/12, 22:30)",
+  "hizo": "",
+  "controles": "5 rondas de hojas de cuadros contra la checklist (en `revision.md`) y `silencedetect` sobre el audio final. La música dura 24 s, así que ahora va en loop.",
+  "sigue": ""
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-07",
+  "corrida": "corrida de noche",
+  "hizo": "",
+  "controles": "solo cambios de texto, sin código; no corrí build.",
+  "sigue": ""
+ },
+ {
+  "sitio": "fitcuenta",
   "fecha": "2026-12-06",
   "corrida": "corrida de noche",
   "hizo": "enlacé la calculadora de déficit desde calorías e IMC; #4 marcada \"publicada\".",

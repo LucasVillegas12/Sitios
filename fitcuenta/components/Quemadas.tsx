@@ -58,7 +58,7 @@ export default function Quemadas() {
           <p>Un MET es el gasto de estar sentado en reposo. Cada actividad tiene un valor MET que dice cuántas veces más energía gasta. Con tu peso y el tiempo se pasa a calorías.</p>
           <p className="formula">kcal = MET × 3,5 × peso (kg) ÷ 200 × minutos</p>
           <p className="formula">Netas = (MET − 1) × 3,5 × peso ÷ 200 × minutos</p>
-          <p>Para saber cuánto te acerca esto a tu meta, usá la <a href="/nutricion/calculadora-deficit-calorico/">calculadora de déficit calórico</a> o mirá tu gasto diario total en la <a href="/nutricion/calculadora-de-calorias/">calculadora de calorías</a>. Para dosificar la intensidad, calculá tus <a href="/cardio/zonas-frecuencia-cardiaca/">zonas de frecuencia cardíaca</a>.</p>
+          <p>Para saber cuánto te acerca esto a tu meta, usá la <a href="/nutricion/calculadora-deficit-calorico/">calculadora de déficit calórico</a> o mirá tu gasto diario total en la <a href="/nutricion/calculadora-de-calorias/">calculadora de calorías</a>. Para dosificar la intensidad, calculá tus <a href="/cardio/zonas-frecuencia-cardiaca/">zonas de frecuencia cardíaca</a>. Si contás pasos, pasalos a calorías con la <a href="/cardio/calorias-por-pasos/">calculadora de calorías por pasos</a>.</p>
           <p className="note">Fórmula del ACSM (Guidelines for Exercise Testing and Prescription). Valores MET del Compendium of Physical Activities 2011 (Ainsworth y colaboradores, Med Sci Sports Exerc 2011;43:1575-81). Son promedios de adultos: el gasto real puede variar un 20 % o más según técnica, terreno y estado físico. Los relojes deportivos también estiman. No aplica a menores.</p>
         </div>
       </section>
