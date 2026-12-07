@@ -1,9 +1,60 @@
-{"agentes":[
- {"id":"fito","nombre":"Fito","rol":"Orquestador: arma y aprueba el plan, reparte y decide (colores incluidos)","color":"#2f8be6","orden":0},
- {"id":"espia","nombre":"Espía","rol":"Busca lo más viral y los anuncios que escalan en cada nicho","color":"#8e5cf7","orden":1},
- {"id":"guionista","nombre":"Guionista","rol":"Escribe guiones en primera persona con gancho fuerte","color":"#ff9f0a","orden":2},
- {"id":"video","nombre":"Editor de video","rol":"Arma los reels con el motor (estilo de referencia, voz de Fernando)","color":"#ff453a","orden":3},
- {"id":"revisor","nombre":"Revisor","rol":"Controla cada entrega contra las reglas y la devuelve si falla","color":"#30d158","orden":4},
- {"id":"social","nombre":"Social Media","rol":"Escribe descripción, hashtags y portada de cada reel","color":"#ff2d92","orden":5},
- {"id":"sitios","nombre":"Constructor","rol":"Hace crecer los sitios de herramientas (FitCuenta y nuevos)","color":"#64d2ff","orden":6}
-]}
+{
+ "agentes": [
+  {
+   "id": "fito",
+   "nombre": "Fito",
+   "rol": "Orquestador: arma y aprueba el plan, reparte y decide (colores incluidos)",
+   "color": "#2f8be6",
+   "orden": 0
+  },
+  {
+   "id": "espia",
+   "nombre": "Espía",
+   "rol": "Busca lo más viral y los anuncios que escalan en cada nicho",
+   "color": "#8e5cf7",
+   "orden": 1
+  },
+  {
+   "id": "guionista",
+   "nombre": "Guionista",
+   "rol": "Escribe guiones en primera persona con gancho fuerte",
+   "color": "#ff9f0a",
+   "orden": 2
+  },
+  {
+   "id": "video",
+   "nombre": "Editor de video",
+   "rol": "Arma los reels con el motor (estilo de referencia, voz de Fernando)",
+   "color": "#ff453a",
+   "orden": 3
+  },
+  {
+   "id": "revisor",
+   "nombre": "Revisor",
+   "rol": "Controla cada entrega contra las reglas y la devuelve si falla",
+   "color": "#30d158",
+   "orden": 4
+  },
+  {
+   "id": "social",
+   "nombre": "Social Media",
+   "rol": "Escribe descripción, hashtags y portada de cada reel",
+   "color": "#ff2d92",
+   "orden": 5
+  },
+  {
+   "id": "sitios",
+   "nombre": "Constructor",
+   "rol": "Hace crecer los sitios de herramientas (FitCuenta y nuevos)",
+   "color": "#64d2ff",
+   "orden": 6
+  },
+  {
+   "id": "analista",
+   "nombre": "Analista",
+   "rol": "Mira las métricas reales de cada video y le dice al equipo qué repetir y qué cambiar",
+   "color": "#30d158",
+   "orden": 7
+  }
+ ]
+}
