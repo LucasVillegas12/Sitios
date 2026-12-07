@@ -47,3 +47,18 @@ Fito hace los videos solo con este proceso. El motor está en `videos/_motor/` y
 
 **Comparación**
 - [ ] Puesto al lado de los cuadros de referencia (`videos/referencias/`), ¿se ve al mismo nivel? Si no, anotar la brecha y otra ronda.
+
+## Estándar visual obligatorio: 3D (desde 2026-12-07)
+Lucas aprobó el estilo del reel de sueldo neto en 3D. Desde ahora todo video se hace así:
+- Escenas 3D reales con `@remotion/three` (ver `videos/_motor/src/reel3d.tsx`):
+  - `Mundo` (luces, sombras, niebla, fondo papel)
+  - `Cam` (cámara que viaja en cada escena)
+  - `Billete3D`, `Moneda`
+  - `Texto3D` (números y titulares extruidos con fuente Impact)
+- Cada escena tiene al menos un objeto 3D del tema que se mueve con la voz: cae, se corta, se apila o vuela. Nunca una escena solo con texto.
+- La cifra clave de cada video va como `Texto3D` extruido, no como texto plano.
+- Voz: ElevenLabs, Fernando (`voces.json`). Si falta `ELEVENLABS_API_KEY`, se usa edge-tts.
+- Render: `npx remotion render src/index.tsx <Comp> out.mp4 --gl=angle`.
+- Revisión: mínimo 3 rondas de hojas de frames antes de subir.
+- Pendiente técnico: profundidad de campo y brillo (bloom) con `@react-three/postprocessing`. Hoy deja la escena vacía en el render; investigarlo antes de usarlo.
+- Ideas: elegir de `investigacion/ideas-videos.md`. Gancho fuerte en el primer segundo; temas que no enganchan, como "sueldo neto" a secas, se descartan.

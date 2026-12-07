@@ -1,5 +1,8 @@
-import React from 'react';
-import {AbsoluteFill, Sequence, Audio, staticFile, useCurrentFrame, interpolate, spring, Easing} from 'remotion';
+import React, {useEffect, useMemo, useState} from 'react';
+import {AbsoluteFill, Sequence, Audio, staticFile, useCurrentFrame, interpolate, spring, Easing, delayRender, continueRender} from 'remotion';
+import opentype from 'opentype.js';
+import {Font} from 'three/examples/jsm/loaders/FontLoader.js';
+import {TextGeometry} from 'three/examples/jsm/geometries/TextGeometry.js';
 import {ThreeCanvas} from '@remotion/three';
 import {useThree} from '@react-three/fiber';
 import * as THREE from 'three';
@@ -30,14 +33,62 @@ const Cam: React.FC<{from: [number, number, number]; to: [number, number, number
   camera.lookAt(look[0], look[1], look[2]);
   return null;
 };
-const Mundo: React.FC<{children: React.ReactNode}> = ({children}) => (
+/* fuente 3D (Impact local) para números extruidos */
+/* convierte un .ttf a formato typeface de three (igual que TTFLoader, sin CDN) */
+const ttfATypeface = (buf: ArrayBuffer) => {
+  const font = opentype.parse(buf); const R = Math.round; const sc = 100000 / ((font.unitsPerEm || 2048) * 72);
+  const glyphs: Record<string, {ha: number; x_min: number; x_max: number; o: string}> = {};
+  for (let i = 0; i < font.glyphs.length; i++) {
+    const g = font.glyphs.get(i); const us: number[] = g.unicodes?.length ? g.unicodes : g.unicode !== undefined ? [g.unicode] : [];
+    if (!us.length) continue;
+    const tk = {ha: R((g.advanceWidth || 0) * sc), x_min: R((g.xMin || 0) * sc), x_max: R((g.xMax || 0) * sc), o: ''};
+    for (const cmd of g.path.commands as Array<Record<string, number | string>>) {
+      let t = String(cmd.type).toLowerCase(); if (t === 'c') t = 'b'; tk.o += t + ' ';
+      if (cmd.x !== undefined) tk.o += R(Number(cmd.x) * sc) + ' ' + R(Number(cmd.y) * sc) + ' ';
+      if (cmd.x1 !== undefined) tk.o += R(Number(cmd.x1) * sc) + ' ' + R(Number(cmd.y1) * sc) + ' ';
+      if (cmd.x2 !== undefined) tk.o += R(Number(cmd.x2) * sc) + ' ' + R(Number(cmd.y2) * sc) + ' ';
+    }
+    us.forEach((u) => { glyphs[String.fromCodePoint(u)] = tk; });
+  }
+  return {glyphs, familyName: 'Impact', ascender: R(font.ascender * sc), descender: R(font.descender * sc), underlinePosition: 0, underlineThickness: 0, boundingBox: {xMin: 0, yMin: 0, xMax: 0, yMax: 0}, resolution: 1000};
+};
+let fontP: Promise<Font> | null = null;
+const cargarFuente = () => (fontP ??= fetch(staticFile('fonts/impact.ttf')).then((r) => r.arrayBuffer()).then((b) => new Font(ttfATypeface(b) as never)));
+export const useFuente = () => {
+  const [f, setF] = useState<Font | null>(null);
+  const [h] = useState(() => delayRender('fuente 3D'));
+  useEffect(() => { cargarFuente().then((x) => { setF(x); continueRender(h); }); }, [h]);
+  return f;
+};
+const FuenteCtx = React.createContext<Font | null>(null);
+/* Texto 3D extruido pegado a la cámara (como un titular), entra con spring y gira apenas */
+export const Texto3D: React.FC<{txt: string; d: number; y?: number; size?: number; color?: string; dist?: number}> = ({txt, d, y = 1.05, size = 0.85, color = P.rojo, dist = 10}) => {
+  const fuente = React.useContext(FuenteCtx);
+  const f = useCurrentFrame();
+  const {camera} = useThree();
+  const geo = useMemo(() => { if (!fuente) return null; const g = new TextGeometry(txt, {font: fuente, size, depth: size * 0.32, height: size * 0.32, curveSegments: 6, bevelEnabled: true, bevelThickness: size * 0.04, bevelSize: size * 0.025, bevelSegments: 3} as never); g.center(); return g; }, [fuente, txt, size]);
+  if (!geo) return null;
+  const k = sp(f, d, 11, 0.7);
+  if (k <= 0.001) return null;
+  camera.updateMatrixWorld();
+  const pos = camera.localToWorld(new THREE.Vector3(0, y, -dist));
+  const q = camera.quaternion.clone().multiply(new THREE.Quaternion().setFromEuler(new THREE.Euler(-0.18 + (1 - k) * 1.2, Math.sin((f - d) / 22) * 0.22, -0.05)));
+  return (
+    <mesh geometry={geo} position={pos} quaternion={q} scale={[k, k, k]} castShadow>
+      <meshStandardMaterial color={color} roughness={0.3} metalness={0.15} emissive={color} emissiveIntensity={0.12} />
+    </mesh>
+  );
+};
+const Mundo: React.FC<{children: React.ReactNode; foco?: [number, number, number]}> = ({children, foco = [0, -2.5, 0]}) => <MundoIn foco={foco} fuente={React.useContext(FuenteCtx)}>{children}</MundoIn>;
+const MundoIn: React.FC<{children: React.ReactNode; foco: [number, number, number]; fuente: Font | null}> = ({children, foco, fuente}) => (
   <ThreeCanvas width={1080} height={1920} style={{position: 'absolute', inset: 0}} camera={{fov: 35, position: [0, 0, 14]}} shadows gl={{antialias: true, preserveDrawingBuffer: true}}>
     <ambientLight intensity={0.9} />
     <hemisphereLight args={['#fff6e6', '#c9b99f', 0.7]} />
     <directionalLight position={[4, 9, 7]} intensity={2.1} castShadow shadow-mapSize={[2048, 2048]} shadow-camera-left={-10} shadow-camera-right={10} shadow-camera-top={10} shadow-camera-bottom={-10} />
     <pointLight position={[-6, 3, 6]} intensity={30} color="#ffd9a8" />
     <fog attach="fog" args={['#efe8dc', 16, 34]} />
-    {children}
+    <color attach="background" args={['#efe8dc']} />
+    <FuenteCtx.Provider value={fuente}>{children}</FuenteCtx.Provider>
   </ThreeCanvas>
 );
 const Piso: React.FC<{y: number}> = ({y}) => (
@@ -89,6 +140,7 @@ const PilaGancho: React.FC<{dur: number; vuela: number}> = ({dur, vuela}) => {
     <Mundo>
       <Cam from={[0, 3, 11]} to={[2.6, 4.4, 8.8]} look={[0, -3.2, 0]} dur={dur} />
       <Piso y={-4.2} />
+      <Texto3D txt="830 MIL" d={vuela} y={1.15} size={0.62} />
       {new Array(10).fill(0).map((_, i) => {
         const d = i * 2.2; const k = sp(f, d, 12, 0.6);
         const y = -4.1 + i * 0.16; const fly = i >= 8 ? sp(f, vuela + (i - 8) * 4, 16, 0.9) : 0;
@@ -140,6 +192,7 @@ const Columna: React.FC<{dur: number; marcas: number[]}> = ({dur, marcas}) => {
     <Mundo>
       <Cam from={[-5, 3, 17]} to={[3.5, 3.8, 15.5]} look={[1.4, -1.8, 0]} dur={dur} />
       <Piso y={base} />
+      <Texto3D txt="$1.000.000" d={4} y={1.45} size={0.5} color={P.verde} />
       {partes.map((pt, i) => {
         const h = H * pt.p * k0; const cy = y + h / 2; y += h;
         const m = i > 0 ? marcas[i - 1] : 1e9; const s = i > 0 ? sp(f, m, 13, 0.8) : 0;
@@ -164,6 +217,7 @@ const Grilla: React.FC<{dur: number; d: number}> = ({dur, d}) => {
     <Mundo>
       <Cam from={[0, 15, 10]} to={[2, 13.5, 12]} look={[0, -3, -2.6]} dur={dur} />
       <Piso y={-3.2} />
+      <Texto3D txt="17 DE 100" d={d} y={1.1} size={0.55} />
       {new Array(100).fill(0).map((_, i) => {
         const x = (i % 10) - 4.5, z = Math.floor(i / 10) - 4.5;
         const k = sp(f, i * 0.35, 12, 0.5);
@@ -269,14 +323,15 @@ export const SueldoNeto3D: React.FC = () => {
   const g = (id: string, p: string) => s2f(w(id, p));
   const marcas = [g('descuentos', 'once'), g('descuentos', 'tres de PAMI'), g('descuentos', 'tres de obra')];
   const at = (id: string, t: number) => E[id].de + t;
+  const fuente = useFuente();
   return (
+    <FuenteCtx.Provider value={fuente}>
     <AbsoluteFill>
       <Papel />
       <Audio src={staticFile('sfx/musica.wav')} volume={0.2} />
       <Esc3 id="gancho" whip={false}>
         <PilaGancho dur={len('gancho')} vuela={g('gancho', 'ochocientos')} />
         <Encabezado kicker="// sueldo · el gancho" frase={VOZ.gancho.texto} clave={['millón']} dur={len('gancho')} />
-        <Titulo texto="830 mil" d={g('gancho', 'ochocientos')} size={280} top={560} color={P.rojo} />
         <Sticker texto="¿y el resto?" x={560} y={860} rot={7} d={g('gancho', '¿Y')} fondo={P.tinta} />
       </Esc3>
       <Esc3 id="recibo">
@@ -294,7 +349,6 @@ export const SueldoNeto3D: React.FC = () => {
       <Esc3 id="total">
         <Grilla dur={len('total')} d={g('total', 'diecisiete')} />
         <Encabezado kicker="// la cuenta" frase={VOZ.total.texto} clave={['cien']} dur={len('total')} />
-        <Titulo texto="17 de 100" d={g('total', 'diecisiete')} size={230} top={560} color={P.rojo} />
       </Esc3>
       <Esc3 id="aguinaldo">
         <Aguinaldo3D dur={len('aguinaldo')} d={g('aguinaldo', 'mismo')} />
@@ -322,5 +376,6 @@ export const SueldoNeto3D: React.FC = () => {
       <Progreso total={s2f(DUR3D)} />
       <div style={{position: 'absolute', bottom: 60, left: 80, fontFamily: F.mono, fontSize: 24, color: P.mut}}>aportes: ley 24.241, 19.032 y 23.660 · sin ganancias</div>
     </AbsoluteFill>
+    </FuenteCtx.Provider>
   );
 };
