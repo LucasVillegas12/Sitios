@@ -9,6 +9,22 @@
  },
  {
   "sitio": "fitcuenta",
+  "fecha": "2026-12-08",
+  "corrida": "corrida nocturna",
+  "hizo": "herramienta 22, volumen de entrenamiento semanal (ficha, lib/volumen.ts con tests, componente, página en /fuerza/, inicio y enlaces desde 1RM y tabla RPE). Publicada.",
+  "controles": "npm ci, typecheck, test y build pasaron.",
+  "sigue": "backlog sin pendientes; investigar 5 herramientas nuevas."
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-08",
+  "corrida": "corrida nocturna",
+  "hizo": "backlog sin pendientes, así que investigué y sumé 5 herramientas (23-27: superávit calórico, creatina, ayuno intermitente, cafeína, DOTS/Wilks) con puntaje.",
+  "controles": "npm ci, typecheck, test y build pasaron en main.",
+  "sigue": "herramienta 23, superávit calórico."
+ },
+ {
+  "sitio": "fitcuenta",
   "fecha": "2026-12-07",
   "corrida": "corrida Vigía",
   "hizo": "enlacé calorías quemadas desde calorías, déficit y agua; la marqué publicada.",
