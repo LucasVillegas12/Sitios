@@ -8,3 +8,5 @@ node_modules/
 .fito-vigia.log
 
 videos/**/*.mp4
+.uso.json
+.uso.subido

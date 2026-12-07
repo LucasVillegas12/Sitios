@@ -13,7 +13,16 @@ if (Test-Path $lock) {
 }
 Set-Location $dir
 $check = "Con la herramienta db_get de claude-artifacts lee el documento estado/control del artifact $slug. Responde SOLO la palabra SI si iniciar es true y parar no es true; si no, responde SOLO NO."
-$r = (claude -p $check --model haiku --output-format text --allowedTools "mcp__claude-artifacts__db_get" 2>&1 | Out-String).Trim()
+# Uso de la cuenta (lo guarda el status line en .uso.json): si cambio, se sube a estado/uso en la misma consulta barata
+$usoF = Join-Path $dir '.uso.json'; $usoM = Join-Path $dir '.uso.subido'
+$tools = "mcp__claude-artifacts__db_get"
+if ((Test-Path $usoF) -and (-not (Test-Path $usoM) -or (Get-Item $usoF).LastWriteTime -gt (Get-Item $usoM).LastWriteTime)) {
+  $u = [IO.File]::ReadAllText($usoF)
+  $check = "Primero: con db_get lee estado/uso del artifact $slug y escribilo con db_write op set (con ifVersion si existe) con exactamente estos datos: $u . Despues: " + $check
+  $tools = "mcp__claude-artifacts__db_get,mcp__claude-artifacts__db_write"
+  Set-Content $usoM (Get-Date)
+}
+$r = (claude -p $check --model haiku --output-format text --allowedTools $tools 2>&1 | Out-String).Trim()
 if ($r -notmatch '^\s*SI\b') { exit 0 }
 
 Set-Content $lock $PID
