@@ -19,17 +19,55 @@ async function sesion(req, env) {
 }
 function agente(req, env) { return env.AGENT_KEY && req.headers.get('authorization') === 'Bearer ' + env.AGENT_KEY; }
 
-async function despertar(env, motivo) {
+async function despertar(env, motivo, extra = {}) {
   // Avoid repeated triggers: at most one every 45 s (the workflow queues runs in its concurrency group)
   const ult = +(await getConf(env, 'despertado') || 0);
   if (Date.now() - ult < 45000) return 'ya';
   await setConf(env, 'despertado', String(Date.now()));
   const r = await fetch(`https://api.github.com/repos/${env.GH_REPO}/dispatches`, {
     method: 'POST',
-    headers: { authorization: 'Bearer ' + env.GH_TOKEN, accept: 'application/vnd.github+json', 'user-agent': 'fito-nube', 'content-type': 'application/json' },
-    body: JSON.stringify({ event_type: 'fito', client_payload: { motivo } }),
+    headers: { authorization: 'Bearer ' + String(env.GH_TOKEN || '').trim(), accept: 'application/vnd.github+json', 'user-agent': 'fito-nube', 'content-type': 'application/json' },
+    body: JSON.stringify({ event_type: 'fito', client_payload: { motivo, ...extra } }),
   });
   return r.ok ? 'ok' : 'error ' + r.status;
+}
+
+// Instant reply: Fito answers in seconds with Workers AI and decides whether to wake the team (GitHub)
+async function leerDoc(env, p) { const r = await env.DB.prepare('SELECT data FROM docs WHERE path=?').bind(p).first(); return r ? JSON.parse(r.data) : null; }
+async function responder(env, msg) {
+  const [actual, plan, control] = await Promise.all(['estado/actual', 'estado/plan', 'estado/control'].map(p => leerDoc(env, p)));
+  const { results: ag } = await env.DB.prepare("SELECT data FROM docs WHERE path LIKE 'agentes/%'").all();
+  const { results: vi } = await env.DB.prepare("SELECT path,data FROM docs WHERE path LIKE 'videos/%' ORDER BY t DESC LIMIT 8").all();
+  const { results: ch } = await env.DB.prepare("SELECT data FROM docs WHERE path LIKE 'chat/%' ORDER BY t DESC LIMIT 12").all();
+  const equipo = ag.map(r => JSON.parse(r.data)).map(a => `${a.nombre}: ${a.estado || ''} · ${a.haciendo || a.ultimo || ''}`).join('
+');
+  const videos = vi.map(r => JSON.parse(r.data)).map(v => `${v.titulo} (${v.cuenta}, ${v.estado}${v.nota ? ', ' + v.nota : ''})`).join('
+');
+  const hist = ch.map(r => JSON.parse(r.data)).reverse().filter(m => m.rol === 'u' || m.rol === 'a').map(m => ({ role: m.rol === 'u' ? 'user' : 'assistant', content: String(m.texto).slice(0, 600) }));
+  const sys = `Sos Fito, el agente de Lucas (Argentina) que maneja un equipo de agentes: Espía (investiga lo viral), Guionista, Editor de video (voz de Fernando), Revisor, Social (textos para publicar), Analista (métricas) y Constructor (sitios de herramientas como FitCuenta). Cuentas: Guita fácil (finanzas, IG/TikTok/YouTube @guitafacil.oficial) y FitCuenta. Hablás en español rioplatense, cálido y MUY breve (1 a 3 oraciones), sin emojis. Nunca inventes resultados: usá solo estos datos.
+Estado: ${JSON.stringify(actual || {}).slice(0, 600)}
+Control: corriendo=${!!(control && control.corriendo)}
+Plan: ${plan ? (plan.fecha + ' · ' + (plan.pasos || []).map(p => p.agente + (p.hecho ? ' ✓' : ' …')).join(', ') + (plan.pendientes ? ' · pendientes: ' + plan.pendientes.join(' | ') : '')).slice(0, 900) : 'sin plan'}
+Equipo:
+${equipo.slice(0, 1200)}
+Videos:
+${videos.slice(0, 900)}
+Respondé SOLO un JSON: {"texto": "<respuesta para Lucas>", "trabajar": true|false, "tarea": "<si trabajar: qué hay que hacer, claro y concreto>"}. trabajar=true si Lucas pide hacer, crear, cambiar, investigar, arrancar o publicar algo (el equipo lo hace en la nube y tarda minutos: decile que arrancás ya). trabajar=false si solo pregunta o charla. Para publicar en redes, Lucas tiene que confirmar explícitamente.`;
+  let out = null;
+  try {
+    const r = await env.AI.run('@cf/meta/llama-3.3-70b-instruct-fp8-fast', { messages: [{ role: 'system', content: sys }, ...hist.slice(-10)], max_tokens: 400, response_format: { type: 'json_object' } });
+    const raw = typeof r.response === 'string' ? r.response : JSON.stringify(r.response);
+    out = JSON.parse(raw.slice(raw.indexOf('{'), raw.lastIndexOf('}') + 1));
+  } catch (e) { out = null; }
+  if (!out || !out.texto) out = { texto: 'Te leí. Lo paso al equipo y arranco.', trabajar: true, tarea: msg.texto };
+  const t = Date.now();
+  await putDoc(env, 'chat/a' + t, { id: 'a' + t, rol: 'a', texto: String(out.texto).slice(0, 1200), t });
+  await putDoc(env, 'chat/' + msg.id, { ...msg, respondido: true, pedido: !!out.trabajar, hecho: !out.trabajar });
+  if (out.trabajar) {
+    await putDoc(env, 'estado/control', { ...(control || {}), iniciar: true, t });
+    return despertar(env, 'chat', { tarea: String(out.tarea || msg.texto).slice(0, 1500) });
+  }
+  return 'charla';
 }
 
 async function putDoc(env, path, data) {
@@ -111,8 +149,8 @@ export default {
         let desperto = null;
         // From the app: a new message from Lucas or "iniciar" wakes Fito up straight away
         if (yo && !bot) {
-          if (path.startsWith('chat/') && data.rol === 'u') desperto = await despertar(env, 'chat');
-          if (path === 'estado/control' && data.iniciar) desperto = await despertar(env, 'iniciar');
+          if (path.startsWith('chat/') && data.rol === 'u' && !data.respondido) desperto = await responder(env, data);
+          if (path === 'estado/control' && data.iniciar && !data.corriendo) desperto = await despertar(env, 'iniciar');
         }
         return json({ ok: true, desperto });
       }

@@ -247,7 +247,7 @@ const api=(m,p,b)=>fetch(p,{method:m,headers:{'content-type':'application/json'}
 const snapDoc=p=>({data:()=>docs.get(p)??null});
 const snapCol=c=>({docs:[...docs.entries()].filter(([k])=>k.startsWith(c+'/')).map(([,v])=>({data:()=>v}))});
 function emit(paths){for(const s of subs){if(paths.some(p=>s.doc?p===s.doc:p.startsWith(s.col+'/')))s.cb(s.doc?snapDoc(s.doc):snapCol(s.col))}}
-async function poll(){try{const r=await api('GET','/api/all?desde='+desde);if(r.docs&&r.docs.length){r.docs.forEach(d=>{docs.set(d.path,d.data);desde=Math.max(desde,d.t)});emit(r.docs.map(d=>d.path))}}catch(e){}setTimeout(poll,document.hidden?15000:2500)}
+window.__fitoPoll=()=>{clearTimeout(window.__pt);poll()};async function poll(){try{const r=await api('GET','/api/all?desde='+desde);if(r.docs&&r.docs.length){r.docs.forEach(d=>{docs.set(d.path,d.data);desde=Math.max(desde,d.t)});emit(r.docs.map(d=>d.path))}}catch(e){}window.__pt=setTimeout(poll,document.hidden?15000:(document.querySelector('.typing')?700:2500))}
 const doc=p=>({onSnapshot(cb){subs.push({doc:p,cb});if(docs.has(p))cb(snapDoc(p))},set(v){docs.set(p,v);emit([p]);return api('PUT','/api/doc/'+encodeURIComponent(p),v)}});
 const col=c=>{const o={doc:id=>doc(c+'/'+id),orderBy:()=>o,limit:()=>o,onSnapshot(cb){subs.push({col:c,cb});cb(snapCol(c))}};return o};
 const DB={doc,collection:col};
@@ -298,7 +298,7 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function baja(){requestAnimationFrame(()=>chat.scrollTo({top:chat.scrollHeight,behavior:reduce?'auto':'smooth'}))}
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 async function tipear(e,text){const tx=e.querySelector('.tx');e.dataset.typing=1;if(reduce){tx.textContent=text}else{const paso=Math.max(1,Math.ceil(text.length/90));for(let i=0;i<=text.length;i+=paso){tx.textContent=text.slice(0,i);$('say').textContent=text.slice(0,i);if(i%(paso*6)===0)chat.scrollTop=chat.scrollHeight;await wait(22)}tx.textContent=text}delete e.dataset.typing;$('say').textContent=text}
-async function save(m){if(msgs.some(x=>x.id===m.id))return;msgs.push(m);render();if(db)try{await db.collection('chat').doc(m.id).set(m)}catch(e){}}
+async function save(m){if(msgs.some(x=>x.id===m.id))return;msgs.push(m);render();if(db)try{await db.collection('chat').doc(m.id).set(m);window.__fitoPoll&&window.__fitoPoll()}catch(e){}}
 async function setCtrl(p){ctrl={...ctrl,...p,t:Date.now()};render();if(db)try{await db.doc('estado/control').set(ctrl)}catch(e){}}
 let ultimoU=null;
 const tools=[
@@ -318,10 +318,7 @@ No inventes resultados: contá solo lo que figura en el estado y los datos. Esta
 async function enviar(texto){
   texto=texto.trim();if(!texto)return;
   const m={id:'m'+Date.now(),rol:'u',texto,t:Date.now(),pedido:false,hecho:false};ultimoU=m;await save(m);
-  if(!sample){
-    if(/\b(par[aá]|fren|stop|deten)/i.test(texto))await setCtrl({parar:true,iniciar:false});
-    else if(/\b(arranc|inici|labur|empez|despert|trabaj|hac|arm|investig)/i.test(texto)){m.pedido=true;await setCtrl({iniciar:true,parar:false,activo:true})}
-    await save({id:'r'+Date.now(),rol:'r',texto:'Recibido: Fito ya se está despertando.',t:Date.now()});return}
+  if(!sample){m.pedido=false;setS('pensando');chat.dataset.busy=1;const ty=el('div','m a typing');ty.innerHTML='<span></span><span></span><span></span>';chat.append(ty);baja();const n0=msgs.length;const fin=()=>{chat.querySelector('.typing')?.remove();delete chat.dataset.busy;setS(base)};const chk=setInterval(()=>{if(msgs.slice(n0).some(x=>x.rol==='a')){clearInterval(chk);fin()}},300);setTimeout(()=>{clearInterval(chk);fin()},40000);return}
   chat.dataset.busy=1;await wait(250);setS('pensando');const t0=Date.now();const ty=el('div','m a typing');ty.innerHTML='<span></span><span></span><span></span>';chat.append(ty);baja();
   try{
     const hist=msgs.slice(-14).filter(x=>x.rol!=='r').map(x=>({role:x.rol==='u'?'user':'assistant',content:x.texto}));

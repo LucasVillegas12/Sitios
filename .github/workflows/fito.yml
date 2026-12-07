@@ -38,6 +38,7 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           FITO_URL: ${{ secrets.FITO_URL }}
           FITO_KEY: ${{ secrets.FITO_KEY }}
+          FITO_TAREA: ${{ github.event.client_payload.tarea }}
         run: node agentes/nube.mjs "${{ github.event.client_payload.motivo || inputs.motivo || 'manual' }}"
       - name: Guardar
         if: always()
