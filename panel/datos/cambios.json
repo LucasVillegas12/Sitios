@@ -2,6 +2,12 @@
  {
   "sitio": "fitcuenta",
   "fecha": "2026-12-07",
+  "momento": "2026-12-07T07:10:43+00:00",
+  "mensaje": "FitCuenta: índice cintura-cadera y cintura-altura"
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-07",
   "momento": "2026-12-07T06:11:02+00:00",
   "mensaje": "FitCuenta: corrige casos de pasos y diario"
  },
@@ -202,11 +208,5 @@
   "fecha": "2026-12-06",
   "momento": "2026-12-06T05:08:28+00:00",
   "mensaje": "FitCuenta: enlazar déficit calórico desde calorías e IMC y publicarla"
- },
- {
-  "sitio": "fitcuenta",
-  "fecha": "2026-12-06",
-  "momento": "2026-12-06T01:34:58+00:00",
-  "mensaje": "Panel: estado del agente y horarios"
  }
 ]

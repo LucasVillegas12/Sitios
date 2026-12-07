@@ -36,7 +36,7 @@ export default function Zonas() {
             <Segmented label="Usar FC de reposo" value={usarRep} onChange={setUsarRep} options={[{ id: "si", label: "Karvonen" }, { id: "no", label: "Solo % de la máxima" }]} />
             {usarRep === "si" && <NumberCell label="FC en reposo" value={rep} onChange={setRep} unit="lpm" />}
           </div>
-          <p className="note" style={{ margin: "10px 16px" }}>La FC de reposo se mide al despertar, todavía acostado, contando los latidos de un minuto. Promediá tres mañanas.</p>
+          <p className="note" style={{ margin: "10px 16px" }}>La FC de reposo se mide al despertar, todavía acostado, contando los latidos de un minuto. Promediá tres mañanas; para saber a qué hora acostarte, usá la <a href="/salud/calculadora-de-sueno/">calculadora de sueño</a>.</p>
         </form>
         <div className="res" aria-live="polite">
           <div className="card hero">

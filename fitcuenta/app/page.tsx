@@ -16,6 +16,7 @@ export default function Home() {
     ["/cardio/test-de-cooper/", "Test de Cooper", "Tu VO2 máx. con los metros que corrés en 12 minutos."],
     ["/nutricion/calculadora-de-agua/", "Calculadora de agua", "Cuántos litros y vasos tomar por día."],
     ["/nutricion/calculadora-de-imc/", "Calculadora de IMC", "Tu índice de masa corporal y tu peso saludable."],
+    ["/salud/calculadora-de-sueno/", "Calculadora de sueño", "A qué hora dormir para despertar entre ciclos."],
     ["/fuerza/calculadora-1rm/", "Calculadora de 1RM", "Tu repetición máxima y cuánto cargar en cada serie."],
     ["/fuerza/tabla-rpe/", "Tabla RPE", "Cuánto cargar según el RPE y las repeticiones."],
     ["/fuerza/calculadora-de-discos/", "Calculadora de discos", "Qué discos poner de cada lado de la barra."],

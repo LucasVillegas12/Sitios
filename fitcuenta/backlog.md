@@ -24,7 +24,7 @@ Orden = prioridad (según Google Trends del 5 dic 2026 y encaje con el sitio).
 | 17 | Masa magra e índice FFMI — 7/10 | nutricion | publicada |
 | 18 | Calorías por pasos (pasos a km y kcal) — 8/10 | cardio | publicada |
 | 19 | Índice cintura-cadera y cintura-altura (OMS) — 7/10 | nutricion | publicada |
-| 20 | Calculadora de sueño (ciclos de 90 min) — 7/10 | salud | pendiente |
+| 20 | Calculadora de sueño (ciclos de 90 min) — 7/10 | salud | publicada |
 | 21 | Aumento de peso en el embarazo (IOM 2009) — 6/10 | nutricion | pendiente |
 | 22 | Volumen de entrenamiento semanal (series por músculo) — 6/10 | fuerza | pendiente |
 
