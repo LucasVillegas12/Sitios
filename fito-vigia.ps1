@@ -12,6 +12,12 @@ if (Test-Path $lock) {
   Remove-Item $lock -Force
 }
 Set-Location $dir
+# Night shift: from 23:00 on, once per day, Fito plans and approves; the agents work in turn
+$noche = Join-Path $dir '.fito-noche.fecha'
+if ((Get-Date).Hour -ge 23 -and ((-not (Test-Path $noche)) -or ((Get-Content $noche) -ne (Get-Date -Format 'yyyy-MM-dd')))) {
+  Set-Content $noche (Get-Date -Format 'yyyy-MM-dd'); Log "Night shift starts"
+  & (Join-Path $dir 'fito-noche.ps1'); exit 0
+}
 $check = "Con la herramienta db_get de claude-artifacts lee el documento estado/control del artifact $slug. Responde SOLO la palabra SI si iniciar es true y parar no es true; si no, responde SOLO NO."
 # Uso de la cuenta (lo guarda el status line en .uso.json): si cambio, se sube a estado/uso en la misma consulta barata
 $usoF = Join-Path $dir '.uso.json'; $usoM = Join-Path $dir '.uso.subido'
