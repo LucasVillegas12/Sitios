@@ -1,6 +1,7 @@
 export default function Home() {
   const tools = [
     ["/nutricion/calculadora-de-calorias/", "Calculadora de calorías", "Cuánto comer para bajar, mantener o subir de peso."],
+    ["/nutricion/calculadora-tmb/", "Calculadora de TMB", "Tu metabolismo basal con tres fórmulas."],
     ["/nutricion/calculadora-deficit-calorico/", "Calculadora de déficit calórico", "Cuánto tardás en llegar a tu peso meta."],
     ["/nutricion/calculadora-de-macros/", "Calculadora de macros", "Tus gramos de proteína, grasa y carbohidratos."],
     ["/nutricion/calculadora-de-proteinas/", "Calculadora de proteínas", "Cuántos gramos de proteína necesitás por día."],

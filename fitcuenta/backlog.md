@@ -19,7 +19,7 @@ Orden = prioridad (según Google Trends del 5 dic 2026 y encaje con el sitio).
 | 12 | Tabla RPE/RIR a % del 1RM | fuerza | publicada |
 | 13 | Zonas de frecuencia cardíaca (Karvonen, FC máx. de Tanaka) — 9/10 | cardio | publicada |
 | 14 | Calculadora de ritmo de carrera (min/km) y predicción de tiempos (Riegel) — 9/10 | cardio | publicada |
-| 15 | Calculadora de TMB (metabolismo basal) con varias fórmulas — 8/10 | nutricion | pendiente |
+| 15 | Calculadora de TMB (metabolismo basal) con varias fórmulas — 8/10 | nutricion | publicada |
 | 16 | Test de Cooper y VO2 máx. estimado — 7/10 | cardio | pendiente |
 | 17 | Masa magra e índice FFMI — 7/10 | nutricion | pendiente |
 

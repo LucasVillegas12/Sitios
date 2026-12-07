@@ -41,6 +41,14 @@
  },
  {
   "sitio": "fitcuenta",
+  "fecha": "2026-12-07",
+  "corrida": "corrida continua, bloque 6",
+  "hizo": "#15 calculadora de TMB (`/nutricion/calculadora-tmb/`): Mifflin-St Jeor (principal), Harris-Benedict revisada y Katch-McArdle con % de grasa opcional, tabla de gasto por actividad. Enlazada desde calorías; enlaza a grasa corporal.",
+  "controles": "typecheck, 195 tests y build pasan.",
+  "sigue": "#16 test de Cooper, #17 masa magra/FFMI."
+ },
+ {
+  "sitio": "fitcuenta",
   "fecha": "2026-12-06",
   "corrida": "corrida de noche",
   "hizo": "enlacé la calculadora de déficit desde calorías e IMC; #4 marcada \"publicada\".",

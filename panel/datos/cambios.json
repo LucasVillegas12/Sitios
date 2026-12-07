@@ -2,6 +2,12 @@
  {
   "sitio": "fitcuenta",
   "fecha": "2026-12-06",
+  "momento": "2026-12-06T21:55:20-03:00",
+  "mensaje": "Calculadora de ritmo de carrera con parciales y Riegel"
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-06",
   "momento": "2026-12-06T21:53:31-03:00",
   "mensaje": "Zonas de frecuencia cardíaca (Tanaka y Karvonen)"
  },
