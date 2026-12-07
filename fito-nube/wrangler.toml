@@ -18,8 +18,8 @@ crons = ["0 2 * * *"]
 [[d1_databases]]
 binding = "DB"
 database_name = "fito"
-database_id = "PENDIENTE"
+database_id = "218c185d-25a2-422f-90aa-4e2a8ba86e51"
 
 [[kv_namespaces]]
 binding = "BLOBS"
-id = "PENDIENTE"
+id = "d7a83919c8f144099231e613a1e5b5d8"
