@@ -8,6 +8,7 @@ export default function Home() {
     ["/nutricion/calculadora-peso-ideal/", "Calculadora de peso ideal", "Tu peso ideal según tu altura y sexo."],
     ["/nutricion/calculadora-grasa-corporal/", "Calculadora de grasa corporal", "Tu porcentaje de grasa con cinta métrica."],
     ["/nutricion/calculadora-ffmi/", "Calculadora de FFMI", "Tu masa magra y tu índice de masa libre de grasa."],
+    ["/nutricion/indice-cintura-cadera/", "Índice cintura-cadera", "Tu riesgo por grasa abdominal con cinta métrica."],
     ["/nutricion/calorias-quemadas/", "Calorías quemadas", "Cuánto gastás caminando, corriendo o en bici."],
     ["/cardio/calorias-por-pasos/", "Calorías por pasos", "Tus pasos del día en km y calorías."],
     ["/cardio/zonas-frecuencia-cardiaca/", "Zonas de frecuencia cardíaca", "Tus latidos para cada zona de entrenamiento."],

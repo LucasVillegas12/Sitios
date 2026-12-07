@@ -81,6 +81,22 @@
  },
  {
   "sitio": "fitcuenta",
+  "fecha": "2026-12-07",
+  "corrida": "corrida de noche (2)",
+  "hizo": "",
+  "controles": "npm ci, typecheck, test (225 ok) y build pasan.",
+  "sigue": ""
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-07",
+  "corrida": "corrida nocturna",
+  "hizo": "herramienta 19, índice cintura-cadera y cintura-altura (ficha, lib/cintura.ts con tests, componente, página, inicio y enlaces desde IMC y grasa corporal). Publicada.",
+  "controles": "npm ci, typecheck, test y build pasaron.",
+  "sigue": "herramienta 20, calculadora de sueño (ciclos de 90 min)."
+ },
+ {
+  "sitio": "fitcuenta",
   "fecha": "2026-12-06",
   "corrida": "corrida de noche",
   "hizo": "enlacé la calculadora de déficit desde calorías e IMC; #4 marcada \"publicada\".",

@@ -63,7 +63,7 @@ export default function Grasa() {
           <h2>Cómo se calcula</h2>
           <p className="formula">{f ? "% grasa = 495 / (1,29579 − 0,35004 × log10(cintura + cadera − cuello) + 0,22100 × log10(altura)) − 450" : "% grasa = 495 / (1,0324 − 0,19077 × log10(cintura − cuello) + 0,15456 × log10(altura)) − 450"}</p>
           <p>Es el método de la Marina de Estados Unidos, publicado por Hodgdon y Beckett (Naval Health Research Center, 1984), con medidas en centímetros. Los kilos de grasa son el peso por ese porcentaje y el resto es masa magra. Las categorías son las del American Council on Exercise (ACE).</p>
-          <p>Para comparar con tu IMC usá la <a href="/nutricion/calculadora-de-imc/">calculadora de IMC</a>, y para ver cuánta proteína necesitás según tu peso, la <a href="/nutricion/calculadora-de-proteinas/">calculadora de proteínas</a>. Con tu porcentaje podés sacar tu masa magra y tu índice de músculo en la <a href="/nutricion/calculadora-ffmi/">calculadora de FFMI</a>.</p>
+          <p>Para comparar con tu IMC usá la <a href="/nutricion/calculadora-de-imc/">calculadora de IMC</a>, y para ver cuánta proteína necesitás según tu peso, la <a href="/nutricion/calculadora-de-proteinas/">calculadora de proteínas</a>. Con tu porcentaje podés sacar tu masa magra y tu índice de músculo en la <a href="/nutricion/calculadora-ffmi/">calculadora de FFMI</a>. Con la misma cinta podés ver tu <a href="/nutricion/indice-cintura-cadera/">índice cintura-cadera</a>.</p>
           <p className="note">Es una estimación: frente a métodos de laboratorio suele errar por unos 3 a 4 puntos, y un centímetro mal medido en la cintura cambia el resultado. No sirve durante el embarazo ni para menores de 18 años.</p>
         </div>
       </section>
