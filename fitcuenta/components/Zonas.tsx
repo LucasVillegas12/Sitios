@@ -69,7 +69,7 @@ export default function Zonas() {
           <p className="formula">FC máx = 208 − 0,7 × edad</p>
           <p>Con la FC de reposo usamos el método de Karvonen, que reparte las zonas sobre la reserva cardíaca (máxima menos reposo) y se ajusta mejor a tu estado físico.</p>
           <p className="formula">FC objetivo = reposo + (máx − reposo) × intensidad</p>
-          <p>Como referencia, el Colegio Americano de Medicina del Deporte (ACSM) considera moderado trabajar entre el 40 y el 59 % de la reserva y vigoroso entre el 60 y el 89 %. Para sumar el gasto de cada sesión, mirá las <a href="/nutricion/calorias-quemadas/">calorías quemadas</a>; si corrés, sacá tus parciales con la <a href="/cardio/calculadora-ritmo-carrera/">calculadora de ritmo</a>.</p>
+          <p>Como referencia, el Colegio Americano de Medicina del Deporte (ACSM) considera moderado trabajar entre el 40 y el 59 % de la reserva y vigoroso entre el 60 y el 89 %. Para sumar el gasto de cada sesión, mirá las <a href="/nutricion/calorias-quemadas/">calorías quemadas</a>; si corrés, sacá tus parciales con la <a href="/cardio/calculadora-ritmo-carrera/">calculadora de ritmo</a> y medí tu VO2 máx. con el <a href="/cardio/test-de-cooper/">test de Cooper</a>.</p>
           <p className="note">Fuentes: Tanaka, Monahan y Seals, Journal of the American College of Cardiology, 2001; Karvonen, Kentala y Mustala, 1957; Garber y colaboradores, posición del ACSM, Medicine &amp; Science in Sports &amp; Exercise, 2011. Las fórmulas por edad pueden errar en 10 latidos o más. Betabloqueantes y otros medicamentos bajan la frecuencia cardíaca: en ese caso las zonas por porcentaje no sirven. Si tenés una enfermedad cardíaca, pedí indicación a tu médico.</p>
         </div>
       </section>

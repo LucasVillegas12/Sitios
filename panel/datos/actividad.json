@@ -49,6 +49,14 @@
  },
  {
   "sitio": "fitcuenta",
+  "fecha": "2026-12-07",
+  "corrida": "corrida continua, bloque 7",
+  "hizo": "#16 test de Cooper (`/cardio/test-de-cooper/`): VO2 máx. (Cooper 1968), ritmo, METs y tabla de metros por VO2. Sin clasificación por edad/sexo hasta tener normas de fuente primaria. Enlazado desde ritmo y zonas.",
+  "controles": "typecheck, 204 tests y build pasan.",
+  "sigue": "#17 masa magra/FFMI."
+ },
+ {
+  "sitio": "fitcuenta",
   "fecha": "2026-12-06",
   "corrida": "corrida de noche",
   "hizo": "enlacé la calculadora de déficit desde calorías e IMC; #4 marcada \"publicada\".",

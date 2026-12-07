@@ -96,7 +96,7 @@ export default function Ritmo() {
           <p className="formula">Ritmo = tiempo ÷ distancia · Velocidad = distancia ÷ tiempo</p>
           <p>Para estimar otras distancias usamos la fórmula de Riegel, que ajusta el tiempo porque el ritmo baja a medida que la carrera se alarga.</p>
           <p className="formula">Tiempo 2 = tiempo 1 × (distancia 2 ÷ distancia 1)<sup>1,06</sup></p>
-          <p>Para ajustar la intensidad de cada entrenamiento, calculá tus <a href="/cardio/zonas-frecuencia-cardiaca/">zonas de frecuencia cardíaca</a>, y para saber cuánto gastás, las <a href="/nutricion/calorias-quemadas/">calorías quemadas</a>.</p>
+          <p>Para ajustar la intensidad de cada entrenamiento, calculá tus <a href="/cardio/zonas-frecuencia-cardiaca/">zonas de frecuencia cardíaca</a>, y para saber cuánto gastás, las <a href="/nutricion/calorias-quemadas/">calorías quemadas</a>. Para medir tu estado físico, probá el <a href="/cardio/test-de-cooper/">test de Cooper</a>.</p>
           <p className="note">Fuente: Riegel, «Athletic records and human endurance», American Scientist, 1981. Media maratón de 21,0975 km y maratón de 42,195 km, según World Athletics. No contempla desnivel, calor ni viento.</p>
         </div>
       </section>

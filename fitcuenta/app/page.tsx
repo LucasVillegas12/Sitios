@@ -10,6 +10,7 @@ export default function Home() {
     ["/nutricion/calorias-quemadas/", "Calorías quemadas", "Cuánto gastás caminando, corriendo o en bici."],
     ["/cardio/zonas-frecuencia-cardiaca/", "Zonas de frecuencia cardíaca", "Tus latidos para cada zona de entrenamiento."],
     ["/cardio/calculadora-ritmo-carrera/", "Ritmo de carrera", "Tu ritmo por km y tu tiempo en 5K, 10K y maratón."],
+    ["/cardio/test-de-cooper/", "Test de Cooper", "Tu VO2 máx. con los metros que corrés en 12 minutos."],
     ["/nutricion/calculadora-de-agua/", "Calculadora de agua", "Cuántos litros y vasos tomar por día."],
     ["/nutricion/calculadora-de-imc/", "Calculadora de IMC", "Tu índice de masa corporal y tu peso saludable."],
     ["/fuerza/calculadora-1rm/", "Calculadora de 1RM", "Tu repetición máxima y cuánto cargar en cada serie."],

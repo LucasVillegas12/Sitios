@@ -20,7 +20,7 @@ Orden = prioridad (según Google Trends del 5 dic 2026 y encaje con el sitio).
 | 13 | Zonas de frecuencia cardíaca (Karvonen, FC máx. de Tanaka) — 9/10 | cardio | publicada |
 | 14 | Calculadora de ritmo de carrera (min/km) y predicción de tiempos (Riegel) — 9/10 | cardio | publicada |
 | 15 | Calculadora de TMB (metabolismo basal) con varias fórmulas — 8/10 | nutricion | publicada |
-| 16 | Test de Cooper y VO2 máx. estimado — 7/10 | cardio | pendiente |
+| 16 | Test de Cooper y VO2 máx. estimado — 7/10 | cardio | publicada (falta clasificación por edad y sexo con fuente primaria) |
 | 17 | Masa magra e índice FFMI — 7/10 | nutricion | pendiente |
 
 Investigación del 7 dic 2026 (13-17): sin acceso a volúmenes reales. Puntaje = demanda inferida (cuántos sitios en español la tienen: Omni, miniwebtool, enfaf, hacecuentas, fitgeneration, campus.coach) + encaje con el sitio + facilidad con fuente primaria. Validar con Keyword Planner cuando haya acceso. Huecos vistos: zonas sin aviso de betabloqueantes ni FC de reposo; ritmo sin tabla de parciales; TMB sin comparar fórmulas; Cooper sin tablas por edad y sexo.
