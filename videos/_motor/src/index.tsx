@@ -4,6 +4,7 @@ import {Papel, Camara, Encabezado, Titulo, Sticker, Tarjeta3D, Marcador, Progres
 
 /* Reel: sueldo neto (Plata clara). Escenas con tiempos en segundos. */
 import voz from './voz.json';
+import {SueldoNeto3D, DUR3D} from './reel3d';
 type Esc = {de: number; a: number};
 const ORDEN = ['gancho', 'recibo', 'descuentos', 'total', 'aguinaldo', 'calcu', 'cta'] as const;
 const E: Record<string, Esc> = {};
@@ -186,4 +187,4 @@ export const SueldoNeto: React.FC = () => {
   );
 };
 
-registerRoot(() => <Composition id="SueldoNeto" component={SueldoNeto} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR)} />);
+registerRoot(() => <><Composition id="SueldoNeto" component={SueldoNeto} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR)} /><Composition id="SueldoNeto3D" component={SueldoNeto3D} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR3D)} /></>);
