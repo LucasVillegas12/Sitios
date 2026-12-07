@@ -23,9 +23,11 @@ if ((Test-Path $usoF) -and (-not (Test-Path $usoM) -or (Get-Item $usoF).LastWrit
   Set-Content $usoM (Get-Date)
 }
 $r = (claude -p $check --model haiku --output-format text --allowedTools $tools 2>&1 | Out-String).Trim()
-if ($r -notmatch '^\s*SI\b') { exit 0 }
+Log ("Chequeo: " + $r.Substring(0,[Math]::Min(200,$r.Length)))
+if ($r -notmatch '^\s*SI\b') { if ($r -notmatch '^\s*NO\b') { Log ("Chequeo raro: " + $r.Substring(0,[Math]::Min(300,$r.Length))) }; exit 0 }
 
 Set-Content $lock $PID
+$perm = @("--permission-mode","acceptEdits","--allowedTools","Read,Write,Edit,Glob,Grep,ArtifactData,mcp__claude-artifacts__db_get,mcp__claude-artifacts__db_list,mcp__claude-artifacts__db_write,mcp__claude-artifacts__upload_asset,Bash(git:*),PowerShell(git:*),Bash(npm:*),PowerShell(npm:*),Bash(npx:*),PowerShell(npx:*),Bash(node:*),PowerShell(node:*),WebSearch,WebFetch")
 Log "Arranca Fito"
 try {
   $prompt = @"
@@ -36,10 +38,10 @@ Antes de cada paso relee estado/control: si parar es true, commit y push a main,
 Al terminar cada bloque: commit y push a main, mensaje en el chat, actualiza estado/datos. Al final: corriendo:false, estado:"durmiendo".
 "@
   # Corrida 1: todo menos videos (esfuerzo normal)
-  claude -p ($prompt + "`nEn esta corrida NO hagas videos: se hacen en una corrida aparte con esfuerzo alto.") --dangerously-skip-permissions --output-format text *>> $log
+  claude -p ($prompt + "`nEn esta corrida NO hagas videos: se hacen en una corrida aparte con esfuerzo alto.") @perm --output-format text *>> $log
   # Corrida 2: videos con esfuerzo alto, si no se pidio parar
   $vid = "Sos Fito. En C:\Users\lucas\Proyectos\sitios hace git pull y, si estado/control del artifact $slug tiene videos:true y parar no es true, hace el bloque de VIDEOS siguiendo investigacion/plan-produccion-videos.md al nivel de videos/referencias (sin mascota, minimo 3 rondas de autoevaluacion contra la checklist). Respeta parar entre pasos. Al terminar: borrador en Reels de la app, novedad en la coleccion novedades, mensaje en el chat, commit y push a main, corriendo:false."
-  claude -p $vid --effort high --dangerously-skip-permissions --output-format text *>> $log
+  claude -p $vid --effort high @perm --output-format text *>> $log
 } finally {
   Remove-Item $lock -Force -ErrorAction SilentlyContinue
   Log "Fito termino"
