@@ -2,6 +2,12 @@
  {
   "sitio": "fitcuenta",
   "fecha": "2026-12-07",
+  "momento": "2026-12-07T08:10:54+00:00",
+  "mensaje": "FitCuenta: calculadora de sueño por ciclos"
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-07",
   "momento": "2026-12-07T07:10:43+00:00",
   "mensaje": "FitCuenta: índice cintura-cadera y cintura-altura"
  },
@@ -202,11 +208,5 @@
   "fecha": "2026-12-06",
   "momento": "2026-12-06T06:09:38+00:00",
   "mensaje": "FitCuenta: calculadora de macros"
- },
- {
-  "sitio": "fitcuenta",
-  "fecha": "2026-12-06",
-  "momento": "2026-12-06T05:08:28+00:00",
-  "mensaje": "FitCuenta: enlazar déficit calórico desde calorías e IMC y publicarla"
  }
 ]
