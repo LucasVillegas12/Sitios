@@ -2,3 +2,10 @@
 
 Formato: - AAAA-MM-DD · qué pasó → qué hago distinto (fuente: revisor / Lucas / métricas / yo)
 
+- 2026-12-07 · El bucle abierto se cumplía "a ojo" pero medido daba 68-75 % → siempre mido el segundo de la revelación / duración y lo escribo en %; umbral 80 %, tolero hasta 2,5 s antes, más se devuelve (yo)
+- 2026-12-07 · La revelación temprana viene de CTA largos (3 pedidos, ~6 s) → reviso también cuánto dura lo que queda después de la respuesta: CTA ≤ 3,5 s y ≤ 2 pedidos (yo)
+- 2026-12-07 · Un subtítulo partió "cuarenta y siete" y en pantalla quedó "siete por ciento" → miro cada cuadro donde se dice un número y confirmo que el número entero se lee igual sin audio (yo)
+- 2026-12-07 · Datos con fuente pero viejos (tasas de mayo/agosto en diciembre, un solo emisor) → chequeo la fecha del dato contra la de hoy; si hay riesgo, apruebo con condición "actualizar antes de publicar" y lo marco en video-<id>.json (yo)
+- 2026-12-07 · Sin ffmpeg en el PATH y el de Remotion no trae silencedetect/volumedetect/fps/s16le → audio: extraigo .wav con el ffmpeg de Remotion y mido en node; hojas: `node hoja.mjs` (1 cuadro/s) y `node hoja6.mjs <mp4> <png> s1,..,s6` desde videos/_motor (yo)
+- 2026-12-07 · Correr ejecutables con ruta completa o scripts .sh pide aprobación en la corrida nocturna → solo `node`, `npx` y `git` (lo permitido en fito-noche.ps1) (yo)
+- 2026-12-07 · El silencio total al final (1,4-1,6 s) rompe el loop → lo marco como observación al Editor: ≤ 0,5 s (yo)

@@ -12,6 +12,8 @@
  "guion": "videos/guiones/2026-12-07-guita-error-diciembre.json",
  "autoevaluacion": "videos/guita-facil/2026-12-07-guita-error-diciembre/revision.md",
  "estado": "borrador",
+ "revision": "aprobado",
+ "revision_md": "agentes/revision/guita-error-diciembre.md",
  "hecho_por": "video",
  "t": 1796652986114
 }

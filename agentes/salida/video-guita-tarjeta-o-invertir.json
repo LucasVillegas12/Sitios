@@ -13,6 +13,8 @@
  "autoevaluacion": "videos/guita-facil/2026-12-07-guita-tarjeta-o-invertir/revision.md",
  "aviso": "Tasas de mayo y agosto 2026: actualizarlas antes de publicar (ver guion, antes_de_publicar).",
  "estado": "borrador",
+ "revision": "aprobado con condición: actualizar tasas antes de publicar",
+ "revision_md": "agentes/revision/guita-tarjeta-o-invertir.md",
  "hecho_por": "video",
  "t": 1796652986114
 }

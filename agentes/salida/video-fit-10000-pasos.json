@@ -12,6 +12,8 @@
  "guion": "videos/guiones/2026-12-07-fit-10000-pasos.json",
  "autoevaluacion": "videos/fitcuenta/2026-12-07-fit-10000-pasos/revision.md",
  "estado": "borrador",
+ "revision": "devuelto: respuesta al 68 % y subtítulo '47 %' partido",
+ "revision_md": "agentes/revision/fit-10000-pasos.md",
  "hecho_por": "video",
  "t": 1796652986114
 }

@@ -56,7 +56,8 @@
     {
       "agente": "revisor",
       "tarea": "Hoja de cuadros de cada reel y checklist (reglas de este plan incluidas). Aprobar o devolver con motivos en agentes/revision/<id>.md.",
-      "hecho": false
+      "hecho": true,
+      "resultado": "Aprobados: guita-error-diciembre y guita-tarjeta-o-invertir (este con condición: actualizar tasas antes de publicar). Devuelto: fit-10000-pasos (respuesta al 68 %, subtítulo de 47 % partido)."
     },
     {
       "agente": "social",

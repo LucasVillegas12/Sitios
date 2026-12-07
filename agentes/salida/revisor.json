@@ -1,0 +1,13 @@
+{
+ "id": "revisor",
+ "nombre": "Revisor",
+ "rol": "Controla cada entrega contra las reglas y la devuelve si falla",
+ "color": "#30d158",
+ "orden": 4,
+ "estado": "listo",
+ "haciendo": "Terminé: 2 reels aprobados y 1 devuelto",
+ "ultimo": "Aprobé guita-error-diciembre y guita-tarjeta-o-invertir (este, actualizando las tasas antes de publicar). Devolví fit-10000-pasos: la respuesta llega al 68 % y el subtítulo del 47 % se lee como 7 %",
+ "lecciones": 7,
+ "leccion": "Mido en % el segundo de la revelación: umbral 80 %, hasta 2,5 s antes se tolera, más se devuelve",
+ "t": 1796662800000
+}
