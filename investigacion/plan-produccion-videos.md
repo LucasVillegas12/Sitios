@@ -62,3 +62,6 @@ Lucas aprobó el estilo del reel de sueldo neto en 3D. Desde ahora todo video se
 - Revisión: mínimo 3 rondas de hojas de frames antes de subir.
 - Pendiente técnico: profundidad de campo y brillo (bloom) con `@react-three/postprocessing`. Hoy deja la escena vacía en el render; investigarlo antes de usarlo.
 - Ideas: elegir de `investigacion/ideas-videos.md`. Gancho fuerte en el primer segundo; temas que no enganchan, como "sueldo neto" a secas, se descartan.
+## Referencia principal = reel @_mati.alvez (desde 2026-12-07)
+Estilo 'noche': usar componentes de videos/_motor/src/noche.tsx, voz con vozts.mjs (subtítulos por palabra), personas/personajes en el medio y nunca al inicio. Tabla completa: investigacion/comparacion-referencia.md. Ejemplo: CafeNoche (src/cafenoche.tsx).
+

@@ -1,0 +1,352 @@
+{
+ "gancho": {
+  "dur": 3.84,
+  "texto": "Mirá: este café te sale más de un millón ochocientos mil pesos.",
+  "palabras": [
+   {
+    "p": "Mirá:",
+    "t": 0
+   },
+   {
+    "p": "este",
+    "t": 0.708
+   },
+   {
+    "p": "café",
+    "t": 0.998
+   },
+   {
+    "p": "te",
+    "t": 1.265
+   },
+   {
+    "p": "sale",
+    "t": 1.393
+   },
+   {
+    "p": "más",
+    "t": 1.649
+   },
+   {
+    "p": "de",
+    "t": 1.846
+   },
+   {
+    "p": "un",
+    "t": 1.962
+   },
+   {
+    "p": "millón",
+    "t": 2.067
+   },
+   {
+    "p": "ochocientos",
+    "t": 2.403
+   },
+   {
+    "p": "mil",
+    "t": 2.995
+   },
+   {
+    "p": "pesos.",
+    "t": 3.204
+   }
+  ]
+ },
+ "anio": {
+  "dur": 2.951837,
+  "texto": "No hoy. En un año, si lo tomás todos los días.",
+  "palabras": [
+   {
+    "p": "No",
+    "t": 0
+   },
+   {
+    "p": "hoy.",
+    "t": 0.29
+   },
+   {
+    "p": "En",
+    "t": 0.824
+   },
+   {
+    "p": "un",
+    "t": 1.033
+   },
+   {
+    "p": "año,",
+    "t": 1.149
+   },
+   {
+    "p": "si",
+    "t": 1.416
+   },
+   {
+    "p": "lo",
+    "t": 1.533
+   },
+   {
+    "p": "tomás",
+    "t": 1.649
+   },
+   {
+    "p": "todos",
+    "t": 1.95
+   },
+   {
+    "p": "los",
+    "t": 2.229
+   },
+   {
+    "p": "días.",
+    "t": 2.403
+   }
+  ]
+ },
+ "cuenta": {
+  "dur": 4.022857,
+  "texto": "Café con medialuna: cinco mil pesos. Por trescientos sesenta y cinco días.",
+  "palabras": [
+   {
+    "p": "Café",
+    "t": 0
+   },
+   {
+    "p": "con",
+    "t": 0.43
+   },
+   {
+    "p": "medialuna:",
+    "t": 0.615
+   },
+   {
+    "p": "cinco",
+    "t": 1.149
+   },
+   {
+    "p": "mil",
+    "t": 1.486
+   },
+   {
+    "p": "pesos.",
+    "t": 1.637
+   },
+   {
+    "p": "Por",
+    "t": 2.055
+   },
+   {
+    "p": "trescientos",
+    "t": 2.252
+   },
+   {
+    "p": "sesenta",
+    "t": 2.763
+   },
+   {
+    "p": "y",
+    "t": 3.123
+   },
+   {
+    "p": "cinco",
+    "t": 3.17
+   },
+   {
+    "p": "días.",
+    "t": 3.471
+   }
+  ]
+ },
+ "total": {
+  "dur": 3.186939,
+  "texto": "Un millón ochocientos veinticinco mil. Sin darte cuenta.",
+  "palabras": [
+   {
+    "p": "Un",
+    "t": 0
+   },
+   {
+    "p": "millón",
+    "t": 0.221
+   },
+   {
+    "p": "ochocientos",
+    "t": 0.546
+   },
+   {
+    "p": "veinticinco",
+    "t": 1.219
+   },
+   {
+    "p": "mil.",
+    "t": 1.811
+   },
+   {
+    "p": "Sin",
+    "t": 2.078
+   },
+   {
+    "p": "darte",
+    "t": 2.287
+   },
+   {
+    "p": "cuenta.",
+    "t": 2.577
+   }
+  ]
+ },
+ "diez": {
+  "dur": 3.186939,
+  "texto": "Y en diez años, más de dieciocho millones, a precio de hoy.",
+  "palabras": [
+   {
+    "p": "Y",
+    "t": 0
+   },
+   {
+    "p": "en",
+    "t": 0.128
+   },
+   {
+    "p": "diez",
+    "t": 0.221
+   },
+   {
+    "p": "años,",
+    "t": 0.418
+   },
+   {
+    "p": "más",
+    "t": 0.766
+   },
+   {
+    "p": "de",
+    "t": 0.964
+   },
+   {
+    "p": "dieciocho",
+    "t": 1.057
+   },
+   {
+    "p": "millones,",
+    "t": 1.544
+   },
+   {
+    "p": "a",
+    "t": 2.09
+   },
+   {
+    "p": "precio",
+    "t": 2.218
+   },
+   {
+    "p": "de",
+    "t": 2.601
+   },
+   {
+    "p": "hoy.",
+    "t": 2.717
+   }
+  ]
+ },
+ "giro": {
+  "dur": 3.343673,
+  "texto": "No te digo que lo dejes. Te digo que sepas cuánto te cuesta.",
+  "palabras": [
+   {
+    "p": "No",
+    "t": 0
+   },
+   {
+    "p": "te",
+    "t": 0.186
+   },
+   {
+    "p": "digo",
+    "t": 0.302
+   },
+   {
+    "p": "que",
+    "t": 0.546
+   },
+   {
+    "p": "lo",
+    "t": 0.662
+   },
+   {
+    "p": "dejes.",
+    "t": 0.801
+   },
+   {
+    "p": "Te",
+    "t": 1.3
+   },
+   {
+    "p": "digo",
+    "t": 1.451
+   },
+   {
+    "p": "que",
+    "t": 1.718
+   },
+   {
+    "p": "sepas",
+    "t": 1.858
+   },
+   {
+    "p": "cuánto",
+    "t": 2.194
+   },
+   {
+    "p": "te",
+    "t": 2.531
+   },
+   {
+    "p": "cuesta.",
+    "t": 2.659
+   }
+  ]
+ },
+ "cta": {
+  "dur": 2.586122,
+  "texto": "Guardalo y mandáselo a quien toma tres por día.",
+  "palabras": [
+   {
+    "p": "Guardalo",
+    "t": 0
+   },
+   {
+    "p": "y",
+    "t": 0.546
+   },
+   {
+    "p": "mandáselo",
+    "t": 0.627
+   },
+   {
+    "p": "a",
+    "t": 1.126
+   },
+   {
+    "p": "quien",
+    "t": 1.207
+   },
+   {
+    "p": "toma",
+    "t": 1.416
+   },
+   {
+    "p": "tres",
+    "t": 1.66
+   },
+   {
+    "p": "por",
+    "t": 1.904
+   },
+   {
+    "p": "día.",
+    "t": 2.078
+   }
+  ]
+ }
+}
