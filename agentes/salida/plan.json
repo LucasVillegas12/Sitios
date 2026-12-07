@@ -68,7 +68,14 @@
     {
       "agente": "fito",
       "tarea": "Resumen de la mañana en el chat, marcar el plan como hecho y escribir lecciones de coordinación.",
-      "hecho": false
+      "hecho": true,
+      "resultado": "Resumen en el chat (chat-1796653538042.json) con opciones para Lucas. Pendiente para la próxima noche: actualizar tasas de guita-tarjeta-o-invertir y rehacer fit-10000-pasos (puntos 1-3 del Revisor)."
     }
+  ],
+  "terminado": true,
+  "pendientes": [
+    "guita-tarjeta-o-invertir: tasas actuales del mismo mes (BCRA plazo fijo + 2-3 emisores de tarjeta); re-render si deja de dar unos $40.000.",
+    "fit-10000-pasos: revelación al 80-85 %, CTA de 2 pedidos ≤ 3,5 s, '47 %' en un solo bloque de subtítulo, transición del chip sin rayita.",
+    "Editor de video: silencio final ≤ 0,5 s y ≤ 6 palabras en pantalla a la vez (observaciones de los reels aprobados)."
   ]
 }
