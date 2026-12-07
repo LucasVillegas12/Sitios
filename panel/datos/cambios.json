@@ -1,6 +1,12 @@
 [
  {
   "sitio": "fitcuenta",
+  "fecha": "2026-12-06",
+  "momento": "2026-12-06T21:49:06-03:00",
+  "mensaje": "Calculadora de discos para la barra publicada"
+ },
+ {
+  "sitio": "fitcuenta",
   "fecha": "2026-12-07",
   "momento": "2026-12-07T00:20:35Z",
   "mensaje": "Agente: publicar siempre en main y modo continuo"

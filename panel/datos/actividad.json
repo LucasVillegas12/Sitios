@@ -17,6 +17,14 @@
  },
  {
   "sitio": "fitcuenta",
+  "fecha": "2026-12-07",
+  "corrida": "corrida continua, bloque 2",
+  "hizo": "#12 tabla RPE (`/fuerza/tabla-rpe/`): carga para una serie y 1RM estimado con RPE, tabla 1-12 reps × RPE 10-6. Base: RIR = 10 − RPE (Zourdos 2016) + promedio Epley/Brzycki/Lombardi, igual que la de 1RM. Enlazada con 1RM y discos.",
+  "controles": "typecheck, 148 tests y build pasan.",
+  "sigue": "backlog vacío → investigar 5 herramientas nuevas."
+ },
+ {
+  "sitio": "fitcuenta",
   "fecha": "2026-12-06",
   "corrida": "corrida de noche",
   "hizo": "enlacé la calculadora de déficit desde calorías e IMC; #4 marcada \"publicada\".",
