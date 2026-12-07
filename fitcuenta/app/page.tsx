@@ -20,6 +20,7 @@ export default function Home() {
     ["/salud/calculadora-de-sueno/", "Calculadora de sueño", "A qué hora dormir para despertar entre ciclos."],
     ["/fuerza/calculadora-1rm/", "Calculadora de 1RM", "Tu repetición máxima y cuánto cargar en cada serie."],
     ["/fuerza/tabla-rpe/", "Tabla RPE", "Cuánto cargar según el RPE y las repeticiones."],
+    ["/fuerza/volumen-de-entrenamiento/", "Volumen semanal", "Cuántas series por semana hacés de cada músculo."],
     ["/fuerza/calculadora-de-discos/", "Calculadora de discos", "Qué discos poner de cada lado de la barra."],
   ];
   return (

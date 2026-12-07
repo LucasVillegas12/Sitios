@@ -89,7 +89,7 @@ export default function Rpe() {
           <h2>Cómo se calcula</h2>
           <p>El RPE (esfuerzo percibido) mide qué tan cerca del fallo terminaste la serie. En la escala basada en repeticiones en reserva (RIR), RPE 10 es que no podías hacer ni una más, RPE 9 que quedaba una, RPE 8 que quedaban dos, y así.</p>
           <p className="formula">RIR = 10 − RPE · Reps hasta el fallo = reps + RIR</p>
-          <p>Con las repeticiones hasta el fallo, el % del 1RM sale del promedio de las fórmulas de Epley, Brzycki y Lombardi, las mismas que usa la <a href="/fuerza/calculadora-1rm/">calculadora de 1RM</a>. Por ejemplo, 5 repeticiones a RPE 8 equivalen a 7 hasta el fallo: un 82,2 % del 1RM.</p>
+          <p>Con las repeticiones hasta el fallo, el % del 1RM sale del promedio de las fórmulas de Epley, Brzycki y Lombardi, las mismas que usa la <a href="/fuerza/calculadora-1rm/">calculadora de 1RM</a>. Para saber cuántas series semanales hacés de cada músculo, usá la <a href="/fuerza/volumen-de-entrenamiento/">calculadora de volumen semanal</a>. Por ejemplo, 5 repeticiones a RPE 8 equivalen a 7 hasta el fallo: un 82,2 % del 1RM.</p>
           <p className="note">Escala RPE con repeticiones en reserva: Zourdos y colaboradores, Journal of Strength and Conditioning Research, 2016. Calcular las reservas es menos preciso en series largas y lejos del fallo, y otras tablas difieren en algunos puntos en las series de muchas repeticiones. Tomalo como punto de partida y ajustá según cómo se mueve la barra.</p>
         </div>
       </section>
