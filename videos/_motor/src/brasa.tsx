@@ -203,11 +203,9 @@ export const CafeBrasa: React.FC<{paleta?: string}> = ({paleta = 'brasa'}) => {
         <Audio src={staticFile('sfx/musica.wav')} volume={0.16} loop />
         <Escena id="gancho" claves={['nunca', 'cuenta']}>
           <PanelB titulo="CHAT CON FITO" chip="CALCULANDO" y={470} d={0}><Chat /></PanelB>
-          <Etiqueta txt="NUNCA HICISTE LA CUENTA" d={w('gancho', 'nunca')} />
         </Escena>
         <Escena id="yo" claves={['anoche']}>
           <Personaje d={0} />
-          <Etiqueta txt="ANOCHE" d={w('yo', 'anoche')} />
         </Escena>
         <Escena id="dia" claves={['cinco']}>
           <PanelB titulo="TICKET · CAFETERÍA" chip="HOY" y={470} d={0}>
@@ -215,15 +213,12 @@ export const CafeBrasa: React.FC<{paleta?: string}> = ({paleta = 'brasa'}) => {
             <div style={{display: 'flex', justifyContent: 'space-between', marginTop: 18, fontSize: 48, fontWeight: 900}}><span>Total</span><span style={{color: B.naranja}}>$5.000</span></div>
           </PanelB>
           <Sello txt="POR DÍA" d={w('dia', 'cinco')} top={1080} />
-          <Etiqueta txt="PARECE NADA" d={w('dia', 'parece')} />
         </Escena>
         <Escena id="mes" claves={['ciento']}>
           <PanelB titulo="ESTE MES" chip="SUMANDO" y={470} d={0}><Mes d={3} /></PanelB>
-          <Etiqueta txt="$150.000 AL MES" d={w('mes', 'ciento')} />
         </Escena>
         <Escena id="anio" claves={['millón']}>
           <Numero txt="$1.825.000" d={2} top={460} size={1.05} />
-          <Etiqueta txt="EN UN AÑO" d={w('anio', 'año')} />
         </Escena>
         <Escena id="diez" claves={['dieciocho']}>
           <PanelB titulo="TU CAFÉ · 10 AÑOS" chip="A PRECIO DE HOY" y={470} d={0}><Diez d={4} /></PanelB>
@@ -231,13 +226,10 @@ export const CafeBrasa: React.FC<{paleta?: string}> = ({paleta = 'brasa'}) => {
         </Escena>
         <Escena id="giro" claves={['cuesta']}>
           <Personaje d={0} />
-          <Etiqueta txt="CUÁNTO TE CUESTA" d={w('giro', 'cuesta')} />
         </Escena>
         <Escena id="cta" claves={['mandáselo', 'tres']}>
           <PanelB titulo="ENVIAR A" chip="GUARDADO" y={470} d={0}><Enviar d={w('cta', 'mandáselo')} /></PanelB>
-          <Etiqueta txt="TOCÁ ABAJO ↓" d={w('cta', 'próximo')} />
         </Escena>
-        <Marca />
         {ORDEN.slice(1).map((id) => <SFX key={'w' + id} tipo="whoosh" en={at(id) - 0.08} vol={0.35} />)}
         {[at('dia') + w('dia', 'cinco') / FPS, at('diez') + w('diez', 'dieciocho') / FPS].map((t, i) => <SFX key={'s' + i} tipo="stamp" en={t} vol={0.7} />)}
         {[at('gancho') + w('gancho', 'nunca') / FPS, at('mes') + w('mes', 'ciento') / FPS, at('anio') + w('anio', 'millón') / FPS, at('cta') + w('cta', 'mandáselo') / FPS].map((t, i) => <SFX key={'p' + i} tipo="pop" en={t} />)}

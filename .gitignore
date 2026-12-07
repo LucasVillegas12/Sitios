@@ -14,3 +14,6 @@ videos/**/*.mp4
 .fito-noche.log
 .fito-noche.fecha
 agentes/salida/subido/
+.fito.log
+.fito-vigia.latido
+.fito-vigia.err

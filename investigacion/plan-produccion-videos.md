@@ -73,3 +73,8 @@ Reemplaza a @_mati.alvez. Estilo 'brasa': videos/_motor/src/brasa.tsx (Cuarto 3D
 ## Colores (desde 2026-12-07)
 No más naranja/crema. Se mantiene la estructura de @matheus.borges pero con paleta propia: Plata clara = 'billete' (verde dinero + amarillo), alternativa 'electrico' (azul + amarillo); FitCuenta = 'pulso' (magenta + cian). Composición: CafeBrasa con prop paleta (usarPaleta). Palabra clave en caja rellena del color 'resalta'. Reglas y fuentes: investigacion/colores-y-atencion.md.
 
+
+## Sin marca de agua ni etiqueta abajo (pedido de Lucas, 2026-12-07)
+- NO watermark/brand chip ("Guita fácil") over the video: the account already shows it.
+- NO label pill at the bottom (e.g. "NUNCA HICISTE LA CUENTA", "TOCÁ ABAJO ↓"): the bottom strip is covered by the caption and the network's buttons.
+- The text on screen is just the subtitles at the top + panels/figures in the middle.

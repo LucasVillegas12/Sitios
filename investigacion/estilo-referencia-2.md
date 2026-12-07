@@ -33,7 +33,7 @@ Analysis: 43 frames (1 per second) captured from the player. Spoken words are in
 - **Color:** almost black (#0d0907) + burnt orange (#ff5a1f / #ff7a2e) + white. Nothing else. Green only for ✓.
 - **Panels:** dark (#1a1210), 2 px orange border with glow, ~18 px radius. Header in small spaced caps "● TITLE" + status chip on the right (TRABAJANDO, LISTAS, EN PAUSA). Rows with an initial-letter icon in an orange circle.
 - **Subtitles at the TOP** (y≈8%): white sans, medium size, the sentence builds word by word; the current key word goes bold inside a rectangle with an orange border and corner handles (design-tool selection box).
-- **Label pill at the BOTTOM** (y≈78%): orange, white text in BOLD CAPS, summarizing the scene ("TODA LA NOCHE", "ESPERANDO TU OK").
+- ~~Label pill at the BOTTOM~~ → REMOVED by Lucas (2026-12-07): nothing at the bottom, no label or watermark.
 - **Brand chip** at the bottom center (small dot + name), on every frame.
 - **Characters:** one Pixar 3D protagonist, used twice in the middle as a pause (sleeping), never as the hook.
 - **Motion:** panels enter with zoom + slight rotation; stamps ("PLAN APROBADO", "COMPROBADO") hit at an angle; counters roll; elements fly between panels (card → next agent); slow camera push over the background.
@@ -45,7 +45,7 @@ Analysis: 43 frames (1 per second) captured from the player. Spoken words are in
 1. First-person story with a time arc and a hook that challenges ("Si vos…, yo…").
 2. Fixed 3D background environment (desk/bar) in warm light; only the camera moves.
 3. Black + orange + white palette; panels with an orange glowing border and a status chip.
-4. Subtitles at the top, word by word, key word in a selection box. Label pill at the bottom. Brand chip.
+4. Subtitles at the top, word by word, key word in a selection box. NO label pill or brand chip (Lucas, 2026-12-07).
 5. Character only in the middle, as a pause.
 6. One stamp or counter per scene; SFX on each one.
 7. CTA "tocá abajo" + "en el próximo…" (series).
@@ -53,3 +53,6 @@ Analysis: 43 frames (1 per second) captured from the player. Spoken words are in
 ## Colores (desde 2026-12-07)
 No más naranja/crema. Se mantiene la estructura de @matheus.borges pero con paleta propia: Plata clara = 'billete' (verde dinero + amarillo), alternativa 'electrico' (azul + amarillo); FitCuenta = 'pulso' (magenta + cian). Composición: CafeBrasa con prop paleta (usarPaleta). Palabra clave en caja rellena del color 'resalta'. Reglas y fuentes: investigacion/colores-y-atencion.md.
 
+
+## Bucle abierto (Lucas, 2026-12-07)
+Every video opens a question in the first 3 s and answers it only in the last 15-20%. One reminder in the middle, always answered, CTA after the reveal.

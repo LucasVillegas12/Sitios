@@ -8,6 +8,7 @@ import {SueldoNeto3D, DUR3D} from './reel3d';
 import {CafePersonas, DUR_CAFE_PERSONAS} from './barra';
 import {CafeNoche, DUR_CAFEN} from './cafenoche';
 import {CafeBrasa, DUR_CAFEB} from './brasa';
+import {PerfilGF} from './perfil';
 import {Cafe3D, DUR_CAFE} from './cafe3d';
 import {Hoja} from './hoja';
 type Esc = {de: number; a: number};
@@ -193,6 +194,7 @@ export const SueldoNeto: React.FC = () => {
 };
 
 registerRoot(() => <><Composition id="SueldoNeto" component={SueldoNeto} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR)} /><Composition id="SueldoNeto3D" component={SueldoNeto3D} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR3D)} /><Composition id="Cafe3D" component={Cafe3D} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_CAFE)} /><Composition id="CafePersonas" component={CafePersonas} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_CAFE_PERSONAS)} /><Composition id="CafeNoche" component={CafeNoche} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_CAFEN)} />
+      <Composition id="PerfilGF" component={PerfilGF} width={1080} height={1080} fps={FPS} durationInFrames={1} />
       <Composition id="CafeBrasa" component={CafeBrasa} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_CAFEB)} />
       <Composition id="CafeBrasa-billete" component={CafeBrasa} defaultProps={{paleta: 'billete'}} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_CAFEB)} />
       <Composition id="CafeBrasa-electrico" component={CafeBrasa} defaultProps={{paleta: 'electrico'}} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_CAFEB)} />

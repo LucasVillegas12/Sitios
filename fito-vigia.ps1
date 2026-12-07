@@ -2,9 +2,11 @@
 $ErrorActionPreference = 'Continue'
 $dir  = 'C:\Users\lucas\Proyectos\sitios'
 $lock = Join-Path $dir '.fito.lock'
-$log  = Join-Path $dir '.fito-vigia.log'
+$log  = Join-Path $dir '.fito.log'
 $slug = '299b40b0-6099-46ba-a397-6a09dffdb675'
 function Log($m){ Add-Content $log ("{0:yyyy-MM-dd HH:mm:ss} {1}" -f (Get-Date), $m) -Encoding utf8 }
+trap { Add-Content (Join-Path $dir '.fito-vigia.err') ("{0:u} {1}" -f (Get-Date), $_) -Encoding utf8; continue }
+Set-Content (Join-Path $dir '.fito-vigia.latido') (Get-Date -Format o)
 
 if (Test-Path $lock) {
   $pid0 = Get-Content $lock -ErrorAction SilentlyContinue

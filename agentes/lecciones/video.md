@@ -6,3 +6,4 @@ Formato: - AAAA-MM-DD · qué pasó → qué hago distinto (fuente: revisor / Lu
 - 2026-12-07 · Todo salía naranja y crema, 'look de IA' → paleta propia por cuenta: Plata clara = billete (verde + amarillo) (fuente: Lucas)
 - 2026-12-07 · El modelo del café estilo @matheus.borges quedó 'perfecto' → mantener fondo 3D fijo, subtítulos arriba con caja, etiqueta abajo, sellos (fuente: Lucas)
 
+- 2026-12-07 · Lucas does not want a watermark or label at the bottom of the video → never render Marca or Etiqueta (fuente: Lucas)
