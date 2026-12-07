@@ -20,19 +20,10 @@ if ((Get-Date).Hour -ge 23 -and ((-not (Test-Path $noche)) -or ((Get-Content $no
   Set-Content $noche (Get-Date -Format 'yyyy-MM-dd'); Log "Night shift starts"
   & (Join-Path $dir 'fito-noche.ps1'); exit 0
 }
-$check = "Con la herramienta db_get de claude-artifacts lee el documento estado/control del artifact $slug. Responde SOLO la palabra SI si iniciar es true y parar no es true; si no, responde SOLO NO."
-# Uso de la cuenta (lo guarda el status line en .uso.json): si cambio, se sube a estado/uso en la misma consulta barata
-$usoF = Join-Path $dir '.uso.json'; $usoM = Join-Path $dir '.uso.subido'
-$tools = "mcp__claude-artifacts__db_get"
-if ((Test-Path $usoF) -and (-not (Test-Path $usoM) -or (Get-Item $usoF).LastWriteTime -gt (Get-Item $usoM).LastWriteTime)) {
-  $u = [IO.File]::ReadAllText($usoF)
-  $check = "Primero: con db_get lee estado/uso del artifact $slug y escribilo con db_write op set (con ifVersion si existe) con exactamente estos datos: $u . Despues: " + $check
-  $tools = "mcp__claude-artifacts__db_get,mcp__claude-artifacts__db_write"
-  Set-Content $usoM (Get-Date)
-}
-$r = (claude -p $check --model haiku --output-format text --allowedTools $tools 2>&1 | Out-String).Trim()
-Log ("Chequeo: " + $r.Substring(0,[Math]::Min(200,$r.Length)))
-if ($r -notmatch '^\s*SI\b') { if ($r -notmatch '^\s*NO\b') { Log ("Chequeo raro: " + $r.Substring(0,[Math]::Min(300,$r.Length))) }; exit 0 }
+# The fito-sync task (Claude app) reads estado/control and leaves .fito-iniciar when iniciar=true
+$flag = Join-Path $dir ".fito-iniciar"
+if (-not (Test-Path $flag)) { exit 0 }
+Remove-Item $flag -Force; Log "Inicio pedido desde la app"
 
 Set-Content $lock $PID
 $perm = @("--permission-mode","acceptEdits","--allowedTools","Read,Write,Edit,Glob,Grep,ArtifactData,mcp__claude-artifacts__db_get,mcp__claude-artifacts__db_list,mcp__claude-artifacts__db_write,mcp__claude-artifacts__upload_asset,Bash(git:*),PowerShell(git:*),Bash(npm:*),PowerShell(npm:*),Bash(npx:*),PowerShell(npx:*),Bash(node:*),PowerShell(node:*),WebSearch,WebFetch")
