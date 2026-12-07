@@ -16,8 +16,8 @@
 
 ## Casos de prueba (a mano)
 10.000 pasos · 70 cm · 70 kg · 5 km/h → 7 km, 84 min, netas 245, totales 347,9
-10.000 · 70 · 70 · 4 km/h → 105 min, totales 373,6 · 6 km/h → 70 min, 330,8
-5.000 · 70 · 70 · 5 → 3,5 km, 42 min, 174,0 · 8.000 · 75 · 80 · 5 → 6 km, 72 min, netas 240, totales 340,8
+10.000 · 70 · 70 · 4 km/h → 105 min, totales 373,6 · 6 km/h → 70 min, 330,75
+5.000 · 70 · 70 · 5 → 3,5 km, 42 min, 173,95 · 8.000 · 75 · 80 · 5 → 6 km, 72 min, netas 240, totales 340,8
 10.000 · 65 · 60 · 5 → 6,5 km, 78 min, netas 195, totales 276,9 · 20.000 · 70 · 70 · 5 → 695,8
 12.000 · 80 · 100 · 6 → 9,6 km, 96 min, netas 480, totales 648 · 0 pasos → 0 · 1 km a 70 cm → 1.429 pasos
 
