@@ -1,6 +1,6 @@
 {
-  "texto": "Anoche el equipo armó 3 reels: dos de Guita fácil (el error de diciembre y tarjeta o invertir el aguinaldo) y uno de FitCuenta (10.000 pasos). El Revisor aprobó los dos de Guita fácil, pero pidió actualizar las tasas del de tarjeta antes de publicar, y devolvió el de pasos porque la respuesta llega al 68 % y no al 80 %. No puse a nadie a trabajar.",
-  "opciones": ["Corregí el reel de pasos", "Armá el plan de esta noche"],
-  "correr": [],
-  "tarea": ""
+ "texto": "Hola Lucas, bien, gracias. Tenés razón con lo de los videos: voy a rehacer el reel de la tarjeta o invertir desde cero. Pongo a trabajar a todo el equipo: el Espía busca las tasas de hoy y qué formatos retienen esta semana, el Guionista le da más desarrollo y persuasión sin anunciar nunca la respuesta, el de Video le mete cortes rápidos, movimiento, golpes en las cifras y sonido, y el Revisor va a ser mucho más exigente. Ya apliqué tus correcciones como reglas para todos.",
+ "opciones": ["Dale, rehacelo", "Mostrame el guion antes de renderizar"],
+ "correr": ["espia", "guionista", "video", "revisor", "social"],
+ "tarea": "Rehacer el reel guita-tarjeta-o-invertir (Guita fácil, mismo id) mucho mejor; Lucas dijo que los videos están poco desarrollados y son mediocres. ESPÍA: tasas y datos de HOY (diciembre 2026, mismo mes para todo lo que se compara: TNA plazo fijo, tasa de tarjeta, más de un emisor, con fuente) y qué formatos y audios retienen esta semana (últimos 7 días) y por qué. GUIONISTA: más desarrollo y persuasión (conflicto, escalada, contraste, pérdida, especificidad, prueba social); bucle implícito, NUNCA decir 'aguantá hasta el final' ni 'al final te digo'; primera persona; revelación >= 80 %. VIDEO: cortes cada 1-2 s, movimiento de cámara constante, zooms y golpes en las cifras, whoosh e impactos, animaciones que cuenten la historia, nada estático, sin personas al inicio, sin marca ni etiqueta abajo, voz de Fernando, comparar contra @matheus.borges; renderizar con --gl=swangle. REVISOR: exigente, rechazar si es estático o genérico. SOCIAL: descripción, hashtags y portada. Aplicar las lecciones de cada agente."
 }

@@ -4,10 +4,10 @@
   "rol": "Orquestador: arma y aprueba el plan, reparte y decide (colores incluidos)",
   "color": "#2f8be6",
   "orden": 0,
-  "estado": "durmiendo",
-  "haciendo": "Noche cerrada: resumen en el chat y plan marcado",
-  "ultimo": "2 reels de Guita fácil aprobados (el de tarjeta espera tasas actuales) y fit-10000-pasos devuelto; pendientes anotados en el plan",
-  "lecciones": 8,
-  "leccion": "Poner en el plan los umbrales medibles del Revisor (revelación ≥ 80 %) y reservar una vuelta de corrección",
+  "estado": "esperando",
+  "haciendo": "Equipo rehaciendo guita-tarjeta-o-invertir",
+  "ultimo": "Respondí a Lucas y repartí el rehacer del reel: espía, guionista, video, revisor, social",
+  "lecciones": 9,
+  "leccion": "Si Lucas critica la calidad, poner sus correcciones como reglas medibles en la tarea y pedir un Revisor exigente",
   "t": 1796653538042
 }
