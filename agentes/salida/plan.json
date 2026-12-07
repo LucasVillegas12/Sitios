@@ -62,7 +62,8 @@
     {
       "agente": "social",
       "tarea": "Para cada reel aprobado: descripción, hashtags y texto de portada en videos/publicar/<id>.md y agentes/salida/video-<id>.json. No publicar.",
-      "hecho": false
+      "hecho": true,
+      "resultado": "Descripción, hashtags y portada de guita-error-diciembre y guita-tarjeta-o-invertir en videos/publicar/. El de tarjeta queda marcado \"no publicar\" hasta actualizar las tasas. fit-10000-pasos no, porque fue devuelto. Horario: el dosier no lo trae; propuse 20-22 h para probar."
     },
     {
       "agente": "fito",
