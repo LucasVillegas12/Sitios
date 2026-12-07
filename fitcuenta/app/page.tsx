@@ -3,6 +3,7 @@ export default function Home() {
     ["/nutricion/calculadora-de-calorias/", "Calculadora de calorías", "Cuánto comer para bajar, mantener o subir de peso."],
     ["/nutricion/calculadora-tmb/", "Calculadora de TMB", "Tu metabolismo basal con tres fórmulas."],
     ["/nutricion/calculadora-deficit-calorico/", "Calculadora de déficit calórico", "Cuánto tardás en llegar a tu peso meta."],
+    ["/nutricion/calculadora-superavit-calorico/", "Calculadora de superávit calórico", "Cuánto comer para ganar músculo."],
     ["/nutricion/calculadora-de-macros/", "Calculadora de macros", "Tus gramos de proteína, grasa y carbohidratos."],
     ["/nutricion/calculadora-de-proteinas/", "Calculadora de proteínas", "Cuántos gramos de proteína necesitás por día."],
     ["/nutricion/calculadora-peso-ideal/", "Calculadora de peso ideal", "Tu peso ideal según tu altura y sexo."],
