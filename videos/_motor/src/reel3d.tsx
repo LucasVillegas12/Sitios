@@ -21,11 +21,11 @@ export const DUR3D = _t;
 const len = (id: string) => s2f(E[id].a - E[id].de);
 /* momento estimado (s, relativo a la escena) en que la voz dice una palabra */
 const w = (id: string, palabra: string) => { const t = VOZ[id].texto; const i = t.indexOf(palabra); return 0.08 + (i < 0 ? 0 : (i / t.length) * VOZ[id].dur); };
-const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
-const sp = (f: number, d: number, damping = 14, mass = 0.7) => spring({frame: f - d, fps: FPS, config: {damping, mass}});
+export const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
+export const sp = (f: number, d: number, damping = 14, mass = 0.7) => spring({frame: f - d, fps: FPS, config: {damping, mass}});
 
 /* ---------- 3D base ---------- */
-const Cam: React.FC<{from: [number, number, number]; to: [number, number, number]; look?: [number, number, number]; dur: number}> = ({from, to, look = [0, 0, 0], dur}) => {
+export const Cam: React.FC<{from: [number, number, number]; to: [number, number, number]; look?: [number, number, number]; dur: number}> = ({from, to, look = [0, 0, 0], dur}) => {
   const f = useCurrentFrame();
   const {camera} = useThree();
   const k = interpolate(f, [0, dur], [0, 1], {...cl, easing: Easing.inOut(Easing.cubic)});
@@ -60,9 +60,9 @@ export const useFuente = () => {
   useEffect(() => { cargarFuente().then((x) => { setF(x); continueRender(h); }); }, [h]);
   return f;
 };
-const FuenteCtx = React.createContext<Font | null>(null);
+export const FuenteCtx =React.createContext<Font | null>(null);
 /* Texto 3D extruido pegado a la cámara (como un titular), entra con spring y gira apenas */
-export const Texto3D: React.FC<{txt: string; d: number; y?: number; size?: number; color?: string; dist?: number}> = ({txt, d, y = 1.05, size = 0.85, color = P.rojo, dist = 10}) => {
+export const Texto3D: React.FC<{txt: string; d: number; y?: number; size?: number; color?: string; dist?: number; sombra?: boolean}> = ({txt, d, y = 1.05, size = 0.85, color = P.rojo, dist = 10, sombra = true}) => {
   const fuente = React.useContext(FuenteCtx);
   const f = useCurrentFrame();
   const {camera} = useThree();
@@ -74,12 +74,12 @@ export const Texto3D: React.FC<{txt: string; d: number; y?: number; size?: numbe
   const pos = camera.localToWorld(new THREE.Vector3(0, y, -dist));
   const q = camera.quaternion.clone().multiply(new THREE.Quaternion().setFromEuler(new THREE.Euler(-0.18 + (1 - k) * 1.2, Math.sin((f - d) / 22) * 0.22, -0.05)));
   return (
-    <mesh geometry={geo} position={pos} quaternion={q} scale={[k, k, k]} castShadow>
+    <mesh geometry={geo} position={pos} quaternion={q} scale={[k, k, k]} castShadow={sombra}>
       <meshStandardMaterial color={color} roughness={0.3} metalness={0.15} emissive={color} emissiveIntensity={0.12} />
     </mesh>
   );
 };
-const Mundo: React.FC<{children: React.ReactNode; foco?: [number, number, number]}> = ({children, foco = [0, -2.5, 0]}) => <MundoIn foco={foco} fuente={React.useContext(FuenteCtx)}>{children}</MundoIn>;
+export const Mundo: React.FC<{children: React.ReactNode; foco?: [number, number, number]}> = ({children, foco = [0, -2.5, 0]}) => <MundoIn foco={foco} fuente={React.useContext(FuenteCtx)}>{children}</MundoIn>;
 const MundoIn: React.FC<{children: React.ReactNode; foco: [number, number, number]; fuente: Font | null}> = ({children, foco, fuente}) => (
   <ThreeCanvas width={1080} height={1920} style={{position: 'absolute', inset: 0}} camera={{fov: 35, position: [0, 0, 14]}} shadows gl={{antialias: true, preserveDrawingBuffer: true}}>
     <ambientLight intensity={0.9} />
@@ -91,13 +91,13 @@ const MundoIn: React.FC<{children: React.ReactNode; foco: [number, number, numbe
     <FuenteCtx.Provider value={fuente}>{children}</FuenteCtx.Provider>
   </ThreeCanvas>
 );
-const Piso: React.FC<{y: number}> = ({y}) => (
+export const Piso: React.FC<{y: number}> = ({y}) => (
   <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, y, 0]} receiveShadow><planeGeometry args={[60, 60]} /><shadowMaterial opacity={0.22} /></mesh>
 );
 
 /* textura de billete dibujada en canvas (se crea una vez) */
-const texCache: Record<string, THREE.CanvasTexture> = {};
-const texBillete = (txt: string, fondo: string, tinta: string) => {
+export const texCache:Record<string, THREE.CanvasTexture> = {};
+export const texBillete = (txt: string, fondo: string, tinta: string) => {
   const k = txt + fondo;
   if (texCache[k]) return texCache[k];
   const c = document.createElement('canvas'); c.width = 640; c.height = 300;
@@ -109,7 +109,7 @@ const texBillete = (txt: string, fondo: string, tinta: string) => {
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
   texCache[k] = t; return t;
 };
-const Billete3D: React.FC<{pos: [number, number, number]; rot?: [number, number, number]; rojo?: boolean; txt?: string; s?: number}> = ({pos, rot = [0, 0, 0], rojo, txt = '$100.000', s = 1}) => {
+export const Billete3D: React.FC<{pos: [number, number, number]; rot?: [number, number, number]; rojo?: boolean; txt?: string; s?: number}> = ({pos, rot = [0, 0, 0], rojo, txt = '$100.000', s = 1}) => {
   const tex = texBillete(txt, rojo ? '#f2a49c' : '#9fd6ad', rojo ? '#8a1c14' : '#1e5a31');
   return (
     <mesh position={pos} rotation={rot} scale={s} castShadow receiveShadow>
@@ -123,14 +123,14 @@ const Billete3D: React.FC<{pos: [number, number, number]; rot?: [number, number,
     </mesh>
   );
 };
-const Moneda: React.FC<{pos: [number, number, number]; rot?: [number, number, number]; color?: string; r?: number}> = ({pos, rot = [0, 0, 0], color = '#e9b949', r = 0.42}) => (
+export const Moneda: React.FC<{pos: [number, number, number]; rot?: [number, number, number]; color?: string; r?: number}> = ({pos, rot = [0, 0, 0], color = '#e9b949', r = 0.42}) => (
   <mesh position={pos} rotation={rot} castShadow receiveShadow>
     <cylinderGeometry args={[r, r, 0.14, 40]} />
     <meshStandardMaterial color={color} metalness={0.55} roughness={0.32} />
   </mesh>
 );
 /* pseudo-aleatorio determinístico */
-const rnd = (i: number, s = 1) => { const x = Math.sin(i * 127.1 + s * 311.7) * 43758.5453; return x - Math.floor(x); };
+export const rnd = (i: number, s = 1) => { const x = Math.sin(i * 127.1 + s * 311.7) * 43758.5453; return x - Math.floor(x); };
 
 /* ---------- escenas 3D ---------- */
 /* 1. Pila de 10 billetes de 100 mil cae; 1,7 se vuelven rojos y salen volando */

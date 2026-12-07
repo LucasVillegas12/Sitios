@@ -1,0 +1,15 @@
+{
+  "cuenta": "Plata clara",
+  "voz": "es-AR-TomasNeural",
+  "rate": "+12%",
+  "escenas": [
+    {"id": "gancho", "texto": "Mirá: este café te sale más de un millón ochocientos mil pesos."},
+    {"id": "anio", "texto": "No hoy. En un año, si lo tomás todos los días."},
+    {"id": "cuenta", "texto": "Café con medialuna: cinco mil pesos. Por trescientos sesenta y cinco días."},
+    {"id": "total", "texto": "Un millón ochocientos veinticinco mil. Sin darte cuenta."},
+    {"id": "diez", "texto": "Y en diez años, más de dieciocho millones, a precio de hoy."},
+    {"id": "giro", "texto": "No te digo que lo dejes. Te digo que sepas cuánto te cuesta."},
+    {"id": "cta", "texto": "Guardalo y mandáselo a quien toma tres por día."}
+  ],
+  "fuente": "Supuesto: café con medialuna a $5.000 (promedio del café en CABA jul-2026: $3.800, iProfesional). Cuenta: 5.000 × 365 = 1.825.000; × 10 años = 18.250.000 a precio de hoy, sin inflación ni intereses."
+}

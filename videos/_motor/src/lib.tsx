@@ -48,12 +48,12 @@ export const Camara: React.FC<{children: React.ReactNode; dur: number; desde?: n
 };
 
 /* Encabezado editorial: kicker mono + frase serif palabra por palabra, con palabra clave en rojo */
-export const Encabezado: React.FC<{kicker: string; frase: string; clave?: string[]; dur: number}> = ({kicker, frase, clave = [], dur}) => {
+export const Encabezado: React.FC<{kicker: string; frase: string; clave?: string[]; dur: number; top?: number}> = ({kicker, frase, clave = [], dur, top = 150}) => {
   const f = useCurrentFrame();
   const words = frase.split(' ');
   const per = Math.max(2, (dur * 0.85) / words.length);
   return (
-    <div style={{position: 'absolute', top: 150, left: 80, right: 80}}>
+    <div style={{position: 'absolute', top, left: 80, right: 80}}>
       <div style={{fontFamily: F.mono, fontSize: 30, color: P.mut, letterSpacing: 1}}>{kicker}</div>
       <div style={{fontFamily: F.serif, fontSize: 84, lineHeight: 1.04, color: P.tinta, marginTop: 10}}>
         {words.map((w, i) => ({w, i})).filter(({i}) => Math.floor(i / 6) === Math.min(Math.floor(words.length / 6 - 0.001), Math.floor(Math.floor(f / per) / 6))).map(({w, i}) => {

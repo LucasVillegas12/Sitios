@@ -1,0 +1,30 @@
+{
+ "gancho": {
+  "dur": 4.176,
+  "texto": "Mirá: este café te sale más de un millón ochocientos mil pesos."
+ },
+ "anio": {
+  "dur": 4.224,
+  "texto": "No hoy. En un año, si lo tomás todos los días."
+ },
+ "cuenta": {
+  "dur": 5.664,
+  "texto": "Café con medialuna: cinco mil pesos. Por trescientos sesenta y cinco días."
+ },
+ "total": {
+  "dur": 4.344,
+  "texto": "Un millón ochocientos veinticinco mil. Sin darte cuenta."
+ },
+ "diez": {
+  "dur": 4.104,
+  "texto": "Y en diez años, más de dieciocho millones, a precio de hoy."
+ },
+ "giro": {
+  "dur": 4.488,
+  "texto": "No te digo que lo dejes. Te digo que sepas cuánto te cuesta."
+ },
+ "cta": {
+  "dur": 3.072,
+  "texto": "Guardalo y mandáselo a quien toma tres por día."
+ }
+}
