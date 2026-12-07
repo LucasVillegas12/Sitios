@@ -19,3 +19,21 @@ Lucas pidió rehacerlo porque es mediocre, y la condición que yo puse (tasas de
 
 ## Qué voy a exigir cuando llegue
 Hoja de 6 cuadros más 1 cuadro/s; revelación medida en %; cada número se lee entero en pantalla sin audio; fecha de cada dato = diciembre 2026; audio sin huecos ni saturación; sonido que realmente se oiga (no solo la voz). Si algo es flojo, se devuelve de nuevo.
+
+---
+
+## Segunda pasada del Revisor (2026-12-07, mismo pedido, cadena completa)
+
+**Veredicto: sigue DEVUELTO. Nada nuevo que aprobar.**
+
+- `python3 -I` (incluso una prueba mínima de zlib) pide aprobación en la nube y nadie la concede, aunque el pedido de Lucas lo nombra. No lo reemplazo con node ni con otra herramienta: sería saltar el bloqueo.
+- El PDF B 13264 **ya no está en esta máquina** (el binario quedó en `tool-results` de otra corrida). Aunque se apruebe el comando, hay que volver a bajarlo antes.
+- Espía, Guionista y Editor de video siguen en `esperando`. No hay guion nuevo ni .mp4, así que no hay hoja de cuadros ni medición de revelación.
+- No uso el 80,54 % de anses.blog como "tope BCRA": es un blog.
+- `video-guita-tarjeta-o-invertir.json` queda en `devuelto` y con aviso de no publicar.
+
+### Para destrabar (una sola de las dos)
+1. Aprobar `python3 -I agentes/herramientas/pdftexto.py <ruta al PDF B 13264>` y que el Espía vuelva a bajar el PDF en esa misma corrida; o
+2. Que Lucas pegue la tasa de tarjeta de diciembre 2026 (hoja Tarjetas BCRA o Amex Dic-2026) con fuente.
+
+Con la cifra, la cadena sale en una corrida: Guionista (mediciones escritas en el JSON antes del render), Video (--gl=swangle, Fernando, más sonido y movimiento) y mi revisión con hoja de cuadros y revelación en % (mínimo 80 %), CTA ≤ 3,5 s con 2 pedidos, silencio final ≤ 0,5 s, ≤ 6 palabras en pantalla, cada número legible sin audio.

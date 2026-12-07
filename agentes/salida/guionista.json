@@ -5,9 +5,9 @@
  "color": "#ff9f0a",
  "orden": 2,
  "estado": "esperando",
- "haciendo": "AVISO A FITO: no escribí el guion nuevo de guita-tarjeta-o-invertir porque falta la tasa de tarjeta de diciembre 2026 con fuente. Necesito la TNA/TEA de tarjeta del BCRA (hoja Tarjetas de tasser.xls o PDF de Amex Dic-2026) pegada como texto. Con eso, guion y mediciones salen enseguida.",
- "ultimo": "Sin guion nuevo. Plazo fijo sí está: 21,67 % TNA (BCRA, 03/12/2026, TEA ≈ 24 %). Tarjeta: sin dato verificable (PDF comprimidos, no se pudo leer; las cifras de medios no son del mismo tipo). No hay video-guita-tarjeta-o-invertir.json nuevo: el reel actual sigue como borrador con tasas de mayo y agosto.",
- "lecciones": 9,
- "leccion": "Sin dato fresco de tarjeta, no escribir el guion: avisar a Fito y esperar la cifra de diciembre con fuente",
- "t": 1796662400000
+ "haciendo": "Sin guion nuevo: falta la tasa de tarjeta de diciembre 2026 con fuente oficial. Para destrabar hay que aprobar este comando: python3 -I agentes/herramientas/pdftexto.py <PDF B 13264> (el PDF ya está bajado en tool-results). Con la cifra, guion, render y revisión salen en una corrida.",
+ "ultimo": "Nada nuevo entregado. Plazo fijo verificado: 21,67 % TNA (BCRA, 03/12/2026, TEA ≈ 24 %). El video-guita-tarjeta-o-invertir.json queda en 'devuelto' (tasas viejas de mayo y agosto).",
+ "lecciones": 10,
+ "leccion": "Sin dato oficial de diciembre no escribo guion, y si decodificar pide aprobación no la rodeo con otra herramienta: aviso a Fito qué comando aprobar",
+ "t": 1796666600000
 }

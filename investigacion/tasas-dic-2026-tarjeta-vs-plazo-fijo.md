@@ -22,3 +22,8 @@ Escrito el 2026-12-07 por el Espía. **Estado: INCOMPLETO. La tarjeta de diciemb
 
 ## Qué hace falta
 Una tasa de tarjeta de diciembre 2026 con fuente oficial única (idealmente el mismo BCRA: hoja "Tarjetas" de tasser.xls, o el PDF de Amex diciembre) y leída como texto. Opciones: (1) alguien abre el PDF/Excel y pega las dos cifras; (2) se toma el tope BCRA de diciembre si Fito lo confirma. Mientras tanto el guion solo puede afirmar, con fuente, el plazo fijo (≈ 21,7 % TNA, ≈ 24 % TEA al 3/12) y no una comparación numérica.
+
+## Actualización 2026-12-07 (segunda pasada del Espía)
+- B 13264 (BCRA, 20/11/2026) ubicada y bajada por el lector web (se guardó el binario). Es la comunicación tipo C "automática": el texto está en streams comprimidos. Escribí `agentes/herramientas/pdftexto.py` (zlib) pero `python3 -I` pide aprobación en esta corrida y no se concedió: **no pude decodificarlo**. La cifra sigue sin verificarse.
+- Único dato de diciembre hallado: tope 80,54 % (titular de anses.blog). Es un blog, no el BCRA: no se usa como cifra oficial. El 63,15 % de B 13251 es de octubre/noviembre: otro mes, no mezclar.
+- Desbloqueo: aprobar `python3 -I agentes/herramientas/pdftexto.py <ruta del pdf>` (ruta del PDF: la que figura en tool-results de esta corrida) o que Lucas pegue la cifra de la hoja Tarjetas. Plazo fijo sigue válido: 21,67 % TNA / ~24 % TEA al 3/12 (bcra.gob.ar/plazos-fijos-online).

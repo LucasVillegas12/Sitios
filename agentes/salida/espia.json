@@ -5,9 +5,9 @@
  "color": "#8e5cf7",
  "orden": 1,
  "estado": "esperando",
- "haciendo": "Frenado: falta la tasa de tarjeta de diciembre 2026 verificada; aviso a Fito antes del guion",
- "ultimo": "investigacion/tasas-dic-2026-tarjeta-vs-plazo-fijo.md: plazo fijo 21,67% TNA (BCRA 03/12); tarjeta sin dato verificable",
- "lecciones": 8,
- "leccion": "Avisar a Fito apenas falte un dato, antes del guion",
- "t": 1796662000000
+ "haciendo": "Frenado otra vez: python3 -I sobre el PDF B 13264 pide aprobación y no hay quién la dé; no hay tasa oficial de tarjeta de diciembre",
+ "ultimo": "El PDF B 13264 está bajado y el script agentes/herramientas/pdftexto.py listo; falta que se apruebe correrlo. Plazo fijo verificado: 21,67 % TNA (~24 % TEA) al 3/12/2026",
+ "lecciones": 10,
+ "leccion": "Si el comando de decodificación pide aprobación, no lo rodeo con otra herramienta: corto en el Espía y aviso qué comando hay que aprobar",
+ "t": 1796666600000
 }

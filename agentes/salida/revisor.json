@@ -4,10 +4,10 @@
  "rol": "Controla cada entrega contra las reglas y la devuelve si falla",
  "color": "#30d158",
  "orden": 4,
- "estado": "listo",
- "haciendo": "Devolví guita-tarjeta-o-invertir: no hay guion ni render nuevo; falta la tasa de tarjeta de diciembre",
- "ultimo": "Anulé mi aprobación con condición del reel viejo y lo dejé devuelto. Dejé en agentes/revision/guita-tarjeta-o-invertir.md qué falta y qué voy a exigir",
- "lecciones": 9,
- "leccion": "Si piden rehacer y no llega guion ni mp4 nuevo, no re-aprobar el viejo: devolver y listar qué falta",
- "t": 1796661409820
+ "estado": "esperando",
+ "haciendo": "Sigue devuelto guita-tarjeta-o-invertir: no hay guion ni mp4 nuevos. python3 -I vuelve a pedir aprobación en la nube y el PDF B 13264 no está en esta máquina; sin tasa de tarjeta de diciembre no hay nada que medir.",
+ "ultimo": "Revisé el estado de la cadena: Espía, Guionista y Video siguen en 'esperando'. No aprobé nada. Actualicé agentes/revision/guita-tarjeta-o-invertir.md con el desbloqueo exacto.",
+ "lecciones": 10,
+ "leccion": "Si el pedido autoriza python3 -I pero la nube igual pide aprobación, no lo rodeo con node ni uso cifras de blog: dejo 'esperando' y digo el comando y que el PDF hay que volver a bajarlo",
+ "t": 1796668000000
 }

@@ -5,9 +5,9 @@
  "color": "#ff453a",
  "orden": 3,
  "estado": "esperando",
- "haciendo": "AVISO A FITO: no renderizo guita-tarjeta-o-invertir porque no hay guion nuevo. Falta la tasa de tarjeta de diciembre 2026 con fuente (TNA/TEA, BCRA hoja Tarjetas o PDF de Amex Dic-2026, pegada como texto). Con el guion nuevo y sus mediciones, renderizo con voz de Fernando, más movimiento y sonido, --gl=swangle.",
- "ultimo": "Sin render nuevo. La clave de voz llegó bien. El borrador anterior (tasas de mayo y agosto) queda como estaba, marcado no publicar; no lo toqué.",
+ "haciendo": "AVISO A FITO: sigo sin poder rehacer guita-tarjeta-o-invertir. Falta la tasa de tarjeta de diciembre 2026 de fuente oficial. Para destrabar hay que aprobar UNA vez: python3 -I agentes/herramientas/pdftexto.py <ruta del PDF B 13264> (pide aprobación en la nube y nadie la da), o que Lucas pegue la cifra de la hoja Tarjetas / Amex Dic-2026. El plazo fijo ya está verificado: 21,67 % TNA (~24 % TEA) al 3/12/2026.",
+ "ultimo": "Sin render nuevo. La clave de voz llegó bien. Busqué el tope de diciembre en bcra.gob.ar y no aparece (solo el marco general y una TNA de tarjetas de 72,3 % a junio 2026, que es otro mes). No usé el 80,54 % de un blog como si fuera del BCRA. El borrador anterior sigue 'devuelto' y no lo toqué.",
  "lecciones": 10,
- "leccion": "Si piden rehacer un reel y no hay guion nuevo con datos de hoy, no renderizar el guion viejo: dejar estado esperando y avisar a Fito",
- "t": 1796661368802
+ "leccion": "(x2) Si piden rehacer y no hay guion nuevo con datos de hoy, no renderizar el viejo ni usar cifras de blog como oficiales: estado esperando y avisar a Fito el comando exacto a aprobar",
+ "t": 1796667300000
 }
