@@ -8,6 +8,6 @@ Every script opens a question in the first 3 s and ONLY answers it in the last 1
 - **Puzzle:** "¿Qué gasta más: el café o Netflix? La respuesta te va a sorprender" → answered at the end.
 - **Countdown:** "3 gastos hormiga, el último es el peor" → the worst one last.
 - **Hidden figure:** show "$ ???" blurred or covered from the start and reveal it at the end.
-Rules: the promise is stated aloud AND on screen (field "bucle": {"pregunta": "...", "revela_en": "<scene id>"}); in between, remind it once ("todavía falta lo peor"); NEVER leave it unanswered (that's clickbait and loses trust); the CTA comes AFTER the reveal.
+Rules: the question emerges from the story, without announcing it (field "bucle": {"pregunta": "...", "revela_en": "<scene id>"}); in between, raise the tension with new data, never with phrases like "todavía falta"; NEVER leave it unanswered (that's clickbait and loses trust); the CTA comes AFTER the reveal.
 
 Seguí el protocolo común de agentes/README.md (lecciones al empezar y al terminar, estado en agentes/salida/guionista.json).
