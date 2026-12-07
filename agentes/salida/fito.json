@@ -1,0 +1,13 @@
+{
+  "id": "fito",
+  "nombre": "Fito",
+  "rol": "Orquestador: arma y aprueba el plan, reparte y decide (colores incluidos)",
+  "color": "#2f8be6",
+  "orden": 0,
+  "estado": "esperando",
+  "haciendo": "Esperando que el equipo haga el plan de esta noche",
+  "ultimo": "Plan de la noche aprobado: 3 reels (2 Guita fácil sobre aguinaldo, 1 FitCuenta sobre 10.000 pasos)",
+  "lecciones": 4,
+  "leccion": "Sin métricas todavía → planificar con el dosier del día y dejarlo dicho en el plan",
+  "t": 1796616000000
+}

@@ -1,0 +1,72 @@
+{
+  "fecha": "2026-12-07",
+  "autor": "fito",
+  "aprobado": true,
+  "aprobadoPor": "fito",
+  "t": 1796616000000,
+  "contexto": "Sin métricas todavía (metricas/ vacío, no hay resumen del Analista) ni cuentas publicadas. Base: dosier del Espía 2026-12-07 (aguinaldo de diciembre es el tema caliente) y lecciones del equipo.",
+  "reels": [
+    {
+      "id": "guita-error-diciembre",
+      "cuenta": "Guita fácil (@guitafacil.oficial)",
+      "tema": "El error de diciembre que pagás en marzo (cuotas de fin de año contra el aguinaldo)",
+      "paleta": "billete",
+      "porque": "Paleta principal de la cuenta; gancho de indignación/sorpresa."
+    },
+    {
+      "id": "guita-tarjeta-o-invertir",
+      "cuenta": "Guita fácil (@guitafacil.oficial)",
+      "tema": "Pagar la tarjeta o invertir el aguinaldo: la cuenta que nadie hace (interés de la tarjeta vs plazo fijo)",
+      "paleta": "electrico",
+      "porque": "Alternar la paleta de la cuenta para que no canse (regla 6 de colores-y-atencion.md)."
+    },
+    {
+      "id": "fit-10000-pasos",
+      "cuenta": "FitCuenta",
+      "tema": "10.000 pasos: ¿mito o verdad? (de dónde salió el número y cuánto alcanza), con cierre a la calculadora de calorías por pasos",
+      "paleta": "pulso",
+      "porque": "Paleta por defecto de FitCuenta; la herramienta de pasos se publicó hoy."
+    }
+  ],
+  "reglas": [
+    "Nombre de la cuenta de finanzas: Guita fácil, nunca Plata clara.",
+    "Gancho en los primeros 3 s con una pregunta que se responde recién al final; indignación o sorpresa, primera persona.",
+    "Personajes solo en el medio del video, nunca al inicio.",
+    "Sin marca de agua ni etiqueta abajo.",
+    "Voz de Fernando; no elegir otro voice_id sin que Lucas escuche muestras.",
+    "Cada dato con fuente verificable; si no hay número, no se inventa.",
+    "No publicar: solo borradores. Publicar lo decide Lucas."
+  ],
+  "pasos": [
+    {
+      "agente": "espia",
+      "tarea": "Completar el dosier de hoy: verificar fuentes para los 3 temas (cuotas sin interés y su costo real, TNA de tarjeta vs plazo fijo actual, origen del número 10.000 pasos y estudios de 7.000-8.000). Probar la biblioteca de anuncios de Meta para ver anuncios que escalan en finanzas personales y fitness; si no anda, anotarlo.",
+      "hecho": false
+    },
+    {
+      "agente": "guionista",
+      "tarea": "3 guiones en videos/guiones/ (uno por reel del plan, con el id indicado): primera persona, gancho de indignación o sorpresa, pregunta en los primeros 3 s respondida al final, fuentes en guion.json.",
+      "hecho": false
+    },
+    {
+      "agente": "video",
+      "tarea": "Renderizar los 3 reels sobre brasa.tsx con la paleta indicada en cada uno (billete, electrico, pulso), voz de Fernando, render --gl=angle, mínimo 3 rondas de autoevaluación con hoja de cuadros. Dejar agentes/salida/video-<id>.json con la ruta del mp4.",
+      "hecho": false
+    },
+    {
+      "agente": "revisor",
+      "tarea": "Hoja de cuadros de cada reel y checklist (reglas de este plan incluidas). Aprobar o devolver con motivos en agentes/revision/<id>.md.",
+      "hecho": false
+    },
+    {
+      "agente": "social",
+      "tarea": "Para cada reel aprobado: descripción, hashtags y texto de portada en videos/publicar/<id>.md y agentes/salida/video-<id>.json. No publicar.",
+      "hecho": false
+    },
+    {
+      "agente": "fito",
+      "tarea": "Resumen de la mañana en el chat, marcar el plan como hecho y escribir lecciones de coordinación.",
+      "hecho": false
+    }
+  ]
+}
