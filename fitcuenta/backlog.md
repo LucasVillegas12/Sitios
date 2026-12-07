@@ -17,3 +17,10 @@ Orden = prioridad (según Google Trends del 5 dic 2026 y encaje con el sitio).
 | 10 | Calorías quemadas por actividad (MET) | nutricion | publicada |
 | 11 | Calculadora de discos para la barra | fuerza | publicada |
 | 12 | Tabla RPE/RIR a % del 1RM | fuerza | publicada |
+| 13 | Zonas de frecuencia cardíaca (Karvonen, FC máx. de Tanaka) — 9/10 | cardio | pendiente |
+| 14 | Calculadora de ritmo de carrera (min/km) y predicción de tiempos (Riegel) — 9/10 | cardio | pendiente |
+| 15 | Calculadora de TMB (metabolismo basal) con varias fórmulas — 8/10 | nutricion | pendiente |
+| 16 | Test de Cooper y VO2 máx. estimado — 7/10 | cardio | pendiente |
+| 17 | Masa magra e índice FFMI — 7/10 | nutricion | pendiente |
+
+Investigación del 7 dic 2026 (13-17): sin acceso a volúmenes reales. Puntaje = demanda inferida (cuántos sitios en español la tienen: Omni, miniwebtool, enfaf, hacecuentas, fitgeneration, campus.coach) + encaje con el sitio + facilidad con fuente primaria. Validar con Keyword Planner cuando haya acceso. Huecos vistos: zonas sin aviso de betabloqueantes ni FC de reposo; ritmo sin tabla de parciales; TMB sin comparar fórmulas; Cooper sin tablas por edad y sexo.
