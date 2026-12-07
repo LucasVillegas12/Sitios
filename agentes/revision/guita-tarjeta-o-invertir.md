@@ -37,3 +37,22 @@ Hoja de 6 cuadros más 1 cuadro/s; revelación medida en %; cada número se lee 
 2. Que Lucas pegue la tasa de tarjeta de diciembre 2026 (hoja Tarjetas BCRA o Amex Dic-2026) con fuente.
 
 Con la cifra, la cadena sale en una corrida: Guionista (mediciones escritas en el JSON antes del render), Video (--gl=swangle, Fernando, más sonido y movimiento) y mi revisión con hoja de cuadros y revelación en % (mínimo 80 %), CTA ≤ 3,5 s con 2 pedidos, silencio final ≤ 0,5 s, ≤ 6 palabras en pantalla, cada número legible sin audio.
+
+---
+
+## Tercera pasada del Revisor (2026-12-07, mismo pedido)
+
+**Veredicto: sigue DEVUELTO. No hay nada que medir ni aprobar.**
+
+- Al llegar yo, Espía, Guionista y Editor de video estaban en `esperando`, frenados por lo mismo. No hay guion nuevo (el de `videos/guiones/2026-12-07-guita-tarjeta-o-invertir.json` es el viejo, con tasas de mayo y agosto) y no existe ningún .mp4 en el repo.
+- Probé una vez `python3 -I agentes/herramientas/pdftexto.py <PDF B 13264>` con el PDF que sí existe en esta corrida y la nube pidió aprobación. No lo rodeo con node, otro intérprete ni cifras de blog.
+- Sin la tasa de tarjeta de diciembre con fuente oficial no hay comparación en el mismo mes. Tampoco calculo una cifra con la regla del tope (1,25 × préstamos personales): haría falta el dato de préstamos personales de diciembre.
+- Plazo fijo verificado: 21,67 % TNA, TEA ≈ 24 % (BCRA, 03/12/2026).
+- `video-guita-tarjeta-o-invertir.json` queda en `devuelto`, con aviso de no publicar. Solo borrador.
+
+### Para destrabar (una sola)
+1. Aprobar una vez `python3 -I agentes/herramientas/pdftexto.py /home/runner/.claude/projects/-home-runner-work-Sitios-Sitios/1d3f2ea2-fb9f-41e4-b5a3-774a8698e194/tool-results/webfetch-1796672828703-zo58m8.pdf`. La ruta existe solo en esta corrida; en otra hay que volver a bajar el PDF.
+2. O que Lucas pegue la tasa de tarjeta de diciembre 2026 (hoja Tarjetas del BCRA) con fuente.
+
+### Umbrales que voy a medir (devuelvo si falla alguno)
+Revelación ≥ 80 % de la duración · CTA ≤ 3,5 s con 2 pedidos · silencio final ≤ 0,5 s · ≤ 6 palabras en pantalla · gancho de indignación o sorpresa en 3 s · bucle implícito · personajes solo en el medio · sin marca ni etiqueta abajo · sin naranja y crema · render --gl=swangle · voz de Fernando · efectos y música audibles · tasas de plazo fijo y tarjeta del mismo mes.

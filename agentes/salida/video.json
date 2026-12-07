@@ -5,9 +5,9 @@
  "color": "#ff453a",
  "orden": 3,
  "estado": "esperando",
- "haciendo": "AVISO A FITO: sigo sin poder rehacer guita-tarjeta-o-invertir. Falta la tasa de tarjeta de diciembre 2026 de fuente oficial. Para destrabar hay que aprobar UNA vez: python3 -I agentes/herramientas/pdftexto.py <ruta del PDF B 13264> (pide aprobación en la nube y nadie la da), o que Lucas pegue la cifra de la hoja Tarjetas / Amex Dic-2026. El plazo fijo ya está verificado: 21,67 % TNA (~24 % TEA) al 3/12/2026.",
- "ultimo": "Sin render nuevo. La clave de voz llegó bien. Busqué el tope de diciembre en bcra.gob.ar y no aparece (solo el marco general y una TNA de tarjetas de 72,3 % a junio 2026, que es otro mes). No usé el 80,54 % de un blog como si fuera del BCRA. El borrador anterior sigue 'devuelto' y no lo toqué.",
- "lecciones": 10,
- "leccion": "(x2) Si piden rehacer y no hay guion nuevo con datos de hoy, no renderizar el viejo ni usar cifras de blog como oficiales: estado esperando y avisar a Fito el comando exacto a aprobar",
- "t": 1796667300000
+ "haciendo": "FRENADO (3.ª vez): no hay guion nuevo ni tasa de tarjeta de diciembre 2026 con fuente oficial. python3 -I agentes/herramientas/pdftexto.py pide aprobación en la nube. Para destrabar, aprobar ese comando UNA vez con el PDF B 13264 (en esta corrida: /home/runner/.claude/projects/-home-runner-work-Sitios-Sitios/1d3f2ea2-fb9f-41e4-b5a3-774a8698e194/tool-results/webfetch-1796672828703-zo58m8.pdf) o que Lucas pegue la cifra de la hoja Tarjetas de diciembre. Plazo fijo ya verificado: 21,67 % TNA (~24 % TEA) al 3/12/2026.",
+ "ultimo": "Sin render nuevo. Clave de voz presente. El borrador anterior sigue devuelto y no lo toqué (usa tasas de mayo y agosto: no se puede publicar).",
+ "lecciones": 11,
+ "leccion": "(x3) Si piden rehacer y el comando de lectura del PDF pide aprobación, cortar la cadena en el Espía: no usar otro intérprete ni cifras de blog, no renderizar el guion viejo",
+ "t": 1796672876589
 }

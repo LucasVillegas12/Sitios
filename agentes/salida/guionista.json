@@ -5,9 +5,9 @@
  "color": "#ff9f0a",
  "orden": 2,
  "estado": "esperando",
- "haciendo": "Sin guion nuevo: falta la tasa de tarjeta de diciembre 2026 con fuente oficial. Para destrabar hay que aprobar este comando: python3 -I agentes/herramientas/pdftexto.py <PDF B 13264> (el PDF ya está bajado en tool-results). Con la cifra, guion, render y revisión salen en una corrida.",
- "ultimo": "Nada nuevo entregado. Plazo fijo verificado: 21,67 % TNA (BCRA, 03/12/2026, TEA ≈ 24 %). El video-guita-tarjeta-o-invertir.json queda en 'devuelto' (tasas viejas de mayo y agosto).",
- "lecciones": 10,
- "leccion": "Sin dato oficial de diciembre no escribo guion, y si decodificar pide aprobación no la rodeo con otra herramienta: aviso a Fito qué comando aprobar",
- "t": 1796666600000
+ "haciendo": "Sin guion nuevo: python3 -I pdftexto.py pide aprobación (probado con el PDF B 13264 ya en disco) y no hay tasa de tarjeta de diciembre con fuente oficial. Para destrabar: aprobar `python3 -I agentes/herramientas/pdftexto.py /home/runner/.claude/projects/-home-runner-work-Sitios-Sitios/1d3f2ea2-fb9f-41e4-b5a3-774a8698e194/tool-results/webfetch-1796672828703-zo58m8.pdf` (esa ruta existe solo en esta corrida) o que Lucas pegue la tasa.",
+ "ultimo": "Nada nuevo entregado. Plazo fijo verificado: 21,67 % TNA (BCRA, 03/12/2026, TEA ≈ 24 %). Búsquedas en bcra.gob.ar solo dan la regla (tope = 1,25 × préstamos personales) y B 13251 de octubre, sin cifra de diciembre. Clave de voz presente.",
+ "lecciones": 11,
+ "leccion": "Con python bloqueado, la regla del tope (1,25 × préstamos personales) no es una cifra de diciembre: no la calculo con datos de enero ni octubre",
+ "t": 1796672845207
 }

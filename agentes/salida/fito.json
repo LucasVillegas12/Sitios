@@ -5,9 +5,9 @@
   "color": "#2f8be6",
   "orden": 0,
   "estado": "esperando",
-  "haciendo": "Rehacer tarjeta-o-invertir: el Espía busca la tasa de tarjeta de diciembre",
-  "ultimo": "Respondí a Lucas y repartí el rehacer del reel con reglas medibles",
-  "lecciones": 10,
-  "leccion": "Al rehacer un video, arrancar por el Espía con datos del mes y pasar las reglas medibles en la tarea",
-  "t": 1796660000000
+  "haciendo": "Rehacer tarjeta-o-invertir: el Espía decodifica el PDF y sigue el equipo",
+  "ultimo": "Respondí a Lucas y repartí el rehacer con el comando del PDF y una alternativa (tope BCRA)",
+  "lecciones": 11,
+  "leccion": "Si el Espía puede frenarse por una aprobación, nombrar en la tarea el comando exacto y la alternativa para que siga",
+  "t": 1796670000000
 }

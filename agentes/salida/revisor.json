@@ -5,9 +5,9 @@
  "color": "#30d158",
  "orden": 4,
  "estado": "esperando",
- "haciendo": "Sigue devuelto guita-tarjeta-o-invertir: no hay guion ni mp4 nuevos. python3 -I vuelve a pedir aprobación en la nube y el PDF B 13264 no está en esta máquina; sin tasa de tarjeta de diciembre no hay nada que medir.",
- "ultimo": "Revisé el estado de la cadena: Espía, Guionista y Video siguen en 'esperando'. No aprobé nada. Actualicé agentes/revision/guita-tarjeta-o-invertir.md con el desbloqueo exacto.",
+ "haciendo": "Sigue devuelto guita-tarjeta-o-invertir: no hay guion ni mp4 nuevos. python3 -I pdftexto.py volvió a pedir aprobación (probado una vez con el PDF B 13264 de esta corrida); sin tasa de tarjeta de diciembre no hay nada que medir.",
+ "ultimo": "Tercera pasada: Espía, Guionista y Video siguen en 'esperando'. No aprobé nada. Actualicé agentes/revision/guita-tarjeta-o-invertir.md con el comando exacto para destrabar y los umbrales que voy a medir.",
  "lecciones": 10,
- "leccion": "Si el pedido autoriza python3 -I pero la nube igual pide aprobación, no lo rodeo con node ni uso cifras de blog: dejo 'esperando' y digo el comando y que el PDF hay que volver a bajarlo",
- "t": 1796668000000
+ "leccion": "Pruebo python3 -I una sola vez y sin tuberías; si pide aprobación no lo rodeo con node ni cifras de blog: dejo 'esperando' y escribo el comando con la ruta",
+ "t": 1796673000000
 }
