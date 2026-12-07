@@ -27,6 +27,13 @@ Orden = prioridad (según Google Trends del 5 dic 2026 y encaje con el sitio).
 | 20 | Calculadora de sueño (ciclos de 90 min) — 7/10 | salud | publicada |
 | 21 | Aumento de peso en el embarazo (IOM 2009) — 6/10 | nutricion | publicada |
 | 22 | Volumen de entrenamiento semanal (series por músculo) — 6/10 | fuerza | publicada |
+| 23 | Superávit calórico para ganar masa muscular — 7/10 | nutricion | pendiente |
+| 24 | Dosis de creatina por peso (carga y mantenimiento, ISSN) — 7/10 | nutricion | pendiente |
+| 25 | Horarios de ayuno intermitente (16/8, 18/6, 20/4) — 7/10 | nutricion | pendiente |
+| 26 | Cafeína: dosis por peso y tope diario (ISSN, EFSA) — 6/10 | nutricion | pendiente |
+| 27 | Puntaje DOTS/Wilks de powerlifting — 6/10 | fuerza | pendiente |
+
+Investigación del 8 dic 2026 (madrugada): mismo método (demanda inferida por presencia en sitios en español + encaje + fuente primaria). Sin volúmenes reales; validar con Keyword Planner.
 
 Investigación del 7 dic 2026 noche (18-22): mismo método, sin volúmenes reales; aparecen en enfaf, miniwebtool, hacecuentas y mycalcbuddy. Validar con Keyword Planner.
 

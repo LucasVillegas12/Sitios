@@ -17,6 +17,14 @@
  },
  {
   "sitio": "fitcuenta",
+  "fecha": "2026-12-08",
+  "corrida": "corrida nocturna",
+  "hizo": "backlog sin pendientes, así que investigué y sumé 5 herramientas (23-27: superávit calórico, creatina, ayuno intermitente, cafeína, DOTS/Wilks) con puntaje.",
+  "controles": "npm ci, typecheck, test y build pasaron en main.",
+  "sigue": "herramienta 23, superávit calórico."
+ },
+ {
+  "sitio": "fitcuenta",
   "fecha": "2026-12-07",
   "corrida": "corrida Vigía",
   "hizo": "enlacé calorías quemadas desde calorías, déficit y agua; la marqué publicada.",
