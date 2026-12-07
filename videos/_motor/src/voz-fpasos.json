@@ -1,0 +1,438 @@
+{
+ "gancho": {
+  "dur": 4.963265,
+  "texto": "¿Diez mil pasos? Ese número salió de una publicidad. Al final te digo cuántos alcanzan.",
+  "palabras": [
+   {
+    "p": "¿Diez",
+    "t": 0
+   },
+   {
+    "p": "mil",
+    "t": 0.313
+   },
+   {
+    "p": "pasos?",
+    "t": 0.499
+   },
+   {
+    "p": "Ese",
+    "t": 1.103
+   },
+   {
+    "p": "número",
+    "t": 1.358
+   },
+   {
+    "p": "salió",
+    "t": 1.66
+   },
+   {
+    "p": "de",
+    "t": 1.916
+   },
+   {
+    "p": "una",
+    "t": 2.032
+   },
+   {
+    "p": "publicidad.",
+    "t": 2.206
+   },
+   {
+    "p": "Al",
+    "t": 2.902
+   },
+   {
+    "p": "final",
+    "t": 3.1
+   },
+   {
+    "p": "te",
+    "t": 3.39
+   },
+   {
+    "p": "digo",
+    "t": 3.495
+   },
+   {
+    "p": "cuántos",
+    "t": 3.773
+   },
+   {
+    "p": "alcanzan.",
+    "t": 4.226
+   }
+  ]
+ },
+ "yo": {
+  "dur": 2.037551,
+  "texto": "Yo me sentía en falta si no llegaba.",
+  "palabras": [
+   {
+    "p": "Yo",
+    "t": 0
+   },
+   {
+    "p": "me",
+    "t": 0.186
+   },
+   {
+    "p": "sentía",
+    "t": 0.29
+   },
+   {
+    "p": "en",
+    "t": 0.604
+   },
+   {
+    "p": "falta",
+    "t": 0.731
+   },
+   {
+    "p": "si",
+    "t": 1.068
+   },
+   {
+    "p": "no",
+    "t": 1.196
+   },
+   {
+    "p": "llegaba.",
+    "t": 1.312
+   }
+  ]
+ },
+ "origen": {
+  "dur": 3.186939,
+  "texto": "Busqué el origen: Japón, mil novecientos sesenta y cinco.",
+  "palabras": [
+   {
+    "p": "Busqué",
+    "t": 0
+   },
+   {
+    "p": "el",
+    "t": 0.418
+   },
+   {
+    "p": "origen:",
+    "t": 0.534
+   },
+   {
+    "p": "Japón,",
+    "t": 1.045
+   },
+   {
+    "p": "mil",
+    "t": 1.544
+   },
+   {
+    "p": "novecientos",
+    "t": 1.741
+   },
+   {
+    "p": "sesenta",
+    "t": 2.287
+   },
+   {
+    "p": "y",
+    "t": 2.635
+   },
+   {
+    "p": "cinco.",
+    "t": 2.694
+   }
+  ]
+ },
+ "podometro": {
+  "dur": 4.780408,
+  "texto": "Un podómetro llamado manpo-kei: medidor de diez mil pasos. Marketing, no ciencia.",
+  "palabras": [
+   {
+    "p": "Un",
+    "t": 0
+   },
+   {
+    "p": "podómetro",
+    "t": 0.163
+   },
+   {
+    "p": "llamado",
+    "t": 0.627
+   },
+   {
+    "p": "manpo-kei:",
+    "t": 1.045
+   },
+   {
+    "p": "medidor",
+    "t": 1.858
+   },
+   {
+    "p": "de",
+    "t": 2.252
+   },
+   {
+    "p": "diez",
+    "t": 2.357
+   },
+   {
+    "p": "mil",
+    "t": 2.577
+   },
+   {
+    "p": "pasos.",
+    "t": 2.786
+   },
+   {
+    "p": "Marketing,",
+    "t": 3.297
+   },
+   {
+    "p": "no",
+    "t": 3.866
+   },
+   {
+    "p": "ciencia.",
+    "t": 4.04
+   }
+  ]
+ },
+ "estudio": {
+  "dur": 4.91102,
+  "texto": "En dos mil veinticinco, un estudio con más de ciento sesenta mil adultos encontró otro número.",
+  "palabras": [
+   {
+    "p": "En",
+    "t": 0
+   },
+   {
+    "p": "dos",
+    "t": 0.197
+   },
+   {
+    "p": "mil",
+    "t": 0.372
+   },
+   {
+    "p": "veinticinco,",
+    "t": 0.546
+   },
+   {
+    "p": "un",
+    "t": 1.277
+   },
+   {
+    "p": "estudio",
+    "t": 1.428
+   },
+   {
+    "p": "con",
+    "t": 1.811
+   },
+   {
+    "p": "más",
+    "t": 1.974
+   },
+   {
+    "p": "de",
+    "t": 2.148
+   },
+   {
+    "p": "ciento",
+    "t": 2.252
+   },
+   {
+    "p": "sesenta",
+    "t": 2.612
+   },
+   {
+    "p": "mil",
+    "t": 2.995
+   },
+   {
+    "p": "adultos",
+    "t": 3.181
+   },
+   {
+    "p": "encontró",
+    "t": 3.646
+   },
+   {
+    "p": "otro",
+    "t": 4.133
+   },
+   {
+    "p": "número.",
+    "t": 4.342
+   }
+  ]
+ },
+ "recuerda": {
+  "dur": 1.567347,
+  "texto": "Y es bastante más bajo.",
+  "palabras": [
+   {
+    "p": "Y",
+    "t": 0
+   },
+   {
+    "p": "es",
+    "t": 0.163
+   },
+   {
+    "p": "bastante",
+    "t": 0.302
+   },
+   {
+    "p": "más",
+    "t": 0.766
+   },
+   {
+    "p": "bajo.",
+    "t": 0.987
+   }
+  ]
+ },
+ "revela": {
+  "dur": 4.075102,
+  "texto": "Siete mil: cuarenta y siete por ciento menos riesgo de muerte que con dos mil.",
+  "palabras": [
+   {
+    "p": "Siete",
+    "t": 0
+   },
+   {
+    "p": "mil:",
+    "t": 0.348
+   },
+   {
+    "p": "cuarenta",
+    "t": 0.731
+   },
+   {
+    "p": "y",
+    "t": 1.196
+   },
+   {
+    "p": "siete",
+    "t": 1.265
+   },
+   {
+    "p": "por",
+    "t": 1.533
+   },
+   {
+    "p": "ciento",
+    "t": 1.707
+   },
+   {
+    "p": "menos",
+    "t": 2.067
+   },
+   {
+    "p": "riesgo",
+    "t": 2.334
+   },
+   {
+    "p": "de",
+    "t": 2.659
+   },
+   {
+    "p": "muerte",
+    "t": 2.775
+   },
+   {
+    "p": "que",
+    "t": 3.1
+   },
+   {
+    "p": "con",
+    "t": 3.251
+   },
+   {
+    "p": "dos",
+    "t": 3.425
+   },
+   {
+    "p": "mil.",
+    "t": 3.599
+   }
+  ]
+ },
+ "cta": {
+  "dur": 5.041633,
+  "texto": "Calculá los tuyos en FitCuenta. Mandáselo a quien cuenta pasos. En el próximo: lo que importa más.",
+  "palabras": [
+   {
+    "p": "Calculá",
+    "t": 0
+   },
+   {
+    "p": "los",
+    "t": 0.43
+   },
+   {
+    "p": "tuyos",
+    "t": 0.592
+   },
+   {
+    "p": "en",
+    "t": 0.894
+   },
+   {
+    "p": "FitCuenta.",
+    "t": 1.01
+   },
+   {
+    "p": "Mandáselo",
+    "t": 1.637
+   },
+   {
+    "p": "a",
+    "t": 2.125
+   },
+   {
+    "p": "quien",
+    "t": 2.183
+   },
+   {
+    "p": "cuenta",
+    "t": 2.357
+   },
+   {
+    "p": "pasos.",
+    "t": 2.682
+   },
+   {
+    "p": "En",
+    "t": 3.123
+   },
+   {
+    "p": "el",
+    "t": 3.286
+   },
+   {
+    "p": "próximo:",
+    "t": 3.39
+   },
+   {
+    "p": "lo",
+    "t": 3.866
+   },
+   {
+    "p": "que",
+    "t": 3.994
+   },
+   {
+    "p": "importa",
+    "t": 4.11
+   },
+   {
+    "p": "más.",
+    "t": 4.528
+   }
+  ]
+ }
+}

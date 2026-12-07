@@ -11,6 +11,9 @@ import {CafeBrasa, DUR_CAFEB} from './brasa';
 import {PerfilGF} from './perfil';
 import {Cafe3D, DUR_CAFE} from './cafe3d';
 import {Hoja} from './hoja';
+import {GuitaDiciembre, DUR_GDIC} from './guitadic';
+import {GuitaTarjeta, DUR_GTAR} from './guitatar';
+import {FitPasos, DUR_FPASOS} from './fitpasos';
 type Esc = {de: number; a: number};
 const ORDEN = ['gancho', 'recibo', 'descuentos', 'total', 'aguinaldo', 'calcu', 'cta'] as const;
 const E: Record<string, Esc> = {};
@@ -198,4 +201,8 @@ registerRoot(() => <><Composition id="SueldoNeto" component={SueldoNeto} width={
       <Composition id="CafeBrasa" component={CafeBrasa} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_CAFEB)} />
       <Composition id="CafeBrasa-billete" component={CafeBrasa} defaultProps={{paleta: 'billete'}} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_CAFEB)} />
       <Composition id="CafeBrasa-electrico" component={CafeBrasa} defaultProps={{paleta: 'electrico'}} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_CAFEB)} />
-      <Composition id="CafeBrasa-pulso" component={CafeBrasa} defaultProps={{paleta: 'pulso'}} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_CAFEB)} /><Composition id="Hoja" component={Hoja} width={2160} height={1920} fps={FPS} durationInFrames={1} defaultProps={{n: 32, desde: 1, cols: 8}} /></>);
+      <Composition id="CafeBrasa-pulso" component={CafeBrasa} defaultProps={{paleta: 'pulso'}} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_CAFEB)} />
+      <Composition id="GuitaDiciembre" component={GuitaDiciembre} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_GDIC)} />
+      <Composition id="GuitaTarjeta" component={GuitaTarjeta} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_GTAR)} />
+      <Composition id="FitPasos" component={FitPasos} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_FPASOS)} />
+      <Composition id="Hoja" component={Hoja} width={2160} height={1920} fps={FPS} durationInFrames={1} defaultProps={{n: 32, desde: 1, cols: 8}} /></>);

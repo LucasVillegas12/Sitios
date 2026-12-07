@@ -30,7 +30,7 @@ export const DUR_CAFEB = _t;
 const w = (id: string, p: string) => s2f(VZ[id].palabras.find((x) => x.p.toLowerCase().includes(p.toLowerCase()))?.t ?? 0);
 
 /* ---------- fondo 3D: escritorio de noche, cálido y desenfocado ---------- */
-const Cuarto: React.FC = () => {
+export const Cuarto: React.FC = () => {
   const f = useCurrentFrame();
   const z = 9.5 - f * 0.004; const x = Math.sin(f / 140) * 0.35;
   return (
@@ -67,10 +67,10 @@ const Cuarto: React.FC = () => {
 };
 
 /* ---------- personaje 3D estilo animación, con el café en la mano ---------- */
-const Personaje: React.FC<{d?: number}> = ({d = 0}) => {
+export const Personaje: React.FC<{d?: number; taza?: boolean}> = ({d = 0, taza = true}) => {
   const f = useCurrentFrame();
   const k = sp(f, d, 12, 0.6);
-  const sorbo = Math.max(0, Math.sin((f - d - 25) / 14)) * 0.35;
+  const sorbo = !taza ? -0.75 : Math.max(0, Math.sin((f - d - 25) / 14)) * 0.35;
   return (
     <div style={{position: 'absolute', left: 0, top: 300, width: 1080, height: 1150, opacity: Math.min(1, k * 1.4)}}>
       <ThreeCanvas width={1080} height={1120} camera={{fov: 30, position: [0, 1.9, 10.5]}} gl={{alpha: true, antialias: true}}>
@@ -87,8 +87,8 @@ const Personaje: React.FC<{d?: number}> = ({d = 0}) => {
           {/* brazo con la taza */}
           <group position={[0.7, 1.9, 0.2]} rotation={[-0.9 - sorbo, 0, 0.35]}>
             <mesh position={[0, -0.45, 0]}><capsuleGeometry args={[0.2, 0.7, 6, 16]} /><meshStandardMaterial color={B.ropa} /></mesh>
-            <mesh position={[0, -1.05, 0.05]}><cylinderGeometry args={[0.24, 0.2, 0.42, 24]} /><meshStandardMaterial color="#f2ebe2" /></mesh>
-            <mesh position={[0, -0.85, 0.05]} rotation={[Math.PI / 2, 0, 0]}><circleGeometry args={[0.21, 24]} /><meshStandardMaterial color="#5b3420" /></mesh>
+            {taza && <><mesh position={[0, -1.05, 0.05]}><cylinderGeometry args={[0.24, 0.2, 0.42, 24]} /><meshStandardMaterial color="#f2ebe2" /></mesh>
+            <mesh position={[0, -0.85, 0.05]} rotation={[Math.PI / 2, 0, 0]}><circleGeometry args={[0.21, 24]} /><meshStandardMaterial color="#5b3420" /></mesh></>}
           </group>
           <mesh position={[-0.78, 1.5, 0]} rotation={[0, 0, -0.15]}><capsuleGeometry args={[0.2, 0.9, 6, 16]} /><meshStandardMaterial color={B.ropa} /></mesh>
         </group>
@@ -124,7 +124,7 @@ const SubArriba: React.FC<{id: string; claves: string[]}> = ({id, claves}) => {
 };
 
 /* ---------- piezas ---------- */
-const PanelB: React.FC<{titulo: string; chip?: string; x?: number; y: number; w?: number; d?: number; children: React.ReactNode}> = ({titulo, chip, x = 120, y, w: ancho = 840, d = 0, children}) => {
+export const PanelB: React.FC<{titulo: string; chip?: string; x?: number; y: number; w?: number; d?: number; children: React.ReactNode}> = ({titulo, chip, x = 120, y, w: ancho = 840, d = 0, children}) => {
   const f = useCurrentFrame(); const k = sp(f, d, 12, 0.65);
   return (
     <div style={{position: 'absolute', left: x, top: y + Math.sin((f - d) / 30) * 5, width: ancho, opacity: Math.min(1, k * 1.5), transform: `scale(${0.82 + k * 0.18}) rotate(${(1 - k) * -4}deg)`}}>
@@ -142,18 +142,18 @@ const Etiqueta: React.FC<{txt: string; d: number}> = ({txt, d}) => {
   const f = useCurrentFrame(); const k = sp(f, d, 10, 0.5);
   return <div style={{position: 'absolute', top: 1470, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}><div style={{transform: `scale(${k})`, background: B.naranja, color: B.tinta, fontFamily: F.texto, fontWeight: 900, fontSize: 44, letterSpacing: '.03em', padding: '14px 34px', borderRadius: 16, boxShadow: `0 0 50px ${B.naranja}aa`}}>{txt}</div></div>;
 };
-const Sello: React.FC<{txt: string; d: number; top: number}> = ({txt, d, top}) => {
+export const Sello: React.FC<{txt: string; d: number; top: number}> = ({txt, d, top}) => {
   const f = useCurrentFrame(); const k = interpolate(f, [d, d + 6], [2.2, 1], {...cl, easing: Easing.out(Easing.cubic)}); const o = interpolate(f, [d, d + 3], [0, 1], cl);
   return <div style={{position: 'absolute', top, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: o}}><div style={{transform: `scale(${k}) rotate(-6deg)`, background: B.naranja, color: B.tinta, fontFamily: F.texto, fontWeight: 900, fontSize: 64, padding: '10px 30px', borderRadius: 12, border: '4px solid #fff', boxShadow: '0 20px 50px rgba(0,0,0,.6)'}}>{txt}</div></div>;
 };
 const Marca: React.FC = () => <div style={{position: 'absolute', bottom: 120, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}><div style={{background: '#1a1210cc', border: `1px solid ${B.linea}`, borderRadius: 20, padding: '8px 22px', fontFamily: F.texto, fontWeight: 700, fontSize: 26, color: '#e8dcd3'}}><span style={{color: B.naranja}}>●</span> Guita fácil</div></div>;
-const Fila: React.FC<{l: string; n: string; v: string; on?: boolean}> = ({l, n, v, on = true}) => (
+export const Fila: React.FC<{l: string; n: string; v: string; on?: boolean}> = ({l, n, v, on = true}) => (
   <div style={{display: 'flex', alignItems: 'center', gap: 18, padding: '12px 0', borderBottom: `1px solid ${B.linea2}`, opacity: on ? 1 : 0.25}}>
     <div style={{width: 54, height: 54, borderRadius: 27, background: B.naranja, display: 'grid', placeItems: 'center', fontWeight: 900, fontSize: 28}}>{l}</div>
     <span style={{flex: 1, fontSize: 36, fontWeight: 700}}>{n}</span><span style={{fontSize: 34, color: B.claro, fontWeight: 700}}>{v}</span>
   </div>
 );
-const peso = (n: number) => '$' + Math.round(n).toLocaleString('es-AR');
+export const peso = (n: number) => '$' + Math.round(n).toLocaleString('es-AR');
 
 const Chat: React.FC = () => {
   const f = useCurrentFrame(); const q = '¿Cuánto gasto en café por año?'; const n = Math.floor(interpolate(f, [8, 50], [0, q.length], cl));

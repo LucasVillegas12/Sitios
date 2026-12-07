@@ -51,7 +51,7 @@
     {
       "agente": "video",
       "tarea": "Renderizar los 3 reels sobre brasa.tsx con la paleta indicada en cada uno (billete, electrico, pulso), voz de Fernando, render --gl=angle, mínimo 3 rondas de autoevaluación con hoja de cuadros. Dejar agentes/salida/video-<id>.json con la ruta del mp4.",
-      "hecho": false
+      "hecho": true
     },
     {
       "agente": "revisor",

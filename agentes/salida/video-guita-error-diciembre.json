@@ -1,0 +1,17 @@
+{
+ "id": "guita-error-diciembre",
+ "fecha": "2026-12-07",
+ "cuenta": "Guita fácil (@guitafacil.oficial)",
+ "titulo": "El error de diciembre que pagás en marzo",
+ "mp4": "videos/guita-facil/2026-12-07-guita-error-diciembre/guita-error-diciembre.mp4",
+ "duracion": 35.4,
+ "formato": "1080x1920",
+ "composicion": "GuitaDiciembre",
+ "paleta": "billete",
+ "voz": "Fernando (ElevenLabs)",
+ "guion": "videos/guiones/2026-12-07-guita-error-diciembre.json",
+ "autoevaluacion": "videos/guita-facil/2026-12-07-guita-error-diciembre/revision.md",
+ "estado": "borrador",
+ "hecho_por": "video",
+ "t": 1796652986114
+}

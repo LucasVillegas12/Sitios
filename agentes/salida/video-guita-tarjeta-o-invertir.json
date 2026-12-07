@@ -1,0 +1,18 @@
+{
+ "id": "guita-tarjeta-o-invertir",
+ "fecha": "2026-12-07",
+ "cuenta": "Guita fácil (@guitafacil.oficial)",
+ "titulo": "Pagar la tarjeta o invertir el aguinaldo",
+ "mp4": "videos/guita-facil/2026-12-07-guita-tarjeta-o-invertir/guita-tarjeta-o-invertir.mp4",
+ "duracion": 34.5,
+ "formato": "1080x1920",
+ "composicion": "GuitaTarjeta",
+ "paleta": "electrico",
+ "voz": "Fernando (ElevenLabs)",
+ "guion": "videos/guiones/2026-12-07-guita-tarjeta-o-invertir.json",
+ "autoevaluacion": "videos/guita-facil/2026-12-07-guita-tarjeta-o-invertir/revision.md",
+ "aviso": "Tasas de mayo y agosto 2026: actualizarlas antes de publicar (ver guion, antes_de_publicar).",
+ "estado": "borrador",
+ "hecho_por": "video",
+ "t": 1796652986114
+}

@@ -1,0 +1,454 @@
+{
+ "gancho": {
+  "dur": 7.000816,
+  "texto": "Cobré el aguinaldo y debo la tarjeta. ¿Pago o invierto? Al final, cuánto perdés si te equivocás.",
+  "palabras": [
+   {
+    "p": "Cobré",
+    "t": 0
+   },
+   {
+    "p": "el",
+    "t": 0.395
+   },
+   {
+    "p": "aguinaldo",
+    "t": 0.511
+   },
+   {
+    "p": "y",
+    "t": 1.103
+   },
+   {
+    "p": "debo",
+    "t": 1.219
+   },
+   {
+    "p": "la",
+    "t": 1.463
+   },
+   {
+    "p": "tarjeta.",
+    "t": 1.591
+   },
+   {
+    "p": "¿Pago",
+    "t": 2.659
+   },
+   {
+    "p": "o",
+    "t": 3.181
+   },
+   {
+    "p": "invierto?",
+    "t": 3.297
+   },
+   {
+    "p": "Al",
+    "t": 4.481
+   },
+   {
+    "p": "final,",
+    "t": 4.644
+   },
+   {
+    "p": "cuánto",
+    "t": 5.097
+   },
+   {
+    "p": "perdés",
+    "t": 5.468
+   },
+   {
+    "p": "si",
+    "t": 5.886
+   },
+   {
+    "p": "te",
+    "t": 6.026
+   },
+   {
+    "p": "equivocás.",
+    "t": 6.142
+   }
+  ]
+ },
+ "impulso": {
+  "dur": 1.802449,
+  "texto": "Yo iba directo al plazo fijo.",
+  "palabras": [
+   {
+    "p": "Yo",
+    "t": 0
+   },
+   {
+    "p": "iba",
+    "t": 0.232
+   },
+   {
+    "p": "directo",
+    "t": 0.453
+   },
+   {
+    "p": "al",
+    "t": 0.836
+   },
+   {
+    "p": "plazo",
+    "t": 0.952
+   },
+   {
+    "p": "fijo.",
+    "t": 1.254
+   }
+  ]
+ },
+ "plazofijo": {
+  "dur": 3.108571,
+  "texto": "En mayo pagaba de treinta y uno a treinta y seis por ciento.",
+  "palabras": [
+   {
+    "p": "En",
+    "t": 0
+   },
+   {
+    "p": "mayo",
+    "t": 0.209
+   },
+   {
+    "p": "pagaba",
+    "t": 0.453
+   },
+   {
+    "p": "de",
+    "t": 0.778
+   },
+   {
+    "p": "treinta",
+    "t": 0.882
+   },
+   {
+    "p": "y",
+    "t": 1.254
+   },
+   {
+    "p": "uno",
+    "t": 1.347
+   },
+   {
+    "p": "a",
+    "t": 1.579
+   },
+   {
+    "p": "treinta",
+    "t": 1.695
+   },
+   {
+    "p": "y",
+    "t": 1.997
+   },
+   {
+    "p": "seis",
+    "t": 2.078
+   },
+   {
+    "p": "por",
+    "t": 2.299
+   },
+   {
+    "p": "ciento.",
+    "t": 2.45
+   }
+  ]
+ },
+ "tarjeta": {
+  "dur": 3.657143,
+  "texto": "Pero la tarjeta, en agosto, cobraba casi ochenta y tres por ciento.",
+  "palabras": [
+   {
+    "p": "Pero",
+    "t": 0
+   },
+   {
+    "p": "la",
+    "t": 0.255
+   },
+   {
+    "p": "tarjeta,",
+    "t": 0.372
+   },
+   {
+    "p": "en",
+    "t": 0.824
+   },
+   {
+    "p": "agosto,",
+    "t": 0.987
+   },
+   {
+    "p": "cobraba",
+    "t": 1.544
+   },
+   {
+    "p": "casi",
+    "t": 1.939
+   },
+   {
+    "p": "ochenta",
+    "t": 2.218
+   },
+   {
+    "p": "y",
+    "t": 2.566
+   },
+   {
+    "p": "tres",
+    "t": 2.647
+   },
+   {
+    "p": "por",
+    "t": 2.891
+   },
+   {
+    "p": "ciento.",
+    "t": 3.077
+   }
+  ]
+ },
+ "doble": {
+  "dur": 3.056327,
+  "texto": "Más del doble. Y todavía falta el número que duele.",
+  "palabras": [
+   {
+    "p": "Más",
+    "t": 0
+   },
+   {
+    "p": "del",
+    "t": 0.279
+   },
+   {
+    "p": "doble.",
+    "t": 0.453
+   },
+   {
+    "p": "Y",
+    "t": 1.08
+   },
+   {
+    "p": "todavía",
+    "t": 1.265
+   },
+   {
+    "p": "falta",
+    "t": 1.73
+   },
+   {
+    "p": "el",
+    "t": 2.02
+   },
+   {
+    "p": "número",
+    "t": 2.136
+   },
+   {
+    "p": "que",
+    "t": 2.45
+   },
+   {
+    "p": "duele.",
+    "t": 2.554
+   }
+  ]
+ },
+ "cuenta": {
+  "dur": 5.694694,
+  "texto": "Con un millón a treinta días, el plazo fijo da menos de treinta mil. La tarjeta cobra sesenta y ocho mil.",
+  "palabras": [
+   {
+    "p": "Con",
+    "t": 0
+   },
+   {
+    "p": "un",
+    "t": 0.221
+   },
+   {
+    "p": "millón",
+    "t": 0.302
+   },
+   {
+    "p": "a",
+    "t": 0.604
+   },
+   {
+    "p": "treinta",
+    "t": 0.662
+   },
+   {
+    "p": "días,",
+    "t": 1.045
+   },
+   {
+    "p": "el",
+    "t": 1.428
+   },
+   {
+    "p": "plazo",
+    "t": 1.567
+   },
+   {
+    "p": "fijo",
+    "t": 1.846
+   },
+   {
+    "p": "da",
+    "t": 2.136
+   },
+   {
+    "p": "menos",
+    "t": 2.276
+   },
+   {
+    "p": "de",
+    "t": 2.566
+   },
+   {
+    "p": "treinta",
+    "t": 2.682
+   },
+   {
+    "p": "mil.",
+    "t": 3.088
+   },
+   {
+    "p": "La",
+    "t": 3.611
+   },
+   {
+    "p": "tarjeta",
+    "t": 3.762
+   },
+   {
+    "p": "cobra",
+    "t": 4.168
+   },
+   {
+    "p": "sesenta",
+    "t": 4.447
+   },
+   {
+    "p": "y",
+    "t": 4.876
+   },
+   {
+    "p": "ocho",
+    "t": 4.946
+   },
+   {
+    "p": "mil.",
+    "t": 5.178
+   }
+  ]
+ },
+ "revela": {
+  "dur": 3.239184,
+  "texto": "Perdés unos cuarenta mil por mes. Primero, pagá la tarjeta.",
+  "palabras": [
+   {
+    "p": "Perdés",
+    "t": 0
+   },
+   {
+    "p": "unos",
+    "t": 0.395
+   },
+   {
+    "p": "cuarenta",
+    "t": 0.592
+   },
+   {
+    "p": "mil",
+    "t": 0.964
+   },
+   {
+    "p": "por",
+    "t": 1.138
+   },
+   {
+    "p": "mes.",
+    "t": 1.324
+   },
+   {
+    "p": "Primero,",
+    "t": 1.649
+   },
+   {
+    "p": "pagá",
+    "t": 2.159
+   },
+   {
+    "p": "la",
+    "t": 2.426
+   },
+   {
+    "p": "tarjeta.",
+    "t": 2.543
+   }
+  ]
+ },
+ "cta": {
+  "dur": 3.787755,
+  "texto": "Mandáselo a quien la financia. En el próximo: cómo dividir el aguinaldo.",
+  "palabras": [
+   {
+    "p": "Mandáselo",
+    "t": 0
+   },
+   {
+    "p": "a",
+    "t": 0.522
+   },
+   {
+    "p": "quien",
+    "t": 0.58
+   },
+   {
+    "p": "la",
+    "t": 0.813
+   },
+   {
+    "p": "financia.",
+    "t": 0.929
+   },
+   {
+    "p": "En",
+    "t": 1.498
+   },
+   {
+    "p": "el",
+    "t": 1.649
+   },
+   {
+    "p": "próximo:",
+    "t": 1.776
+   },
+   {
+    "p": "cómo",
+    "t": 2.299
+   },
+   {
+    "p": "dividir",
+    "t": 2.577
+   },
+   {
+    "p": "el",
+    "t": 2.961
+   },
+   {
+    "p": "aguinaldo.",
+    "t": 3.065
+   }
+  ]
+ }
+}

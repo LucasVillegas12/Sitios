@@ -1,0 +1,17 @@
+{
+ "id": "fit-10000-pasos",
+ "fecha": "2026-12-07",
+ "cuenta": "FitCuenta",
+ "titulo": "10.000 pasos: ¿mito o verdad?",
+ "mp4": "videos/fitcuenta/2026-12-07-fit-10000-pasos/fit-10000-pasos.mp4",
+ "duracion": 33.7,
+ "formato": "1080x1920",
+ "composicion": "FitPasos",
+ "paleta": "pulso",
+ "voz": "Fernando (ElevenLabs)",
+ "guion": "videos/guiones/2026-12-07-fit-10000-pasos.json",
+ "autoevaluacion": "videos/fitcuenta/2026-12-07-fit-10000-pasos/revision.md",
+ "estado": "borrador",
+ "hecho_por": "video",
+ "t": 1796652986114
+}
