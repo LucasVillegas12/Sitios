@@ -57,6 +57,14 @@
  },
  {
   "sitio": "fitcuenta",
+  "fecha": "2026-12-07",
+  "corrida": "corrida continua, bloque 8 (cierre)",
+  "hizo": "#17 FFMI y masa magra (`/nutricion/calculadora-ffmi/`): con % de grasa o Boer, FFMI normalizado (Kouri 1995), aviso >25 en hombres, tabla de masa magra por FFMI. Enlazada desde grasa corporal.",
+  "controles": "typecheck, 213 tests y build pasan.",
+  "sigue": ""
+ },
+ {
+  "sitio": "fitcuenta",
   "fecha": "2026-12-06",
   "corrida": "corrida de noche",
   "hizo": "enlacé la calculadora de déficit desde calorías e IMC; #4 marcada \"publicada\".",

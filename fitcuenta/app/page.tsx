@@ -7,6 +7,7 @@ export default function Home() {
     ["/nutricion/calculadora-de-proteinas/", "Calculadora de proteínas", "Cuántos gramos de proteína necesitás por día."],
     ["/nutricion/calculadora-peso-ideal/", "Calculadora de peso ideal", "Tu peso ideal según tu altura y sexo."],
     ["/nutricion/calculadora-grasa-corporal/", "Calculadora de grasa corporal", "Tu porcentaje de grasa con cinta métrica."],
+    ["/nutricion/calculadora-ffmi/", "Calculadora de FFMI", "Tu masa magra y tu índice de masa libre de grasa."],
     ["/nutricion/calorias-quemadas/", "Calorías quemadas", "Cuánto gastás caminando, corriendo o en bici."],
     ["/cardio/zonas-frecuencia-cardiaca/", "Zonas de frecuencia cardíaca", "Tus latidos para cada zona de entrenamiento."],
     ["/cardio/calculadora-ritmo-carrera/", "Ritmo de carrera", "Tu ritmo por km y tu tiempo en 5K, 10K y maratón."],
