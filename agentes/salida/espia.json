@@ -1,0 +1,13 @@
+{
+ "id": "espia",
+ "nombre": "Espía",
+ "rol": "Busca lo más viral y los anuncios que escalan en cada nicho",
+ "color": "#8e5cf7",
+ "orden": 1,
+ "estado": "listo",
+ "haciendo": "Terminé: dosier con fuentes verificadas para los 3 reels",
+ "ultimo": "investigacion/dosier-2026-12-07.md: 10 hallazgos, datos con fecha, lista NO USAR y 5 ideas. Biblioteca de anuncios de Meta: 403 sin sesión",
+ "lecciones": 5,
+ "leccion": "Anotar el mes de cada dato y separar lo que no se puede usar",
+ "t": 1796632222213
+}

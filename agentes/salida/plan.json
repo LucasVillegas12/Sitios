@@ -41,7 +41,7 @@
     {
       "agente": "espia",
       "tarea": "Completar el dosier de hoy: verificar fuentes para los 3 temas (cuotas sin interés y su costo real, TNA de tarjeta vs plazo fijo actual, origen del número 10.000 pasos y estudios de 7.000-8.000). Probar la biblioteca de anuncios de Meta para ver anuncios que escalan en finanzas personales y fitness; si no anda, anotarlo.",
-      "hecho": false
+      "hecho": true
     },
     {
       "agente": "guionista",

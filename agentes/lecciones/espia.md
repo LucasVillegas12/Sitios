@@ -2,4 +2,8 @@
 
 Formato: - AAAA-MM-DD · qué pasó → qué hago distinto (fuente: revisor / Lucas / métricas / yo)
 
+- 2026-12-07 · Biblioteca de anuncios de Meta da 403 sin sesión (lector web) y curl pide aprobación → no perder tiempo ahí; buscar notas "se hizo viral" en medios, que a veces citan vistas, y pedirle a Lucas que la abra si hace falta (fuente: yo)
+- 2026-12-07 · Varias cifras "actuales" eran viejas (cuotas >100% era de 2018) o sin fecha → anotar el mes de cada dato y poner una lista "NO USAR" para el guionista (fuente: yo)
+- 2026-12-07 · Dos estudios de Lancet daban el mismo "0,47" midiendo cosas distintas, y un medio le atribuía a la OMS una cifra de pasos → ir al resumen en PubMed u organismo oficial antes de pasar un número (fuente: yo)
 - 2026-12-07 · WebSearch no trae vistas de reels → citar medios y anotar 'sin número'; próxima vez probar biblioteca de anuncios (fuente: yo)
+- 2026-12-07 · La cuenta de finanzas se llama Guita fácil, no Plata clara → usar siempre el nombre nuevo en el dosier (fuente: Lucas)
