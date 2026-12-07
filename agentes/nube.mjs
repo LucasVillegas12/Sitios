@@ -104,7 +104,8 @@ async function main() {
   else {
     // Fito reads Lucas' pending messages, answers and decides who works
     const pend = (await api('GET', '/api/all?desde=0')).docs.filter(d => d.path.startsWith('chat/') && d.data.rol === 'u' && !d.data.respondido).map(d => d.data).sort((a, b) => a.t - b.t);
-    const ctx = pend.map(m => `- (${new Date(m.t).toISOString()}) ${m.texto}`).join('\n') || '(sin mensajes nuevos: te despertaron con el botón iniciar)';
+    const tareaApp = (process.env.FITO_TAREA || '').trim();
+    const ctx = (tareaApp ? 'PEDIDO (ya le contestaste en el chat que arrancás): ' + tareaApp + '\n' : '') + (pend.map(m => '- ' + m.texto).join('\n') || (tareaApp ? '' : '(sin mensajes nuevos: te despertaron con el botón iniciar)'));
     try { fs.unlinkSync(path.join(SAL, 'respuesta.json')); } catch {}
     correr('fito', `Sos Fito (rol en agentes/roles/fito.md). Lucas te escribió desde la app:\n${ctx}\n\nRespondele y decidí. Escribí agentes/salida/respuesta.json con {"texto": "<tu respuesta, español rioplatense, 2 a 4 oraciones, sin emojis>", "opciones": [hasta 3 respuestas cortas opcionales], "correr": [ids de agentes a poner a trabajar en orden, de: espia, guionista, video, revisor, social, analista, sitios; vacío si alcanza con responder], "tarea": "<qué tienen que hacer, si corresponde>"}. Si la tarea es chica (una pregunta, un cambio de texto), hacela vos mismo ahora. Si pide armar videos sin guion, incluí guionista, video y revisor. Si actualizás el plan, usá agentes/salida/plan.json.`, MIN.fito);
     const resp = leer(path.join(SAL, 'respuesta.json')) || { texto: 'Recibí tu mensaje pero no pude armar la respuesta. Lo vuelvo a intentar en la próxima vuelta.' };

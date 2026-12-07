@@ -8,3 +8,5 @@ Formato: - AAAA-MM-DD · qué pasó → qué hago distinto (fuente: revisor / Lu
 - 2026-12-07 · El dosier trae datos de meses distintos y una lista NO USAR → mes de cada dato dicho y en pantalla, campo no_usar en el guion, cuentas propias desarrolladas en fuentes (fuente: yo)
 - 2026-12-07 · El "en el próximo" queda flojo si es genérico → encadenarlo con el reel siguiente del plan o con una idea del dosier, como una serie (fuente: yo)
 
+- 2026-12-07 · Lucas: el bucle no tiene que ser explícito ('aguantá hasta el final', 'al final te digo') → la tensión se arma con la historia: pregunta implícita, dato que falta, giro; nunca anunciar que la respuesta viene al final. Usar persuasión fuerte: curiosidad, contraste, pérdida, prueba social, especificidad (fuente: Lucas)
+- 2026-12-07 · Lucas: a los videos les falta desarrollo → más conflicto y escalada, cada escena suma algo nuevo (fuente: Lucas)

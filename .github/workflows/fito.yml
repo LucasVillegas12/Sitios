@@ -9,6 +9,9 @@ on:
       motivo:
         description: chat | iniciar | noche | manual
         default: manual
+      tarea:
+        description: pedido para Fito
+        default: ""
 
 # One run at a time; if another one comes in, it waits its turn (it doesn't cancel the one in progress)
 concurrency:
@@ -38,7 +41,7 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           FITO_URL: ${{ secrets.FITO_URL }}
           FITO_KEY: ${{ secrets.FITO_KEY }}
-          FITO_TAREA: ${{ github.event.client_payload.tarea }}
+          FITO_TAREA: ${{ github.event.client_payload.tarea || inputs.tarea }}
         run: node agentes/nube.mjs "${{ github.event.client_payload.motivo || inputs.motivo || 'manual' }}"
       - name: Guardar
         if: always()

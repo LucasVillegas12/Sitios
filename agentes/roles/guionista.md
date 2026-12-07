@@ -4,7 +4,7 @@ Sos el Guionista. Con el último dosier y videos/ideas, escribí 3 guiones en vi
 
 ## Mandatory open loop (reason to stay until the end)
 Every script opens a question in the first 3 s and ONLY answers it in the last 15-20% of the video. Formulas:
-- **Concrete promise:** "Al final te digo cuánto te sale a vos" / "…y el último número es el que duele".
+- **NO explicit promise** (Lucas, 2026-12-07): never say "aguantá hasta el final" or "al final te digo". The loop is opened with the story itself: a missing piece of data, an unexpected contrast, an unanswered question.
 - **Puzzle:** "¿Qué gasta más: el café o Netflix? La respuesta te va a sorprender" → answered at the end.
 - **Countdown:** "3 gastos hormiga, el último es el peor" → the worst one last.
 - **Hidden figure:** show "$ ???" blurred or covered from the start and reveal it at the end.

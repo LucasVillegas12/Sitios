@@ -7,3 +7,4 @@ Formato: - AAAA-MM-DD · qué pasó → qué hago distinto (fuente: revisor / Lu
 - 2026-12-07 · Dos estudios de Lancet daban el mismo "0,47" midiendo cosas distintas, y un medio le atribuía a la OMS una cifra de pasos → ir al resumen en PubMed u organismo oficial antes de pasar un número (fuente: yo)
 - 2026-12-07 · WebSearch no trae vistas de reels → citar medios y anotar 'sin número'; próxima vez probar biblioteca de anuncios (fuente: yo)
 - 2026-12-07 · La cuenta de finanzas se llama Guita fácil, no Plata clara → usar siempre el nombre nuevo en el dosier (fuente: Lucas)
+- 2026-12-07 · Lucas: lo que busco tiene que estar pegando HOY (tendencias de esta semana, audios y formatos que retienen) → priorizar lo de los últimos 7 días y explicar por qué retiene (fuente: Lucas)
