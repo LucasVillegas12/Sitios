@@ -7,6 +7,7 @@ import voz from './voz.json';
 import {SueldoNeto3D, DUR3D} from './reel3d';
 import {CafePersonas, DUR_CAFE_PERSONAS} from './barra';
 import {CafeNoche, DUR_CAFEN} from './cafenoche';
+import {CafeBrasa, DUR_CAFEB} from './brasa';
 import {Cafe3D, DUR_CAFE} from './cafe3d';
 import {Hoja} from './hoja';
 type Esc = {de: number; a: number};
@@ -191,4 +192,5 @@ export const SueldoNeto: React.FC = () => {
   );
 };
 
-registerRoot(() => <><Composition id="SueldoNeto" component={SueldoNeto} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR)} /><Composition id="SueldoNeto3D" component={SueldoNeto3D} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR3D)} /><Composition id="Cafe3D" component={Cafe3D} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_CAFE)} /><Composition id="CafePersonas" component={CafePersonas} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_CAFE_PERSONAS)} /><Composition id="CafeNoche" component={CafeNoche} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_CAFEN)} /><Composition id="Hoja" component={Hoja} width={2160} height={1920} fps={FPS} durationInFrames={1} defaultProps={{n: 32, desde: 1, cols: 8}} /></>);
+registerRoot(() => <><Composition id="SueldoNeto" component={SueldoNeto} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR)} /><Composition id="SueldoNeto3D" component={SueldoNeto3D} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR3D)} /><Composition id="Cafe3D" component={Cafe3D} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_CAFE)} /><Composition id="CafePersonas" component={CafePersonas} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_CAFE_PERSONAS)} /><Composition id="CafeNoche" component={CafeNoche} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_CAFEN)} />
+      <Composition id="CafeBrasa" component={CafeBrasa} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_CAFEB)} /><Composition id="Hoja" component={Hoja} width={2160} height={1920} fps={FPS} durationInFrames={1} defaultProps={{n: 32, desde: 1, cols: 8}} /></>);

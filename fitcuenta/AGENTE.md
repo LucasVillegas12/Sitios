@@ -74,3 +74,7 @@ La app de Fito es el **único** lugar donde Lucas mira y maneja todo; no entra a
 - En cada corrida leé el chat: las respuestas de Lucas (rol "u") a tus preguntas son decisiones; aplicalas y contá en el chat lo que hiciste con ellas.
 - Al terminar cada bloque agregá un documento a la colección `novedades`: `{id, t, titulo, texto, archivos:[rutas]}`.
 - Las corridas de video van con esfuerzo alto (ver `fito-vigia.ps1`).
+
+## Videos: estilo obligatorio desde 2026-12-07
+Usar estilo 'brasa' (videos/_motor/src/brasa.tsx) según investigacion/estilo-referencia-2.md (referencia @matheus.borges). No rearmar el sistema de agentes hasta que Lucas apruebe investigacion/sistema-referencia.md.
+

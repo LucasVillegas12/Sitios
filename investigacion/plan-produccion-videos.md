@@ -65,3 +65,7 @@ Lucas aprobó el estilo del reel de sueldo neto en 3D. Desde ahora todo video se
 ## Referencia principal = reel @_mati.alvez (desde 2026-12-07)
 Estilo 'noche': usar componentes de videos/_motor/src/noche.tsx, voz con vozts.mjs (subtítulos por palabra), personas/personajes en el medio y nunca al inicio. Tabla completa: investigacion/comparacion-referencia.md. Ejemplo: CafeNoche (src/cafenoche.tsx).
 
+
+## NUEVA referencia principal = reel @matheus.borges (desde 2026-12-07)
+Reemplaza a @_mati.alvez. Estilo 'brasa': videos/_motor/src/brasa.tsx (Cuarto 3D fijo, PanelB con borde naranja, SubArriba, Etiqueta, Sello, Marca, Personaje solo en el medio). Guion en primera persona con arco temporal y gancho 'Si vos…, yo…'. Todo el detalle: investigacion/estilo-referencia-2.md. Sistema de agentes propuesto (pendiente de aprobación de Lucas): investigacion/sistema-referencia.md.
+

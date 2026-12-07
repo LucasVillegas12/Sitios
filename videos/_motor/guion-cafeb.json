@@ -1,0 +1,10 @@
+{"escenas":[
+ {"id":"gancho","texto":"Si tomás café afuera todos los días y nunca hiciste la cuenta…"},
+ {"id":"yo","texto":"yo la hice anoche, con el café en la mano."},
+ {"id":"dia","texto":"Café con medialuna: cinco mil pesos. Parece nada."},
+ {"id":"mes","texto":"Pero a fin de mes ya son ciento cincuenta mil."},
+ {"id":"anio","texto":"Y en un año, un millón ochocientos veinticinco mil pesos."},
+ {"id":"diez","texto":"En diez años, más de dieciocho millones."},
+ {"id":"giro","texto":"Y no es culpa del café. Es no saber cuánto te cuesta."},
+ {"id":"cta","texto":"Así que hacé la cuenta con lo tuyo, y mandáselo a quien toma tres por día. En el próximo, el delivery."}
+]}
