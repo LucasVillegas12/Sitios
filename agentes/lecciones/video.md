@@ -8,3 +8,4 @@ Formato: - AAAA-MM-DD · qué pasó → qué hago distinto (fuente: revisor / Lu
 
 - 2026-12-07 · Lucas does not want a watermark or label at the bottom of the video → never render Marca or Etiqueta (fuente: Lucas)
 - 2026-12-07 · Lucas pidió más voces → no elijo voice_id de ElevenLabs sin que Lucas escuche muestras (fuente: Lucas)
+- 2026-12-07 · In the test run ELEVENLABS_API_KEY did not reach the process and I fell back to edge-tts → never use edge-tts: without the key, stop, leave estado "bloqueado" and tell Fito (fuente: yo)
