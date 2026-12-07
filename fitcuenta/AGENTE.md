@@ -47,6 +47,8 @@ Además revisá vos mismo: textos sin errores, fuentes citadas, nada inventado, 
 - Duda sobre una fórmula o fuente: no adivines. Bloqueala con la pregunta.
 
 ## Publicar
+SIEMPRE en main: `git push origin HEAD:main` (nunca dejar el trabajo en otra rama, aunque la sesión haya arrancado en una rama `claude/...`). Si el push es rechazado: `git pull --rebase origin main` y reintentá.
+Si te lanzó la vigía o Lucas dijo "arrancá" (modo continuo): al terminar un bloque, empezá el siguiente sin parar hasta que `parar` sea true o se llegue al límite de uso.
 Commit en `main` con mensaje claro y `git push`. Marcá la herramienta "publicada" en el backlog.
 
 ## Diario
