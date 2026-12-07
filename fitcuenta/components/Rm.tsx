@@ -55,7 +55,7 @@ export default function Rm() {
               <tr key={k} className={+k === rr ? "on" : ""}><td>{k}</td><td className="n">{p}%</td><td className="n">{fmt(plate((r.average * p) / 100), 1)} {unit}</td></tr>
             ))}</tbody>
           </table>
-          <p className="note">Cargas redondeadas a {unit === "kg" ? "2,5 kg" : "5 lb"}, el salto más común entre discos.</p>
+          <p className="note">Cargas redondeadas a {unit === "kg" ? "2,5 kg" : "5 lb"}, el salto más común entre discos. Para saber qué discos poner, usá la <a href="/fuerza/calculadora-de-discos/">calculadora de discos</a>.</p>
         </div>
         <div className="card">
           <h2>Cómo se calcula</h2>

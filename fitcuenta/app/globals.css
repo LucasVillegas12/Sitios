@@ -83,6 +83,10 @@ footer{font-size:13px;color:var(--soft)}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:.5px solid var(--sep);padding-top:16px}
 .tool,.sec{animation:rise .6s var(--ease) both}.sec{animation-delay:.1s}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.barra{display:block;width:100%;height:auto;max-height:170px}
+.disco{animation:in .35s var(--ease) both}
+.big{margin:12px 0 16px;font-size:15px;color:var(--soft)}
+.big b{font-size:clamp(40px,5vw,52px);line-height:1;letter-spacing:-.03em;color:var(--ink);font-variant-numeric:tabular-nums}
 @keyframes in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 @media(max-width:860px){.tool,.sec{grid-template-columns:minmax(0,1fr)}.res{order:-1}}
 @media(max-width:560px){.hero{grid-template-columns:minmax(0,1fr)}.ring{max-width:240px;margin:0 auto}.kv{grid-template-columns:repeat(2,minmax(0,1fr))}.minis{gap:8px}.mac{flex-direction:column;align-items:flex-start;gap:8px}nav a:not(:first-child){display:none}}

@@ -9,6 +9,14 @@
  },
  {
   "sitio": "fitcuenta",
+  "fecha": "2026-12-07",
+  "corrida": "corrida continua (sin videos)",
+  "hizo": "#11 calculadora de discos (`/fuerza/calculadora-de-discos/`): ficha, `lib/discos.ts` con 19 tests, dibujo de la barra con colores IPF, kg/lb, trabas, cargas cercanas. En el inicio y enlazada desde 1RM.",
+  "controles": "npm ci, typecheck, 131 tests y build pasan.",
+  "sigue": "#12 tabla RPE/RIR a % del 1RM."
+ },
+ {
+  "sitio": "fitcuenta",
   "fecha": "2026-12-06",
   "corrida": "corrida de noche",
   "hizo": "enlacé la calculadora de déficit desde calorías e IMC; #4 marcada \"publicada\".",

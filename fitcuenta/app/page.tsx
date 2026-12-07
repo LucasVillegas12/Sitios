@@ -10,6 +10,7 @@ export default function Home() {
     ["/nutricion/calculadora-de-agua/", "Calculadora de agua", "Cuántos litros y vasos tomar por día."],
     ["/nutricion/calculadora-de-imc/", "Calculadora de IMC", "Tu índice de masa corporal y tu peso saludable."],
     ["/fuerza/calculadora-1rm/", "Calculadora de 1RM", "Tu repetición máxima y cuánto cargar en cada serie."],
+    ["/fuerza/calculadora-de-discos/", "Calculadora de discos", "Qué discos poner de cada lado de la barra."],
   ];
   return (
     <section className="band"><div className="wrap">

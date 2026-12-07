@@ -15,5 +15,5 @@ Orden = prioridad (según Google Trends del 5 dic 2026 y encaje con el sitio).
 | 8 | Calculadora de porcentaje de grasa corporal (método US Navy) | nutricion | publicada |
 | 9 | Calculadora de agua por día | nutricion | publicada |
 | 10 | Calorías quemadas por actividad (MET) | nutricion | publicada |
-| 11 | Calculadora de discos para la barra | fuerza | pendiente |
+| 11 | Calculadora de discos para la barra | fuerza | publicada |
 | 12 | Tabla RPE/RIR a % del 1RM | fuerza | pendiente |
