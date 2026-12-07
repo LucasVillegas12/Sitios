@@ -1,0 +1,31 @@
+{
+  "id": "guita-error-diciembre",
+  "fecha": "2026-12-07",
+  "cuenta": "Guita fácil (@guitafacil.oficial)",
+  "paleta": "billete",
+  "voz": "Fernando (videos/_motor/voces.json)",
+  "bucle": {
+    "pregunta": "Lo que comprás en diciembre, ¿en qué mes te explota?",
+    "pantalla": "¿EN QUÉ MES? ???",
+    "recuerda_en": "febrero",
+    "revela_en": "marzo"
+  },
+  "escenas": [
+    {"id": "gancho", "texto": "Lo que compraste en diciembre no lo pagás en diciembre. Al final te digo en qué mes te explota.", "pantalla": "¿EN QUÉ MES? ???"},
+    {"id": "yo", "texto": "Cobré el aguinaldo un viernes.", "pantalla": "AGUINALDO ✓"},
+    {"id": "compras", "texto": "Ese finde compré regalos y un aire, en tres cuotas sin interés.", "pantalla": "3 CUOTAS SIN INTERÉS"},
+    {"id": "calma", "texto": "Pensé: con el aguinaldo estoy cubierto.", "pantalla": "CUBIERTO"},
+    {"id": "contado", "texto": "Ni miré el contado: era más barato. Tan sin interés no era.", "pantalla": "CONTADO < CUOTAS"},
+    {"id": "enero", "texto": "Enero: primera cuota, más las vacaciones.", "pantalla": "ENERO · CUOTA 1/3"},
+    {"id": "febrero", "texto": "Febrero: segunda cuota. Del aguinaldo, ni rastro. Y falta el peor mes.", "pantalla": "FEBRERO · CUOTA 2/3 · FALTA EL PEOR"},
+    {"id": "marzo", "texto": "Marzo. Última cuota, junto con el colegio y los aumentos. Y sin aguinaldo.", "pantalla": "MARZO · CUOTA 3/3"},
+    {"id": "cta", "texto": "Mandáselo a quien mira cuotas. En el próximo: ¿tarjeta o invertir?", "pantalla": "MANDÁSELO"}
+  ],
+  "fuentes": [
+    {"dato": "Las cuotas 'sin interés' suelen tener el costo dentro del precio; el contado puede ser más barato. El BCRA obliga a mostrar precio contado y precio en cuotas con CFT.", "fuente": "https://www.iprofesional.com/finanzas/309622-los-secretos-detras-de-las-cuotas-sin-interes · https://www.lagaceta.com.ar/nota/1140957/economia/uso-inteligente-tarjeta-credito-cuando-conviene-pagar-cuotas-cuando-no.html"},
+    {"dato": "El aguinaldo se cobra una vez; las cuotas de diciembre se pagan en enero, febrero y marzo junto con los gastos de inicio de año.", "fuente": "Lógica del calendario, sin número (dosier del Espía 2026-12-07, 'el ángulo que se sostiene')."},
+    {"dato": "Historia en primera persona (aguinaldo, regalos, aire, 3 cuotas)", "fuente": "Ejemplo ilustrativo, sin montos: no se presenta como dato."}
+  ],
+  "no_usar": "Cifras de CFT de 2018 o sin fecha (ver dosier). Por eso el guion no da porcentajes de costo.",
+  "notas_para_video": "El '???' del mes queda en pantalla desde el gancho hasta 'marzo'. Calendario que pasa ene→feb→mar con un sello por cuota. Personaje solo en el medio (por ejemplo en 'calma'), nunca al inicio. Sin marca ni etiqueta abajo."
+}

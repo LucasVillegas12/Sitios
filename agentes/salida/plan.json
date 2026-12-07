@@ -46,7 +46,7 @@
     {
       "agente": "guionista",
       "tarea": "3 guiones en videos/guiones/ (uno por reel del plan, con el id indicado): primera persona, gancho de indignación o sorpresa, pregunta en los primeros 3 s respondida al final, fuentes en guion.json.",
-      "hecho": false
+      "hecho": true
     },
     {
       "agente": "video",

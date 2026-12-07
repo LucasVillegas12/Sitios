@@ -4,4 +4,7 @@ Formato: - AAAA-MM-DD · qué pasó → qué hago distinto (fuente: revisor / Lu
 
 - 2026-12-07 · La idea 'sueldo neto' aburrió → ganchos con indignación o sorpresa, historia en primera persona (fuente: Lucas)
 - 2026-12-07 · Lucas wants a reason to stay until the end → every script opens a question in the first 3 s and answers it only at the end (fuente: Lucas)
+- 2026-12-07 · Con ≤35 s y el CTA después de la revelación, la respuesta cayó entre el 67 % y el 78 %, no en el último 15-20 % → abrir la escena de revelación con la palabra clave, CTA de 12 palabras como máximo, ~100 palabras = 35 s con Fernando; medir con un conteo antes de entregar (fuente: yo)
+- 2026-12-07 · El dosier trae datos de meses distintos y una lista NO USAR → mes de cada dato dicho y en pantalla, campo no_usar en el guion, cuentas propias desarrolladas en fuentes (fuente: yo)
+- 2026-12-07 · El "en el próximo" queda flojo si es genérico → encadenarlo con el reel siguiente del plan o con una idea del dosier, como una serie (fuente: yo)
 

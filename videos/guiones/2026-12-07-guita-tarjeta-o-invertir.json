@@ -1,0 +1,32 @@
+{
+  "id": "guita-tarjeta-o-invertir",
+  "fecha": "2026-12-07",
+  "cuenta": "Guita fácil (@guitafacil.oficial)",
+  "paleta": "electrico",
+  "voz": "Fernando (videos/_motor/voces.json)",
+  "bucle": {
+    "pregunta": "¿Cuánto perdés por mes si invertís el aguinaldo en vez de pagar la tarjeta?",
+    "pantalla": "PERDÉS $ ??? POR MES",
+    "recuerda_en": "doble",
+    "revela_en": "revela"
+  },
+  "escenas": [
+    {"id": "gancho", "texto": "Cobré el aguinaldo y debo la tarjeta. ¿Pago o invierto? Al final, cuánto perdés si te equivocás.", "pantalla": "PERDÉS $ ??? POR MES"},
+    {"id": "impulso", "texto": "Yo iba directo al plazo fijo.", "pantalla": "PLAZO FIJO"},
+    {"id": "plazofijo", "texto": "En mayo pagaba de treinta y uno a treinta y seis por ciento.", "pantalla": "PLAZO FIJO 31-36 % TNA · MAY-2026"},
+    {"id": "tarjeta", "texto": "Pero la tarjeta, en agosto, cobraba casi ochenta y tres por ciento.", "pantalla": "TARJETA 82,9 % TNA · AGO-2026"},
+    {"id": "doble", "texto": "Más del doble. Y todavía falta el número que duele.", "pantalla": "× 2"},
+    {"id": "cuenta", "texto": "Con un millón a treinta días, el plazo fijo da menos de treinta mil. La tarjeta cobra sesenta y ocho mil.", "pantalla": "$1.000.000 · 30 DÍAS · PLAZO FIJO < $30.000 · TARJETA $68.153"},
+    {"id": "revela", "texto": "Perdés unos cuarenta mil por mes. Primero, pagá la tarjeta.", "pantalla": "PERDÉS ≈ $40.000 POR MES"},
+    {"id": "cta", "texto": "Mandáselo a quien la financia. En el próximo: cómo dividir el aguinaldo.", "pantalla": "MANDÁSELO"}
+  ],
+  "fuentes": [
+    {"dato": "Tarjeta: TNA de financiación en pesos 82,92 % (TEA 122,96 %), agosto 2026. Es un emisor solo (American Express Argentina).", "fuente": "https://www.americanexpress.com/content/dam/amex/ar/staticassets/pdf/Tasas-de-interes/Tasas_intereses_Ago2026.pdf"},
+    {"dato": "Plazo fijo a 30 días en bancos grandes: 31 % a 36 % TNA, mayo 2026.", "fuente": "https://www.iprofesional.com/finanzas/438265-se-cumplio-advertencia-de-la-city-sobre-invertir-en-plazo-fijo (tasa del día: https://www.bcra.gob.ar/plazos-fijos-online/)"},
+    {"dato": "Cuenta a 30 días sobre $1.000.000: plazo fijo 1.000.000 × 31 % × 30/365 = $25.479 y × 36 % × 30/365 = $29.589 (menos de treinta mil). Tarjeta 1.000.000 × 82,92 % × 30/365 = $68.153. Diferencia: $38.564 a $42.674 → 'unos cuarenta mil'.", "fuente": "Cálculo propio con los dos datos de arriba. No incluye impuestos ni cargos de la tarjeta."},
+    {"dato": "Historia en primera persona (aguinaldo, deuda de tarjeta)", "fuente": "Ejemplo ilustrativo: no se presenta como dato."}
+  ],
+  "no_usar": "TNA 15,5 % de Banco Nación (sin fecha).",
+  "antes_de_publicar": "Las tasas son de mayo y agosto de 2026: el mes va en pantalla. Si Lucas publica más adelante, conviene actualizar el plazo fijo con el comparador del BCRA y la tasa de la tarjeta con el PDF del mes.",
+  "notas_para_video": "Dos barras (plazo fijo contra tarjeta) que crecen, con el mes de cada dato debajo. '$ ???' tapado desde el gancho hasta 'revela'. Personaje solo en el medio. Sin marca ni etiqueta abajo."
+}
