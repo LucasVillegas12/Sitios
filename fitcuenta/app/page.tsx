@@ -7,6 +7,7 @@ export default function Home() {
     ["/nutricion/calculadora-peso-ideal/", "Calculadora de peso ideal", "Tu peso ideal según tu altura y sexo."],
     ["/nutricion/calculadora-grasa-corporal/", "Calculadora de grasa corporal", "Tu porcentaje de grasa con cinta métrica."],
     ["/nutricion/calorias-quemadas/", "Calorías quemadas", "Cuánto gastás caminando, corriendo o en bici."],
+    ["/cardio/zonas-frecuencia-cardiaca/", "Zonas de frecuencia cardíaca", "Tus latidos para cada zona de entrenamiento."],
     ["/nutricion/calculadora-de-agua/", "Calculadora de agua", "Cuántos litros y vasos tomar por día."],
     ["/nutricion/calculadora-de-imc/", "Calculadora de IMC", "Tu índice de masa corporal y tu peso saludable."],
     ["/fuerza/calculadora-1rm/", "Calculadora de 1RM", "Tu repetición máxima y cuánto cargar en cada serie."],

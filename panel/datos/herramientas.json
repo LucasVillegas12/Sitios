@@ -106,5 +106,50 @@
   "categoria": "fuerza",
   "estado": "publicada",
   "detalle": "publicada"
+ },
+ {
+  "sitio": "fitcuenta",
+  "url": "https://fitcuenta.pages.dev",
+  "orden": 13,
+  "herramienta": "Zonas de frecuencia cardíaca (Karvonen, FC máx. de Tanaka) — 9/10",
+  "categoria": "cardio",
+  "estado": "publicada",
+  "detalle": "publicada"
+ },
+ {
+  "sitio": "fitcuenta",
+  "url": "https://fitcuenta.pages.dev",
+  "orden": 14,
+  "herramienta": "Calculadora de ritmo de carrera (min/km) y predicción de tiempos (Riegel) — 9/10",
+  "categoria": "cardio",
+  "estado": "pendiente",
+  "detalle": "pendiente"
+ },
+ {
+  "sitio": "fitcuenta",
+  "url": "https://fitcuenta.pages.dev",
+  "orden": 15,
+  "herramienta": "Calculadora de TMB (metabolismo basal) con varias fórmulas — 8/10",
+  "categoria": "nutricion",
+  "estado": "pendiente",
+  "detalle": "pendiente"
+ },
+ {
+  "sitio": "fitcuenta",
+  "url": "https://fitcuenta.pages.dev",
+  "orden": 16,
+  "herramienta": "Test de Cooper y VO2 máx. estimado — 7/10",
+  "categoria": "cardio",
+  "estado": "pendiente",
+  "detalle": "pendiente"
+ },
+ {
+  "sitio": "fitcuenta",
+  "url": "https://fitcuenta.pages.dev",
+  "orden": 17,
+  "herramienta": "Masa magra e índice FFMI — 7/10",
+  "categoria": "nutricion",
+  "estado": "pendiente",
+  "detalle": "pendiente"
  }
 ]

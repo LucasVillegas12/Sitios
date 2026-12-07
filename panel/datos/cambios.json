@@ -2,6 +2,18 @@
  {
   "sitio": "fitcuenta",
   "fecha": "2026-12-06",
+  "momento": "2026-12-06T21:51:49-03:00",
+  "mensaje": "Backlog: 5 herramientas nuevas investigadas (cardio, TMB, masa magra)"
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-06",
+  "momento": "2026-12-06T21:51:15-03:00",
+  "mensaje": "Tabla RPE: carga y 1RM estimado según RPE/RIR"
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-06",
   "momento": "2026-12-06T21:49:06-03:00",
   "mensaje": "Calculadora de discos para la barra publicada"
  },

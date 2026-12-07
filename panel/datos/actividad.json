@@ -25,6 +25,14 @@
  },
  {
   "sitio": "fitcuenta",
+  "fecha": "2026-12-07",
+  "corrida": "corrida continua, bloques 3 y 4",
+  "hizo": "",
+  "controles": "typecheck, 164 tests y build pasan.",
+  "sigue": "#14 ritmo de carrera."
+ },
+ {
+  "sitio": "fitcuenta",
   "fecha": "2026-12-06",
   "corrida": "corrida de noche",
   "hizo": "enlacé la calculadora de déficit desde calorías e IMC; #4 marcada \"publicada\".",
