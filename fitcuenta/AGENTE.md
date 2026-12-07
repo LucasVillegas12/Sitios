@@ -78,3 +78,7 @@ La app de Fito es el **único** lugar donde Lucas mira y maneja todo; no entra a
 ## Videos: estilo obligatorio desde 2026-12-07
 Usar estilo 'brasa' (videos/_motor/src/brasa.tsx) según investigacion/estilo-referencia-2.md (referencia @matheus.borges). No rearmar el sistema de agentes hasta que Lucas apruebe investigacion/sistema-referencia.md.
 
+
+## Colores (desde 2026-12-07)
+No más naranja/crema. Se mantiene la estructura de @matheus.borges pero con paleta propia: Plata clara = 'billete' (verde dinero + amarillo), alternativa 'electrico' (azul + amarillo); FitCuenta = 'pulso' (magenta + cian). Composición: CafeBrasa con prop paleta (usarPaleta). Palabra clave en caja rellena del color 'resalta'. Reglas y fuentes: investigacion/colores-y-atencion.md.
+

@@ -49,3 +49,7 @@ Analysis: 43 frames (1 per second) captured from the player. Spoken words are in
 5. Character only in the middle, as a pause.
 6. One stamp or counter per scene; SFX on each one.
 7. CTA "tocá abajo" + "en el próximo…" (series).
+
+## Colores (desde 2026-12-07)
+No más naranja/crema. Se mantiene la estructura de @matheus.borges pero con paleta propia: Plata clara = 'billete' (verde dinero + amarillo), alternativa 'electrico' (azul + amarillo); FitCuenta = 'pulso' (magenta + cian). Composición: CafeBrasa con prop paleta (usarPaleta). Palabra clave en caja rellena del color 'resalta'. Reglas y fuentes: investigacion/colores-y-atencion.md.
+

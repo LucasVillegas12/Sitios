@@ -69,3 +69,7 @@ Estilo 'noche': usar componentes de videos/_motor/src/noche.tsx, voz con vozts.m
 ## NUEVA referencia principal = reel @matheus.borges (desde 2026-12-07)
 Reemplaza a @_mati.alvez. Estilo 'brasa': videos/_motor/src/brasa.tsx (Cuarto 3D fijo, PanelB con borde naranja, SubArriba, Etiqueta, Sello, Marca, Personaje solo en el medio). Guion en primera persona con arco temporal y gancho 'Si vos…, yo…'. Todo el detalle: investigacion/estilo-referencia-2.md. Sistema de agentes propuesto (pendiente de aprobación de Lucas): investigacion/sistema-referencia.md.
 
+
+## Colores (desde 2026-12-07)
+No más naranja/crema. Se mantiene la estructura de @matheus.borges pero con paleta propia: Plata clara = 'billete' (verde dinero + amarillo), alternativa 'electrico' (azul + amarillo); FitCuenta = 'pulso' (magenta + cian). Composición: CafeBrasa con prop paleta (usarPaleta). Palabra clave en caja rellena del color 'resalta'. Reglas y fuentes: investigacion/colores-y-atencion.md.
+
