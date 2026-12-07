@@ -1,0 +1,8 @@
+# Lecciones de video
+
+Formato: - AAAA-MM-DD · qué pasó → qué hago distinto (fuente: revisor / Lucas / métricas / yo)
+
+- 2026-12-07 · Lucas rechazó una persona al inicio del video → personajes solo en el medio (fuente: Lucas)
+- 2026-12-07 · Todo salía naranja y crema, 'look de IA' → paleta propia por cuenta: Plata clara = billete (verde + amarillo) (fuente: Lucas)
+- 2026-12-07 · El modelo del café estilo @matheus.borges quedó 'perfecto' → mantener fondo 3D fijo, subtítulos arriba con caja, etiqueta abajo, sellos (fuente: Lucas)
+

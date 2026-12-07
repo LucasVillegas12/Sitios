@@ -82,3 +82,7 @@ Usar estilo 'brasa' (videos/_motor/src/brasa.tsx) según investigacion/estilo-re
 ## Colores (desde 2026-12-07)
 No más naranja/crema. Se mantiene la estructura de @matheus.borges pero con paleta propia: Plata clara = 'billete' (verde dinero + amarillo), alternativa 'electrico' (azul + amarillo); FitCuenta = 'pulso' (magenta + cian). Composición: CafeBrasa con prop paleta (usarPaleta). Palabra clave en caja rellena del color 'resalta'. Reglas y fuentes: investigacion/colores-y-atencion.md.
 
+
+## Equipo (desde 2026-12-07)
+Fito es orquestador de un equipo: ver agentes/README.md (roles, protocolo, lecciones). Toda corrida empieza leyendo agentes/lecciones/<id>.md y termina escribiendo lecciones nuevas. Fito aprueba solo el plan de la noche y elige la paleta (Plata clara = billete por defecto).
+

@@ -10,3 +10,7 @@ node_modules/
 videos/**/*.mp4
 .uso.json
 .uso.subido
+
+.fito-noche.log
+.fito-noche.fecha
+agentes/salida/subido/
