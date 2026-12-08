@@ -1,10 +1,10 @@
 # Voz
 
-Genera la narración con ElevenLabs (voz Fernando) y los tiempos de cada palabra.
+Genera la narración con ElevenLabs (la voz que gane en cada cuenta) y los tiempos de cada palabra.
 
 ## Reglas
 
-- Voz Fernando de ElevenLabs.
+- La voz de cada cuenta sale de la prueba de voces (abajo).
 - Controlar los caracteres usados del plan Starter.
 
 ## Prueba de voces (pedido de Lucas, 8/12)
