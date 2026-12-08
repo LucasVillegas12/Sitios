@@ -83,7 +83,7 @@ const TAREA = {
   revisor: "Sos el agente 'revisor' (rol en agentes/roles/revisor.md). Revisá los reels de hoy, actualizá el estado de cada agentes/salida/video-<id>.json y marcá tu paso como hecho.",
   social: "Sos el agente 'social' (rol en agentes/roles/social.md). Hacé tu parte del plan y marcá tu paso como hecho.",
 };
-const MIN = { fito: 15, espia: 30, guionista: 30, video: 75, revisor: 30, social: 15, analista: 30, sitios: 60 };
+const MIN = { fito: 15, espia: 30, guionista: 30, video: 150, revisor: 30, social: 15, analista: 30, sitios: 60 };
 
 async function parar() { const c = (await get('estado/control')) || {}; return c.parar === true; }
 async function minutosMes() {
