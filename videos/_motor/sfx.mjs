@@ -33,7 +33,7 @@ let seed = 1; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 21474836
   for (let i = 0; i < n; i++) { const t = i / SR; const c = chords[Math.floor(t / 2) % 4]; const beat = (t * 2) % 1;
     let s = 0; for (const f of c) s += Math.sin(2 * Math.PI * f * t) * 0.06 + Math.sin(2 * Math.PI * f * 2 * t) * 0.015;
     s *= 0.6 + 0.4 * Math.exp(-beat * 3);
-    const kick = beat < 0.15 ? Math.sin(2 * Math.PI * (60 - beat * 200) * t) * Math.exp(-beat * 30) * 0.35 : 0;
+    const tb = beat / 2; const kick = tb < 0.12 ? Math.sin(2 * Math.PI * (90 * tb - 150 * tb * tb)) * Math.exp(-tb * 35) * 0.35 : 0; // fase desde el inicio de cada golpe: tono fijo, no sube
     out[i] = (s + kick) * Math.min(1, t / 1, (dur - t) / 1.5); }
   wav('musica', Array.from(out)); }
 console.log('sfx ok');
