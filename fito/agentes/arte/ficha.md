@@ -24,4 +24,4 @@ Decide qué se ve en cada escena usando las plantillas 2D de cada nicho.
 
 ## Estilo 3D (8/12, reemplaza las reglas 2D de arriba)
 
-Leé `fito/estilo-3d.md`. Ahora todo es 3D (Blender + Poly Haven). Elegís para cada parte una escena del kit `fito/blender/`, los modelos de Poly Haven, el movimiento de cámara y el color de acento. Cámara siempre en movimiento, plano nuevo cada 1,5-2,5 s.
+Leé `fito/estilo-3d.md`. Blender quedó descartado (8/12); la técnica visual se define con Lucas. Elegís para cada parte una escena del kit `fito/blender/`, los modelos de Poly Haven, el movimiento de cámara y el color de acento. Cámara siempre en movimiento, plano nuevo cada 1,5-2,5 s.

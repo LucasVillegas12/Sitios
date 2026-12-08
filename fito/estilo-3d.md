@@ -3,10 +3,7 @@
 Lucas: "quiero algo más en 3D, que llame la atención, que hable con emoción, que la gente quiera ver hasta el final sin ser tan directo, todo animado y re bien hecho". El tiempo de render no importa (el repo es público: minutos de Actions gratis); importa la calidad.
 
 ## Cómo se hace
-- Blender (Cycles) en GitHub Actions, sin límite de tiempo: el render se parte en muchos trabajos en paralelo (máx. 6 h cada uno).
-- Modelos, texturas y luces de Poly Haven (CC0, gratis, uso comercial). Nunca modelos con derechos.
-- Escenas reutilizables del kit `fito/blender/` (cada escena: un set 3D, una cámara que se mueve siempre, luz cinematográfica, profundidad de campo).
-- Remotion arma encima: subtítulos, voz, música y transiciones.
+- Blender quedó descartado por Lucas (8/12: tardaba horas). La técnica visual se define con Lucas, video a video. Lo de guion, voz y revisión de abajo sigue vigente.
 
 ## Guion (retención sin ser directo)
 - Empezar EN medio de la acción o con una imagen rara; nunca "hoy te voy a contar".

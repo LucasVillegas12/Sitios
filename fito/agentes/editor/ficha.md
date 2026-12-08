@@ -20,4 +20,4 @@ Arma el video final en Remotion: escenas, voz, subtítulos y música.
 
 ## Estilo 3D (8/12)
 
-Leé `fito/estilo-3d.md`. Renderizás las escenas en Blender (Cycles) partidas en trabajos paralelos; no importa cuánto tarde. Después Remotion suma subtítulos de 2-4 palabras, voz, música y transiciones.
+Leé `fito/estilo-3d.md`. Blender quedó descartado (8/12). Remotion suma subtítulos de 2-4 palabras, voz, música y transiciones.
