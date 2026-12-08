@@ -35,6 +35,22 @@
   "sitio": "fitcuenta",
   "fecha": "2026-12-08",
   "corrida": "",
+  "hizo": "ficha de IMC infantil y adolescente (OMS 2006/2007, método LMS) con 12 casos de prueba y tabla LMS mensual 24-228 meses extraída de los paquetes oficiales anthro/anthroplus.",
+  "controles": "no aplica (solo ficha).",
+  "sigue": "fórmulas, tests, componente y página."
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-08",
+  "corrida": "",
+  "hizo": "fórmulas de IMC infantil OMS (LMS, corrección SD23, percentil, clasificación) en lib/imcInfantil.ts con 24 tests de la ficha.",
+  "controles": "typecheck y tests OK (382). Sin build: no hay página nueva todavía.",
+  "sigue": "componente y página /nutricion/calculadora-imc-infantil (sigue \"en curso\")."
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-08",
+  "corrida": "",
   "hizo": "backlog sin pendientes; investigué y sumé 5 herramientas (28-32): IMC infantil OMS, 5/3/1, VO2 por FC (Uth), carga glucémica, fibra diaria.",
   "controles": "solo cambios en backlog y diario (sin código).",
   "sigue": "construir la 28, IMC infantil con percentiles OMS."
