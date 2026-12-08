@@ -63,6 +63,24 @@ form button{border:0;background:var(--azul);color:#fff;font:inherit;font-weight:
 .regla ul{margin:8px 0 0;padding-left:18px;font-size:14px;line-height:1.45;display:none}
 .regla.ab ul{display:block}
 .chat{border-top:1px solid var(--line);margin-top:14px;padding-top:6px}
+.escena{position:relative;width:150px;height:96px;margin:0 0 10px}
+.escena .persona{position:absolute;left:43px;top:6px;margin:0}
+.acc{position:absolute;font-size:22px;line-height:1;z-index:2}
+.acc.sombrero{left:20px;top:-16px}.acc.cara{left:20px;top:8px;font-size:20px}.acc.mano{left:46px;top:44px;font-size:16px}
+.mueble{position:absolute;z-index:3}
+.escritorio{left:18px;top:62px;width:114px;height:10px;border-radius:4px;background:#a2845e}
+.escritorio::before,.escritorio::after{content:"";position:absolute;top:10px;width:6px;height:22px;background:#8a6d4a}
+.escritorio::before{left:8px}.escritorio::after{right:8px}
+.compu{left:58px;top:38px;font-size:24px}
+.cama{left:6px;top:58px;width:138px;height:26px;border-radius:10px 10px 4px 4px;background:#8e8e93}
+.cama .colchon{position:absolute;left:4px;top:-8px;width:130px;height:12px;border-radius:6px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.15)}
+.cama .manta{position:absolute;left:46px;top:-14px;width:88px;height:20px;border-radius:8px;opacity:.85}
+.descansa .persona{transform:rotate(-90deg);left:24px;top:14px;animation:respira 3s ease-in-out infinite}
+.descansa .acc.mano,.descansa .acc.cara{display:none}
+.zz{position:absolute;left:30px;top:0;font-size:13px;color:var(--sub);font-weight:700;animation:zz 2.5s ease-in-out infinite}
+@keyframes respira{50%{transform:rotate(-90deg) scale(1.03)}}
+@keyframes zz{0%{opacity:0;transform:translate(0,6px)}50%{opacity:1}100%{opacity:0;transform:translate(10px,-10px)}}
+.panelesc{margin:0 auto 10px}
 </style>
 </head>
 <body>
@@ -112,8 +130,17 @@ function pintar() {
 }
 
 const abiertas = new Set(); let firmaPanel = '';
-function persona(a, trabaja) {
-  return `<div class="persona ${trabaja ? 'trabaja' : ''}"><div class="pelo" style="background:${a.color}"></div><div class="cabeza"></div><div class="ojo i"></div><div class="ojo d"></div><div class="boca"></div><div class="brazo i" style="background:${a.color}"></div><div class="brazo d" style="background:${a.color}"></div><div class="cuerpo" style="background:${a.color}"></div><div class="pie i"></div><div class="pie d"></div></div>`;
+const ACC = { director: ['👑','sombrero'], buscador: ['🔭','mano'], verificador: ['🧐','cara'], guionista: ['🎩','sombrero'],
+  arte: ['🎨','mano'], voz: ['🎧','sombrero'], editor: ['🧢','sombrero'], revisor: ['👓','cara'], publicador: ['📣','mano'],
+  entrenador: ['⏱️','mano'], guardian: ['📜','mano'] };
+function muneco(a) {
+  return `<div class="persona"><div class="pelo" style="background:${a.color}"></div><div class="cabeza"></div><div class="ojo i"></div><div class="ojo d"></div><div class="boca"></div><div class="brazo i" style="background:${a.color}"></div><div class="brazo d" style="background:${a.color}"></div><div class="cuerpo" style="background:${a.color}"></div><div class="pie i"></div><div class="pie d"></div></div>`;
+}
+function persona(a, trabaja, extra = '') {
+  const [e, lugar] = ACC[a.id] || ['🧢', 'sombrero'];
+  const acc = `<span class="acc ${lugar}">${e}</span>`;
+  if (trabaja) return `<div class="escena trabaja ${extra}"><div style="position:absolute;left:43px;top:6px">${acc}</div>${muneco(a)}<div class="mueble escritorio"></div><div class="mueble compu">💻</div></div>`;
+  return `<div class="escena descansa ${extra}"><span class="zz">z z</span>${muneco(a)}<div class="mueble cama"><div class="colchon"></div><div class="manta" style="background:${a.color}"></div></div></div>`;
 }
 // Parte un .md en tarjetas: cada "## Título" con sus "- reglas".
 function tarjetas(md, pre) {
@@ -136,7 +163,7 @@ function pintarPanel() {
   document.getElementById('pPunto').style.background = a.color;
   document.getElementById('pNom').textContent = a.nombre;
   const el = document.getElementById('pCuerpo');
-  el.innerHTML = `${persona(a, esperando)}
+  el.innerHTML = `${persona(a, esperando || (a.estado && a.estado !== 'Esperando'), 'panelesc')}
     <div class="seccion">Instrucciones</div>${tarjetas(a.ficha, 'f')}
     ${(a.lecciones || '').split('\n').some(l => l.startsWith('- ')) ? `<div class="seccion">Lo que aprendió</div>${tarjetas(a.lecciones, 'l')}` : ''}
     <div class="chat">${c.map(m => `<div class="msg ${m.rol}">${esc(m.texto)}</div>`).join('')}
