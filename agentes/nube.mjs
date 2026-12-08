@@ -124,7 +124,10 @@ async function main() {
     const ok = correr(id, TAREA[id] || `Sos el agente '${id}' (rol en agentes/roles/${id}.md). Hacé tu parte del plan.`, MIN[id] || 45);
     clearInterval(tick); await sync();
     const st = leer(path.join(SAL, id + '.json'));
-    if (!ok || !st || st.estado === 'trabajando') await patch('agentes/' + id, { estado: ok ? 'listo' : 'error', t: Date.now() });
+    if (!ok || !st || st.estado === 'trabajando' || st.estado === 'error') {
+      const entrego = st && (st.ultimo || st.haciendo) && st.estado !== 'error';
+      await patch('agentes/' + id, { estado: ok || entrego ? 'listo' : 'error', t: Date.now() });
+    }
   }
   if (motivo === 'noche' && equipo.length) {
     correr('fito', 'Sos Fito. Cerrá la noche: leé agentes/salida/*.json y agentes/revision/, escribí tus lecciones y dejá en agentes/salida/respuesta.json {"texto": "<resumen para Lucas: qué se hizo, qué quedó aprobado para publicar, qué falló>"}.', MIN.fito);
