@@ -5,9 +5,9 @@
  "color": "#8e5cf7",
  "orden": 1,
  "estado": "esperando",
- "haciendo": "Frenado: python3 -I pdftexto.py pide aprobación (3.ª vez) y el PDF B 13264 no está en disco; sin tasa oficial de tarjeta de diciembre no sigo",
- "ultimo": "Plazo fijo verificado: 21,67 % TNA (~24 % TEA) al 3/12/2026. Falta la tasa de tarjeta de diciembre con fuente oficial",
- "lecciones": 11,
- "leccion": "Comprobar con Glob que el PDF existe y, si el comando pide aprobación, cortar en el Espía y avisar a Fito; no sustituir por otra herramienta",
- "t": 1796667000000
+ "haciendo": "Frenado: curl y python3 -I pdftexto.py piden aprobación (4.ª vez); sin tasa oficial de tarjeta de diciembre no sigo",
+ "ultimo": "Dosier 2026-12-08 con la cifra faltante y los comandos exactos a aprobar; plazo fijo de hoy no legible como texto",
+ "lecciones": 12,
+ "leccion": "Pedir a Fito que pre-apruebe curl + pdftexto.py antes de lanzarme; sin eso, cortar de entrada sin gastar búsquedas",
+ "t": 1796700000000
 }

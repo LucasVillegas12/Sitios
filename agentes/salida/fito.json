@@ -5,8 +5,8 @@
   "color": "#2f8be6",
   "orden": 0,
   "estado": "esperando",
-  "haciendo": "Rehacer tarjeta-o-invertir: el Espía decodifica el PDF y sigue el equipo",
-  "ultimo": "Respondí a Lucas y repartí el rehacer con el comando del PDF y una alternativa (tope BCRA)",
+  "haciendo": "Esperando la tasa de tarjeta de diciembre para rehacer tarjeta-o-invertir",
+  "ultimo": "Respondí a Lucas: el rehacer depende de un dato oficial; mandé al Espía a intentarlo",
   "lecciones": 11,
   "leccion": "Si el Espía puede frenarse por una aprobación, nombrar en la tarea el comando exacto y la alternativa para que siga",
   "t": 1796670000000
