@@ -7,6 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     strategy:
+      fail-fast: false
       matrix: { n: [0, 1, 2, 3, 4, 5] }
     steps:
       - uses: actions/checkout@v4
@@ -17,8 +18,8 @@ jobs:
       - name: Render de una parte
         run: |
           cd viejo/videos/_motor
-          T=$(npx remotion compositions src/index.tsx --log=error | grep HamMaqueta | grep -oE '[0-9]+ \(' | head -1 | tr -dc 0-9)
-          if [ -z "$T" ]; then T=1210; fi
+          T=1209
+          if [ -z "$T" ]; then T=1209; fi
           P=$(( (T + 5) / 6 )); A=$(( ${{ matrix.n }} * P )); B=$(( A + P - 1 )); if [ $B -ge $T ]; then B=$(( T - 1 )); fi
           echo "frames $A-$B de $T"
           npx remotion render src/index.tsx HamMaqueta p${{ matrix.n }}.mp4 --frames=$A-$B --gl=swangle --concurrency=4 --crf=18 --log=warn
