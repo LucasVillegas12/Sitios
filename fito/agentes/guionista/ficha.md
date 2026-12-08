@@ -25,3 +25,7 @@ Escribe el guion de cada video: gancho, desarrollo y giro final.
 
 - Duración objetivo: unos 30 segundos. Sacar partes que repiten la misma idea.
 - El final empalma con el principio (loop): la última frase lleva naturalmente a la primera, para que se vea dos veces.
+
+## Estilo 3D (8/12, manda sobre lo anterior)
+
+Leé `fito/estilo-3d.md`. Escribís como historia con bucle abierto, giro a los 2/3 y revelación al final; nunca directo ni de lista. Cada parte lleva `escena` (del kit 3D), `camara` y la voz con etiquetas de emoción de ElevenLabs.

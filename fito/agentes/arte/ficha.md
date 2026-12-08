@@ -21,3 +21,7 @@ Decide qué se ve en cada escena usando las plantillas 2D de cada nicho.
 - Nada de emojis genéricos: cada parte es una mini escena propia del tema. Tipos disponibles en la plantilla: "barra" (carga trabada), "numero" (cifra gigante), "lista" (ítems que se tachan), "app" (pantalla de app inventada), "comparar" (dos barras lado a lado), "check" (tarea que se completa).
 - Variar el formato: nunca dos partes seguidas con el mismo tipo.
 - El gancho necesita tensión visual (ej. barra trabada en 99%).
+
+## Estilo 3D (8/12, reemplaza las reglas 2D de arriba)
+
+Leé `fito/estilo-3d.md`. Ahora todo es 3D (Blender + Poly Haven). Elegís para cada parte una escena del kit `fito/blender/`, los modelos de Poly Haven, el movimiento de cámara y el color de acento. Cámara siempre en movimiento, plano nuevo cada 1,5-2,5 s.
