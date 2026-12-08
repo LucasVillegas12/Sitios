@@ -37,50 +37,28 @@ pre{white-space:pre-wrap;font:14px/1.45 inherit;margin:8px 0 0}
 form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
 textarea{flex:1;resize:none;font:inherit;padding:10px 14px;border:1px solid var(--line);border-radius:18px;background:var(--bg);color:var(--txt);height:44px}
 form button{border:0;background:var(--azul);color:#fff;font:inherit;font-weight:600;border-radius:18px;padding:0 16px;cursor:pointer}
-.persona{width:64px;height:78px;position:relative;margin:0 auto 10px;animation:flota 3s ease-in-out infinite}
-.persona .cabeza{position:absolute;left:14px;top:0;width:36px;height:36px;border-radius:50%;background:#ffd9b8;border:0;padding:0;box-shadow:inset 0 -3px 0 rgba(0,0,0,.08)}
-.persona .pelo{position:absolute;left:12px;top:-3px;width:40px;height:18px;border-radius:20px 20px 6px 6px}
-.persona .ojo{position:absolute;top:16px;width:5px;height:6px;border-radius:3px;background:#1c1c1e;animation:parpadeo 4s infinite}
-.persona .ojo.i{left:25px}.persona .ojo.d{left:35px}
-.persona .boca{position:absolute;left:28px;top:26px;width:9px;height:4px;border-radius:0 0 6px 6px;background:#c2410c}
-.persona .cuerpo{position:absolute;left:12px;top:36px;width:40px;height:34px;border-radius:14px 14px 8px 8px}
-.persona .brazo{position:absolute;top:40px;width:9px;height:24px;border-radius:5px;transform-origin:top center}
-.persona .brazo.i{left:5px}.persona .brazo.d{right:5px}
-.persona .pie{position:absolute;top:68px;width:12px;height:8px;border-radius:5px;background:#3a3a3c}
-.persona .pie.i{left:18px}.persona .pie.d{left:34px}
-.trabaja .brazo.i{animation:tipea .35s ease-in-out infinite alternate}
-.trabaja .brazo.d{animation:tipea .35s ease-in-out infinite alternate-reverse}
-.trabaja{animation:flota 1s ease-in-out infinite}
-@keyframes flota{50%{transform:translateY(-4px)}}
-@keyframes parpadeo{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
-@keyframes tipea{from{transform:rotate(-25deg)}to{transform:rotate(25deg)}}
-.card .persona{margin:0 0 10px}
 .seccion{font-size:13px;color:var(--sub);text-transform:uppercase;letter-spacing:.04em;margin:14px 0 6px}
-.regla{background:var(--bg);border-radius:14px;padding:12px 14px;margin-bottom:8px;cursor:pointer;transition:background .2s}
+.regla{background:var(--bg);border-radius:14px;padding:12px 14px;margin-bottom:8px;cursor:pointer}
 .regla .t{font-weight:600;font-size:15px;display:flex;justify-content:space-between;gap:10px}
 .regla .t::after{content:"›";color:var(--sub);transition:transform .2s}
 .regla.ab .t::after{transform:rotate(90deg)}
 .regla ul{margin:8px 0 0;padding-left:18px;font-size:14px;line-height:1.45;display:none}
 .regla.ab ul{display:block}
 .chat{border-top:1px solid var(--line);margin-top:14px;padding-top:6px}
-.escena{position:relative;width:150px;height:96px;margin:0 0 10px}
-.escena .persona{position:absolute;left:43px;top:6px;margin:0}
-.acc{position:absolute;font-size:22px;line-height:1;z-index:2}
-.acc.sombrero{left:20px;top:-16px}.acc.cara{left:20px;top:8px;font-size:20px}.acc.mano{left:46px;top:44px;font-size:16px}
-.mueble{position:absolute;z-index:3}
-.escritorio{left:18px;top:62px;width:114px;height:10px;border-radius:4px;background:#a2845e}
-.escritorio::before,.escritorio::after{content:"";position:absolute;top:10px;width:6px;height:22px;background:#8a6d4a}
-.escritorio::before{left:8px}.escritorio::after{right:8px}
-.compu{left:58px;top:38px;font-size:24px}
-.cama{left:6px;top:58px;width:138px;height:26px;border-radius:10px 10px 4px 4px;background:#8e8e93}
-.cama .colchon{position:absolute;left:4px;top:-8px;width:130px;height:12px;border-radius:6px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.15)}
-.cama .manta{position:absolute;left:46px;top:-14px;width:88px;height:20px;border-radius:8px;opacity:.85}
-.descansa .persona{transform:rotate(-90deg);left:24px;top:14px;animation:respira 3s ease-in-out infinite}
-.descansa .acc.mano,.descansa .acc.cara{display:none}
-.zz{position:absolute;left:30px;top:0;font-size:13px;color:var(--sub);font-weight:700;animation:zz 2.5s ease-in-out infinite}
-@keyframes respira{50%{transform:rotate(-90deg) scale(1.03)}}
-@keyframes zz{0%{opacity:0;transform:translate(0,6px)}50%{opacity:1}100%{opacity:0;transform:translate(10px,-10px)}}
+.esc{display:block;width:170px;height:120px;margin:0 0 8px}
 .panelesc{margin:0 auto 10px}
+.esc .resp{animation:resp 3.2s ease-in-out infinite;transform-origin:85px 100px}
+.esc .parp{animation:parp 4.5s infinite;transform-box:fill-box;transform-origin:center}
+.esc .bi{animation:tecla .3s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:top center}
+.esc .bd{animation:tecla .3s ease-in-out infinite alternate-reverse;transform-box:fill-box;transform-origin:top center}
+.esc .brillo{animation:brillo 2s ease-in-out infinite}
+.esc .z{animation:zz 2.6s ease-in-out infinite}
+.esc .z2{animation-delay:1.3s}
+@keyframes resp{50%{transform:translateY(-1.5px)}}
+@keyframes parp{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+@keyframes tecla{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
+@keyframes brillo{50%{opacity:.55}}
+@keyframes zz{0%{opacity:0;transform:translate(0,4px)}40%{opacity:1}100%{opacity:0;transform:translate(8px,-12px)}}
 </style>
 </head>
 <body>
@@ -130,17 +108,62 @@ function pintar() {
 }
 
 const abiertas = new Set(); let firmaPanel = '';
-const ACC = { director: ['👑','sombrero'], buscador: ['🔭','mano'], verificador: ['🧐','cara'], guionista: ['🎩','sombrero'],
-  arte: ['🎨','mano'], voz: ['🎧','sombrero'], editor: ['🧢','sombrero'], revisor: ['👓','cara'], publicador: ['📣','mano'],
-  entrenador: ['⏱️','mano'], guardian: ['📜','mano'] };
-function muneco(a) {
-  return `<div class="persona"><div class="pelo" style="background:${a.color}"></div><div class="cabeza"></div><div class="ojo i"></div><div class="ojo d"></div><div class="boca"></div><div class="brazo i" style="background:${a.color}"></div><div class="brazo d" style="background:${a.color}"></div><div class="cuerpo" style="background:${a.color}"></div><div class="pie i"></div><div class="pie d"></div></div>`;
+// Cada agente: tono de piel, peinado y color de pelo propios; la ropa es el color del agente.
+const LOOK = { director:[0,0,'#2b2118'], buscador:[1,1,'#6b4226'], verificador:[2,2,'#1c1c1e'], guionista:[3,3,'#b5651d'],
+  arte:[1,4,'#d9a441'], voz:[2,0,'#3b2a20'], editor:[0,1,'#1c1c1e'], revisor:[3,2,'#8a8a8a'], publicador:[1,3,'#2b2118'],
+  entrenador:[2,4,'#5a3b24'], guardian:[0,2,'#e8e2d6'] };
+const PIEL = [['#f6d2b5','#e7b896'],['#e8b48c','#d39a70'],['#c68a5e','#ad7148'],['#8d5b3c','#764a30']];
+function pelo(t, c) {
+  return [
+    `<path d="M66 50 Q66 28 85 28 Q104 28 104 50 Q100 38 85 38 Q70 38 66 50Z" fill="${c}"/>`,
+    `<path d="M65 52 Q63 26 85 26 Q107 26 105 52 L101 44 Q94 34 80 36 Q72 38 69 46Z" fill="${c}"/><path d="M80 27 Q90 20 98 30" fill="${c}"/>`,
+    `<path d="M66 48 Q68 30 85 30 Q102 30 104 48 Q96 40 85 40 Q74 40 66 48Z" fill="${c}"/><rect x="66" y="44" width="38" height="3" rx="1.5" fill="${c}" opacity=".0"/>`,
+    `<path d="M64 60 Q60 26 85 26 Q110 26 106 60 Q104 44 98 40 Q85 46 72 40 Q66 44 64 60Z" fill="${c}"/>`,
+    `<circle cx="85" cy="24" r="7" fill="${c}"/><path d="M66 50 Q66 29 85 29 Q104 29 104 50 Q98 39 85 39 Q72 39 66 50Z" fill="${c}"/>`,
+  ][t];
+}
+function cuerpo(a, piel, c, trabaja) {
+  const [sk, sk2] = piel;
+  return `<g class="resp">
+    <path d="M62 108 Q62 78 85 76 Q108 78 108 108Z" fill="${a.color}"/>
+    <path d="M78 76 L85 86 L92 76" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="80" y="66" width="10" height="12" rx="4" fill="${sk2}"/>
+    <ellipse cx="85" cy="50" rx="19" ry="20" fill="${sk}"/>
+    <ellipse cx="66.5" cy="52" rx="3.5" ry="5" fill="${sk2}"/><ellipse cx="103.5" cy="52" rx="3.5" ry="5" fill="${sk2}"/>
+    ${c}
+    <g class="parp"><ellipse cx="78" cy="52" rx="2.6" ry="3.2" fill="#1c1c1e"/><ellipse cx="92" cy="52" rx="2.6" ry="3.2" fill="#1c1c1e"/>
+    <circle cx="79" cy="51" r=".9" fill="#fff"/><circle cx="93" cy="51" r=".9" fill="#fff"/></g>
+    <path d="M74.5 46 Q78 44 81.5 46 M88.5 46 Q92 44 95.5 46" stroke="#5a3b24" stroke-width="1.4" fill="none" stroke-linecap="round" opacity=".6"/>
+    <ellipse cx="74" cy="58" rx="3.5" ry="2" fill="#ff8a80" opacity=".35"/><ellipse cx="96" cy="58" rx="3.5" ry="2" fill="#ff8a80" opacity=".35"/>
+    <path d="M80 60 Q85 64 90 60" stroke="#a0522d" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    ${trabaja ? `<path class="bi" d="M66 84 Q60 96 70 104" stroke="${a.color}" stroke-width="8" fill="none" stroke-linecap="round"/><path class="bd" d="M104 84 Q110 96 100 104" stroke="${a.color}" stroke-width="8" fill="none" stroke-linecap="round"/><circle cx="70" cy="104" r="4" fill="${sk}"/><circle cx="100" cy="104" r="4" fill="${sk}"/>` : ''}
+  </g>`;
 }
 function persona(a, trabaja, extra = '') {
-  const [e, lugar] = ACC[a.id] || ['🧢', 'sombrero'];
-  const acc = `<span class="acc ${lugar}">${e}</span>`;
-  if (trabaja) return `<div class="escena trabaja ${extra}"><div style="position:absolute;left:43px;top:6px">${acc}</div>${muneco(a)}<div class="mueble escritorio"></div><div class="mueble compu">💻</div></div>`;
-  return `<div class="escena descansa ${extra}"><span class="zz">z z</span>${muneco(a)}<div class="mueble cama"><div class="colchon"></div><div class="manta" style="background:${a.color}"></div></div></div>`;
+  const [p, t, hc] = LOOK[a.id] || [0, 0, '#2b2118'];
+  const piel = PIEL[p], pl = pelo(t, hc);
+  if (trabaja) return `<svg class="esc ${extra}" viewBox="0 0 170 120" aria-hidden="true">
+    <ellipse cx="85" cy="117" rx="70" ry="3" fill="rgba(0,0,0,.08)"/>
+    <rect x="58" y="94" width="54" height="8" rx="3" fill="#636366"/>
+    ${cuerpo(a, piel, pl, true)}
+    <rect x="20" y="100" width="130" height="8" rx="3" fill="#c49a6c"/><rect x="20" y="105" width="130" height="3" fill="#a87f55"/>
+    <rect x="28" y="108" width="6" height="10" fill="#a87f55"/><rect x="136" y="108" width="6" height="10" fill="#a87f55"/>
+    <path d="M62 100 L72 84 L98 84 L108 100Z" fill="#d1d1d6"/><path d="M66 98 L74 86 L96 86 L104 98Z" fill="#8ecbff" class="brillo"/>
+    <rect x="120" y="88" width="10" height="12" rx="2" fill="#fff" stroke="#d1d1d6"/><path d="M130 91 q5 0 5 4 q0 4 -5 4" stroke="#d1d1d6" fill="none" stroke-width="1.5"/>
+  </svg>`;
+  return `<svg class="esc ${extra}" viewBox="0 0 170 120" aria-hidden="true">
+    <ellipse cx="85" cy="117" rx="72" ry="3" fill="rgba(0,0,0,.08)"/>
+    <rect x="12" y="62" width="10" height="50" rx="4" fill="#8e6b4a"/>
+    <rect x="14" y="88" width="146" height="20" rx="5" fill="#a87f55"/><rect x="18" y="80" width="140" height="12" rx="6" fill="#fff"/>
+    <rect x="22" y="70" width="34" height="14" rx="7" fill="#f2f2f7"/>
+    <g class="resp"><g transform="translate(-46 2) rotate(-12 85 50)">
+      <ellipse cx="85" cy="50" rx="19" ry="20" fill="${piel[0]}"/>${pl}
+      <path d="M75 53 Q78 55.5 81 53 M89 53 Q92 55.5 95 53" stroke="#1c1c1e" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <ellipse cx="74" cy="59" rx="3.5" ry="2" fill="#ff8a80" opacity=".35"/><ellipse cx="96" cy="59" rx="3.5" ry="2" fill="#ff8a80" opacity=".35"/>
+      <ellipse cx="85" cy="62" rx="2.2" ry="1.6" fill="#a0522d"/></g>
+    <path d="M56 78 Q100 62 158 74 L158 94 L56 94Z" fill="${a.color}"/><path d="M56 82 Q100 68 158 78" stroke="rgba(255,255,255,.35)" stroke-width="2" fill="none"/></g>
+    <text class="z" x="64" y="34" font-size="12" font-weight="700" fill="#8e8e93">z</text><text class="z z2" x="74" y="26" font-size="9" font-weight="700" fill="#8e8e93">z</text>
+  </svg>`;
 }
 // Parte un .md en tarjetas: cada "## Título" con sus "- reglas".
 function tarjetas(md, pre) {
