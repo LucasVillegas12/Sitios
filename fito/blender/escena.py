@@ -31,9 +31,9 @@ def caja(objs):
     bpy.context.view_layer.update()
     ps = [o.matrix_world @ Vector(c) for o in objs if o.type == 'MESH' for c in o.bound_box]
     return Vector((min(p.x for p in ps), min(p.y for p in ps), min(p.z for p in ps))), Vector((max(p.x for p in ps), max(p.y for p in ps), max(p.z for p in ps)))
-def poner(asset, x, y, z=0.0, rot=0.0, esc=1.0):
+def poner(asset, x, y, z=0.0, rot=0.0, esc=1.0, res='2k'):
     if not asset: return None
-    r, objs = modelo(asset); r.scale = (esc,) * 3; r.rotation_euler.z = math.radians(rot)
+    r, objs = modelo(asset, res); r.scale = (esc,) * 3; r.rotation_euler.z = math.radians(rot)
     lo, hi = caja(objs); r.location = (x - (lo.x + hi.x) / 2 * 1, y - (lo.y + hi.y) / 2, z - lo.z)
     return r, objs
 
@@ -66,7 +66,7 @@ poner(silla_a, 0, -0.75, rot=0); poner(silla_a, 0.75, 0.1, rot=90)
 P['taza'] = Vector((0.12, -0.05, top)); poner(taza_a, 0.12, -0.05, top)
 P['plato'] = Vector((-0.15, 0.08, top)); poner(plato_a, -0.15, 0.08, top); poner(comida_a, -0.15, 0.08, top + 0.02)
 # mesa del fondo (vacía, con una taza abandonada)
-poner(mesa_a, -1.6, 2.6); poner(silla_a, -1.6, 1.9); poner(taza_a, -1.5, 2.55, top)
+poner(mesa_a, -1.6, 2.6, res='1k'); poner(silla_a, -1.6, 1.9, res='1k'); poner(taza_a, -1.5, 2.55, top, res='1k')
 P['fondo'] = Vector((-1.5, 2.55, top)); P['mesa'] = Vector((0, 0, top)); P['silla'] = Vector((0, -0.75, 0.5))
 # --- Luces de cine: principal cálida + contraluz de acento + relleno
 def luz(n, loc, col, e, tam=1.0):
@@ -113,9 +113,19 @@ for o in (cam, mira, cam.data):
         for fc in o.animation_data.action.fcurves:
             for kp in fc.keyframe_points: kp.interpolation = 'SINE'; kp.easing = 'EASE_IN_OUT'
 # --- Render
-sc.render.engine = 'CYCLES'; sc.cycles.device = 'CPU'; sc.cycles.samples = int(os.environ.get('MUESTRAS', '96'))
+sc.render.engine = 'CYCLES'; sc.cycles.device = 'CPU'; sc.cycles.samples = int(os.environ.get('MUESTRAS', '128'))
 sc.cycles.use_denoising = True; sc.cycles.denoiser = 'OPENIMAGEDENOISE'
-sc.render.resolution_x, sc.render.resolution_y = 1080, 1920; sc.render.use_motion_blur = True
+sc.render.resolution_x, sc.render.resolution_y = 1080, 1920; sc.render.use_motion_blur = False
+# Optimización sin perder calidad: muestreo adaptativo, rebotes justos, datos persistentes, desenfoque de movimiento en composición
+c = sc.cycles; c.use_adaptive_sampling = True; c.adaptive_threshold = 0.015; c.adaptive_min_samples = 16
+c.max_bounces = 6; c.diffuse_bounces = 3; c.glossy_bounces = 3; c.transmission_bounces = 6; c.transparent_max_bounces = 8
+c.caustics_reflective = False; c.caustics_refractive = False; c.blur_glossy = 1.0
+sc.render.use_persistent_data = True
+sc.view_layers[0].use_pass_vector = True; sc.view_layers[0].use_pass_z = True
+sc.use_nodes = True; ct = sc.node_tree; ct.nodes.clear()
+rl = ct.nodes.new('CompositorNodeRLayers'); vb = ct.nodes.new('CompositorNodeVecBlur'); co = ct.nodes.new('CompositorNodeComposite')
+vb.samples = 16; vb.factor = 0.6
+ct.links.new(rl.outputs['Image'], vb.inputs[0]); ct.links.new(rl.outputs['Depth'], vb.inputs[1]); ct.links.new(rl.outputs['Vector'], vb.inputs[2]); ct.links.new(vb.outputs[0], co.inputs[0])
 sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'
 sc.render.image_settings.file_format = 'PNG'; sc.render.filepath = f'{OUT}/'
 sc.frame_start, sc.frame_end = DESDE, HASTA

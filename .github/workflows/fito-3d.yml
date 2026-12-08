@@ -3,8 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       guion: { description: "ruta del guion (fito/videos3d/....json)", required: true }
-      partes: { description: "trabajos en paralelo", default: "20" }
-      muestras: { description: "muestras de Cycles", default: "96" }
+      partes: { description: "trabajos en paralelo", default: "60" }
+      muestras: { description: "muestras de Cycles", default: "128" }
 permissions:
   contents: write
 env:
