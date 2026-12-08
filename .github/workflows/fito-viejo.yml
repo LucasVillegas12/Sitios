@@ -18,8 +18,8 @@ jobs:
         run: |
           cd viejo/videos/_motor
           T=$(npx remotion compositions src/index.tsx --log=error | grep HamMaqueta | grep -oE '[0-9]+ \(' | head -1 | tr -dc 0-9)
-          [ -z "$T" ] && T=1210
-          P=$(( (T + 5) / 6 )); A=$(( ${{ matrix.n }} * P )); B=$(( A + P - 1 )); [ $B -ge $T ] && B=$(( T - 1 ))
+          if [ -z "$T" ]; then T=1210; fi
+          P=$(( (T + 5) / 6 )); A=$(( ${{ matrix.n }} * P )); B=$(( A + P - 1 )); if [ $B -ge $T ]; then B=$(( T - 1 )); fi
           echo "frames $A-$B de $T"
           npx remotion render src/index.tsx HamMaqueta p${{ matrix.n }}.mp4 --frames=$A-$B --gl=swangle --concurrency=4 --crf=18 --log=warn
       - uses: actions/upload-artifact@v4
