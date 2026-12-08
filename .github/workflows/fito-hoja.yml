@@ -1,0 +1,19 @@
+name: Fito · hoja de fotogramas
+# Saca un fotograma cada 3 s del video para poder revisarlo.
+on:
+  workflow_dispatch:
+    inputs:
+      id: { description: id del video, required: true }
+permissions:
+  contents: write
+jobs:
+  hoja:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl -sf -H "authorization: Bearer ${{ secrets.FITO_KEY }}" "${{ secrets.FITO_URL }}/_blob/videos-${{ inputs.id }}.mp4" -o v.mp4
+          mkdir -p fito/revision
+          ffmpeg -loglevel error -i v.mp4 -vf "fps=1/3,scale=216:-1,tile=5x3" -frames:v 1 fito/revision/${{ inputs.id }}.png
+          git config user.name Fito && git config user.email fito@users.noreply.github.com
+          git add fito/revision && git commit -qm "Fito: hoja de ${{ inputs.id }}" && git push -q
