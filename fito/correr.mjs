@@ -77,11 +77,11 @@ async function videos() {
     try {
       await api('PATCH', '/api/doc/' + path, { estado: 'en producción' });
       await estadoAg('guionista', `Escribiendo "${i.titulo}"`);
-      const ej = leer('fito/videos/2026-12-08-zeigarnik-v2.json');
+      const ej = leer('fito/videos/2026-12-08-zeigarnik-v3.json');
       const g = json(claude(`Sos el Guionista. Leé fito/agentes/guionista/ (ficha y lecciones), fito/agentes/verificador/ficha.md y fito/nichos/${i.nicho}.md.
 Escribí el guion de este video: título "${i.titulo}", gancho "${i.gancho}", ángulo: ${i.angulo}.
 Verificá cada dato con una fuente seria (podés buscar en la web). Si un dato no tiene fuente, no lo uses.
-Respondé SOLO un JSON con el mismo formato que este ejemplo (partes: lo que dice la voz y lo que muestra el panel; 6 a 8 partes; 30 a 45 segundos en total):
+Leé también fito/agentes/arte/ficha.md (tipos de escena). Respondé SOLO un JSON con el mismo formato que este ejemplo (cada parte: voz, tipo de escena y sus datos, clave; 6 a 8 partes; unos 30 segundos; la primera y la última con "frase"; final en loop):
 ${ej}`));
       await estadoAg('guionista', 'Esperando'); await estadoAg('revisor', `Revisando "${i.titulo}"`);
       const rev = json(claude(`Sos el Revisor. Leé fito/agentes/revisor/ y fito/agentes/guionista/ficha.md. Revisá este guion: gancho en los primeros 3 segundos, frases cortas, datos con fuente, sin cierre que invite al sitio, 30 a 45 segundos.
