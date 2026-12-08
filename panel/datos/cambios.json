@@ -2,6 +2,12 @@
  {
   "sitio": "fitcuenta",
   "fecha": "2026-12-08",
+  "momento": "2026-12-08T09:08:51+00:00",
+  "mensaje": "FitCuenta: puntaje DOTS y Wilks"
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-08",
   "momento": "2026-12-08T08:09:02+00:00",
   "mensaje": "FitCuenta: dosis de cafeína por peso"
  },
@@ -136,11 +142,5 @@
   "fecha": "2026-12-06",
   "momento": "2026-12-06T21:53:31-03:00",
   "mensaje": "Zonas de frecuencia cardíaca (Tanaka y Karvonen)"
- },
- {
-  "sitio": "fitcuenta",
-  "fecha": "2026-12-06",
-  "momento": "2026-12-06T21:51:49-03:00",
-  "mensaje": "Backlog: 5 herramientas nuevas investigadas (cardio, TMB, masa magra)"
  }
 ]

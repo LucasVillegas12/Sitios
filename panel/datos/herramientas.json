@@ -241,5 +241,50 @@
   "categoria": "fuerza",
   "estado": "publicada",
   "detalle": "publicada"
+ },
+ {
+  "sitio": "fitcuenta",
+  "url": "https://fitcuenta.pages.dev",
+  "orden": 28,
+  "herramienta": "IMC infantil y adolescente (percentiles OMS 2006/2007, 2-19 años) — 7/10",
+  "categoria": "nutricion",
+  "estado": "pendiente",
+  "detalle": "pendiente"
+ },
+ {
+  "sitio": "fitcuenta",
+  "url": "https://fitcuenta.pages.dev",
+  "orden": 29,
+  "herramienta": "Programa 5/3/1 (training max 90 %, series por semana; Wendler) — 6/10",
+  "categoria": "fuerza",
+  "estado": "pendiente",
+  "detalle": "pendiente"
+ },
+ {
+  "sitio": "fitcuenta",
+  "url": "https://fitcuenta.pages.dev",
+  "orden": 30,
+  "herramienta": "VO2 máx. por frecuencia cardíaca (Uth 2004: 15,3 × FCmáx/FCreposo) — 6/10",
+  "categoria": "cardio",
+  "estado": "pendiente",
+  "detalle": "pendiente"
+ },
+ {
+  "sitio": "fitcuenta",
+  "url": "https://fitcuenta.pages.dev",
+  "orden": 31,
+  "herramienta": "Carga glucémica (IG × carbohidratos / 100; tablas de Sydney) — 6/10",
+  "categoria": "nutricion",
+  "estado": "pendiente",
+  "detalle": "pendiente"
+ },
+ {
+  "sitio": "fitcuenta",
+  "url": "https://fitcuenta.pages.dev",
+  "orden": 32,
+  "herramienta": "Fibra diaria recomendada (IOM: 14 g cada 1.000 kcal) — 5/10",
+  "categoria": "nutricion",
+  "estado": "pendiente",
+  "detalle": "pendiente"
  }
 ]

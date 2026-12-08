@@ -35,9 +35,9 @@
   "sitio": "fitcuenta",
   "fecha": "2026-12-08",
   "corrida": "",
-  "hizo": "calculadora de ayuno intermitente (12/12 a 20/4) desde primera o última comida, con tabla, fuentes y contraindicaciones. Enlazada desde inicio, déficit y sueño.",
-  "controles": "npm ci, typecheck, tests y build OK.",
-  "sigue": "#26 cafeína por peso (ISSN, EFSA)."
+  "hizo": "backlog sin pendientes; investigué y sumé 5 herramientas (28-32): IMC infantil OMS, 5/3/1, VO2 por FC (Uth), carga glucémica, fibra diaria.",
+  "controles": "solo cambios en backlog y diario (sin código).",
+  "sigue": "construir la 28, IMC infantil con percentiles OMS."
  },
  {
   "sitio": "fitcuenta",
