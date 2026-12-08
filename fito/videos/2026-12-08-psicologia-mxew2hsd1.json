@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-08-psicologia-mxew2hsd1",
+ "nicho": "psicologia",
+ "titulo": "Por qué recordás más un papelón de hace 10 años que lo que desayunaste ayer",
+ "voz": "Marlene",
+ "voz_id": "JYyJjNPfmNJdaby8LdZs",
+ "color": "#c6ff3d",
+ "musica": "dark minimal suspense background, soft pulsing synth and light ticking clock, no vocals, seamless loop",
+ "fuentes": [
+  "Baumeister, R. F., Bratslavsky, E., Finkenauer, C., & Vohs, K. D. (2001). Bad is stronger than good. Review of General Psychology, 5(4), 323-370",
+  "Cahill, L., & McGaugh, J. L. (1998). Mechanisms of emotional arousal and lasting declarative memory. Trends in Neurosciences, 21(7), 294-299",
+  "Kensinger, E. A. (2007). Negative emotion enhances memory accuracy: Behavioral and neuroimaging evidence. Current Directions in Psychological Science, 16(4), 213-218"
+ ],
+ "partes": [
+  {
+   "voz": "¿Por qué no podés olvidar ese papelón?",
+   "frase": "¿Te acordás de ese papelón?",
+   "tipo": "barra",
+   "valor": 99,
+   "titulo": "Papelón · hace 10 años",
+   "clave": [
+    "olvidar",
+    "papelón"
+   ]
+  },
+  {
+   "voz": "Lo que desayunaste ayer ya se borró casi entero.",
+   "tipo": "lista",
+   "titulo": "Desayuno de ayer",
+   "items": [
+    "Café",
+    "¿Tostadas?",
+    "¿Algo más?"
+   ],
+   "tachar": true,
+   "clave": [
+    "borró"
+   ]
+  },
+  {
+   "voz": "Cuando algo te mueve fuerte, la amígdala le avisa a la memoria: guardá esto.",
+   "tipo": "app",
+   "titulo": "Memoria · Guardar esto",
+   "valor": 100,
+   "clave": [
+    "amígdala",
+    "guardá"
+   ]
+  },
+  {
+   "voz": "Y lo malo pesa más que lo bueno. Se llama sesgo de negatividad.",
+   "tipo": "check",
+   "titulo": "Sesgo de negatividad",
+   "clave": [
+    "malo",
+    "negatividad"
+   ]
+  },
+  {
+   "voz": "Según los investigadores, registrar lo malo ayudaba a no repetirlo.",
+   "tipo": "lista",
+   "titulo": "Lección guardada",
+   "items": [
+    "Lo que salió mal",
+    "Lo que dolió",
+    "No repetir"
+   ],
+   "clave": [
+    "malo",
+    "repetirlo"
+   ]
+  },
+  {
+   "voz": "Es algo normal de la memoria, no un diagnóstico. Y seguro ya lo estás recordando de nuevo.",
+   "frase": "Ya te acordaste de tu papelón",
+   "tipo": "barra",
+   "valor": 99,
+   "titulo": "Sesgo de negatividad",
+   "clave": [
+    "normal",
+    "recordando"
+   ]
+  }
+ ]
+}

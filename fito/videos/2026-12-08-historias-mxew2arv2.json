@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-08-historias-mxew2arv2",
+ "nicho": "historias",
+ "titulo": "Mensaje de un número que ya no existe",
+ "voz": "Norah",
+ "voz_id": "kcQkGnn0HAT2JRDQ4Ljp",
+ "color": "#c6ff3d",
+ "musica": "dark minimal suspense background, soft pulsing synth and light ticking clock, no vocals, seamless loop",
+ "fuentes": [],
+ "partes": [
+  {
+   "voz": "Me escribió un número que no existe más.",
+   "frase": "Un número que ya no existe",
+   "tipo": "barra",
+   "valor": 1,
+   "titulo": "Línea dada de baja",
+   "clave": [
+    "escribió",
+    "no existe"
+   ]
+  },
+  {
+   "voz": "El mensaje decía: «Soy yo. No contestes todavía.»",
+   "tipo": "app",
+   "titulo": "Número desconocido",
+   "valor": 1,
+   "clave": [
+    "Soy yo",
+    "No contestes"
+   ]
+  },
+  {
+   "voz": "Era mi viejo número, el de los quince años. Nadie lo usa.",
+   "tipo": "lista",
+   "titulo": "Mi número · 2012",
+   "items": [
+    "Chip perdido",
+    "Línea dada de baja",
+    "Nadie lo usa"
+   ],
+   "tachar": true,
+   "clave": [
+    "viejo",
+    "Nadie"
+   ]
+  },
+  {
+   "voz": "Llegó otro: «Mirá la ventana de tu cuarto.»",
+   "tipo": "numero",
+   "valor": 2,
+   "titulo": "Mensajes nuevos",
+   "clave": [
+    "ventana"
+   ]
+  },
+  {
+   "voz": "Después, una foto: mi cuarto, de espaldas, tomada hace un minuto.",
+   "tipo": "app",
+   "titulo": "Foto recibida",
+   "valor": 100,
+   "clave": [
+    "foto",
+    "espaldas"
+   ]
+  },
+  {
+   "voz": "Y el último: «Soy vos. Ya no existo.»",
+   "frase": "El número ya no existía",
+   "tipo": "barra",
+   "valor": 99,
+   "titulo": "Escribiendo…",
+   "clave": [
+    "Soy vos",
+    "Ya no existo"
+   ]
+  }
+ ]
+}
