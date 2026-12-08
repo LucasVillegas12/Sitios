@@ -45,6 +45,7 @@ form button{border:0;background:var(--azul);color:#fff;font:inherit;font-weight:
 .regla ul{margin:8px 0 0;padding-left:18px;font-size:14px;line-height:1.45;display:none}
 .regla.ab ul{display:block}
 .vid{background:var(--card);border-radius:20px;padding:12px}.vid video{width:100%;aspect-ratio:9/16;border-radius:14px;background:#000}.vid .nom{margin:10px 4px 4px;font-size:15px}.vid .sub{margin:0 4px}
+.idea{background:var(--card);border-radius:20px;padding:16px}.idea .nom{font-size:16px}.idea .g{margin:8px 0;font-style:italic}.idea .bts{display:flex;gap:8px;margin-top:10px}.idea button{flex:1;border:0;border-radius:12px;padding:10px;font:inherit;font-weight:600;cursor:pointer}.si{background:#34c759;color:#fff}.no{background:var(--bg);color:var(--txt)}
 .chat{border-top:1px solid var(--line);margin-top:14px;padding-top:6px}
 .esc{display:block;width:170px;height:120px;margin:0 0 8px}
 .panelesc{margin:0 auto 10px}
@@ -66,6 +67,9 @@ form button{border:0;background:var(--azul);color:#fff;font:inherit;font-weight:
 <main>
   <h1>Fito</h1>
   <div class="sub">Tu equipo de videos cortos. Tocá un agente para hablarle y cambiar cómo trabaja.</div>
+
+  <h2>Ideas para aprobar</h2>
+  <div class="grid" id="ideas"></div>
 
   <h2>Videos y números</h2>
   <div class="grid" id="videos"><div class="vacio">Todavía no hay videos.</div></div>
@@ -101,7 +105,19 @@ function pintarVideos() {
   const el = document.getElementById('videos'); const f = JSON.stringify(v); if (el.dataset.f === f) return; el.dataset.f = f;
   el.innerHTML = v.length ? v.map(x => `<div class="vid">${x.url ? `<video src="${esc(x.url)}" controls preload="metadata" playsinline></video>` : ''}<div class="nom">${esc(x.titulo)}</div><div class="sub">${esc(x.nicho || '')} · voz ${esc(x.voz || '')} · ${esc(x.estado || '')}</div></div>`).join('') : '<div class="vacio">Todavía no hay videos.</div>';
 }
+function pintarIdeas() {
+  const v = Object.entries(docs).filter(([p, d]) => p.startsWith('ideas/') && d.estado !== 'descartada' && d.estado !== 'hecha').map(([p, d]) => ({ p, ...d })).sort((a, b) => (b.t || 0) - (a.t || 0));
+  const el = document.getElementById('ideas'); const f = JSON.stringify(v); if (el.dataset.f === f) return; el.dataset.f = f;
+  el.innerHTML = v.length ? v.map(x => `<div class="idea"><div class="sub">${esc(x.nicho)}</div><div class="nom">${esc(x.titulo)}</div><div class="g">"${esc(x.gancho)}"</div><div class="sub">${esc(x.angulo || '')}</div>
+    ${x.estado === 'propuesta' ? `<div class="bts"><button class="si" onclick="idea('${x.p}','aprobada')">Aprobar</button><button class="no" onclick="idea('${x.p}','descartada')">Descartar</button></div>` : `<div class="estado" style="margin-top:10px">${esc(x.estado)}${x.motivo ? ': ' + esc(x.motivo) : ''}</div>`}</div>`).join('')
+    : '<div class="vacio">No hay ideas pendientes. Pedíselas al Director o esperá a las 18 h.</div>';
+}
+async function idea(p, estado) {
+  docs[p] = { ...docs[p], estado }; pintarIdeas();
+  await fetch('/api/doc/' + p, { method: 'PATCH', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ estado }) });
+}
 function pintar() {
+  pintarIdeas();
   pintarVideos();
   const ag = agentes();
   document.getElementById('agentes').innerHTML = ag.length ? ag.map(a => `

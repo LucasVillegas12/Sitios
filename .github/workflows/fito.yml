@@ -7,11 +7,14 @@ on:
   workflow_dispatch:
     inputs:
       motivo:
-        description: chat | sync
+        description: chat | sync | ideas | video
         default: sync
   push:
     branches: [main]
     paths: ["fito/agentes/**"]
+  schedule:
+    - cron: "0 21 * * *"   # 18:00 Argentina: el Buscador propone ideas
+    - cron: "0 5 * * *"    # 02:00 Argentina: el Director hace los videos aprobados
 
 concurrency:
   group: fito
@@ -23,7 +26,7 @@ permissions:
 jobs:
   fito:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -35,12 +38,17 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           FITO_URL: ${{ secrets.FITO_URL }}
           FITO_KEY: ${{ secrets.FITO_KEY }}
-        run: node fito/correr.mjs "${{ github.event.client_payload.motivo || inputs.motivo || 'sync' }}"
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          M="${{ github.event.client_payload.motivo || inputs.motivo }}"
+          if [ -z "$M" ] && [ "${{ github.event.schedule }}" = "0 21 * * *" ]; then M=ideas; fi
+          if [ -z "$M" ] && [ "${{ github.event.schedule }}" = "0 5 * * *" ]; then M=noche; fi
+          node fito/correr.mjs "${M:-sync}"
       - name: Guardar
         if: always()
         run: |
           git config user.name "Fito"
           git config user.email "fito@users.noreply.github.com"
-          git add fito/agentes
+          git add fito/agentes fito/videos
           git diff --cached --quiet || git commit -q -m "Fito: cambios pedidos por Lucas"
           git pull -q --rebase origin main && git push -q origin HEAD:main || true
