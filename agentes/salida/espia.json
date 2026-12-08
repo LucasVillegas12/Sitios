@@ -4,10 +4,10 @@
  "rol": "Busca lo más viral y los anuncios que escalan en cada nicho",
  "color": "#8e5cf7",
  "orden": 1,
- "estado": "listo",
- "haciendo": "Terminé: dosier con fuentes verificadas para los 3 reels",
- "ultimo": "investigacion/dosier-2026-12-07.md: 10 hallazgos, datos con fecha, lista NO USAR y 5 ideas. Biblioteca de anuncios de Meta: 403 sin sesión",
- "lecciones": 5,
- "leccion": "Anotar el mes de cada dato y separar lo que no se puede usar",
- "t": 1796632222213
+ "estado": "esperando",
+ "haciendo": "Frenado: curl y python3 -I pdftexto.py piden aprobación (4.ª vez); sin tasa oficial de tarjeta de diciembre no sigo",
+ "ultimo": "Dosier 2026-12-08 con la cifra faltante y los comandos exactos a aprobar; plazo fijo de hoy no legible como texto",
+ "lecciones": 12,
+ "leccion": "Pedir a Fito que pre-apruebe curl + pdftexto.py antes de lanzarme; sin eso, cortar de entrada sin gastar búsquedas",
+ "t": 1796700000000
 }

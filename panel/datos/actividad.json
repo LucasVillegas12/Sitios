@@ -106,6 +106,22 @@
  {
   "sitio": "fitcuenta",
   "fecha": "2026-12-07",
+  "corrida": "corrida de día",
+  "hizo": "componente y página de la calculadora de superávit calórico (herramienta 23), enlazada desde inicio, déficit y macros. Marcada publicada.",
+  "controles": "npm ci, typecheck, test y build pasaron.",
+  "sigue": "herramienta 24, dosis de creatina."
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-07",
+  "corrida": "",
+  "hizo": "",
+  "controles": "typecheck y tests OK. Build no corrido (sin página nueva todavía).",
+  "sigue": "componente y página de superávit calórico."
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-07",
   "corrida": "corrida de noche",
   "hizo": "",
   "controles": "solo cambios de texto, sin código; no corrí build.",

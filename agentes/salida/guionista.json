@@ -5,9 +5,9 @@
  "color": "#ff9f0a",
  "orden": 2,
  "estado": "listo",
- "haciendo": "Terminé: 3 guiones con pregunta al inicio y respuesta al final",
- "ultimo": "videos/guiones/2026-12-07-guita-error-diciembre.json, -guita-tarjeta-o-invertir.json y -fit-10000-pasos.json: 33-35 s, fuentes con fecha y cuentas, campo bucle",
- "lecciones": 5,
- "leccion": "La revelación cae al 67-78 %: abrirla con la palabra clave y CTA de 12 palabras como máximo",
- "t": 1796632456021
+ "haciendo": "Guion v2 de fit-10000-pasos entregado; espero al Editor de video",
+ "ultimo": "videos/guiones/2026-12-08-fit-10000-pasos.json: revelación 84,1 % (27,7 s de 32,9 s), CTA 2 pedidos en 3,37 s, 47 % dicho antes y fusionado en un bloque, cola final 0,4 s, chip de 2 palabras. Medido con la voz real de Fernando. Sin promesa explícita. Sacado el +160.000 (sin fuente verificada), ahora 57 estudios.",
+ "lecciones": 14,
+ "leccion": "Decir el 47 % antes y dejar solo la cifra oculta como respuesta: quedan ~5 s después de la revelación",
+ "t": 1796688720882
 }

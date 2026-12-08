@@ -12,9 +12,9 @@ export type VZ = Record<string, {dur: number; fin?: number; texto: string; palab
 export type Tiempos = {E: Record<string, {de: number; a: number}>; DUR: number};
 export const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
-export const tiempos = (vz: VZ, orden: string[]): Tiempos => {
+export const tiempos = (vz: VZ, orden: string[], cola = 1.4): Tiempos => {
   const E: Tiempos['E'] = {}; let t = 0;
-  orden.forEach((id, i) => { const d = (vz[id].fin ?? vz[id].dur) + (i === orden.length - 1 ? 1.4 : 0.25); E[id] = {de: t, a: t + d}; t += d; });
+  orden.forEach((id, i) => { const d = (vz[id].fin ?? vz[id].dur) + (i === orden.length - 1 ? cola : 0.25); E[id] = {de: t, a: t + d}; t += d; });
   return {E, DUR: t};
 };
 /* segundo (dentro de la escena) en que se dice la palabra */
@@ -25,12 +25,28 @@ export const seg = (vz: VZ, id: string, p: string) => {
 };
 export const cuadro = (vz: VZ, id: string, p: string) => s2f(seg(vz, id, p));
 
+/* Números dichos en palabras → un solo token ("cuarenta y siete por ciento" → "47 %"): nunca se parten entre bloques */
+export type Fus = {decir: string; mostrar: string}[];
+const norm = (s: string) => s.toLowerCase().replace(/[^a-záéíóúñü0-9]/g, '');
+export const fusionar = (pal: Pal, fus: Fus): Pal => {
+  const orden = [...fus].sort((a, b) => b.decir.split(' ').length - a.decir.split(' ').length);
+  const out: Pal = []; let i = 0;
+  while (i < pal.length) {
+    const x = orden.find((u) => u.decir.split(' ').every((w, k) => pal[i + k] && norm(pal[i + k].p) === norm(w)));
+    if (!x) { out.push(pal[i]); i++; continue; }
+    const n = x.decir.split(' ').length;
+    const pre = pal[i].p.match(/^[^\p{L}\p{N}]*/u)![0]; const post = pal[i + n - 1].p.match(/[^\p{L}\p{N}]*$/u)![0].replace(/[.,;:]/g, '');
+    out.push({p: pre + x.mostrar + post, t: pal[i].t}); i += n;
+  }
+  return out;
+};
 const limpia = (s: string) => s.toLowerCase().replace(/[^a-záéíóúñü0-9$.]/gi, '');
-export const SubArriba: React.FC<{pal: Pal; claves: string[]}> = ({pal, claves}) => {
+export const SubArriba: React.FC<{pal: Pal; claves: string[]; max?: number; fus?: Fus}> = ({pal: palOrig, claves, max = 4, fus}) => {
   const t = useCurrentFrame() / FPS;
+  const pal = fus ? fusionar(palOrig, fus) : palOrig;
   const vis = pal.filter((p) => p.t <= t + 0.03);
   if (!vis.length) return null;
-  const ini = Math.floor((vis.length - 1) / 4) * 4;
+  const ini = Math.floor((vis.length - 1) / max) * max;
   const ws = vis.slice(ini);
   return (
     <div style={{position: 'absolute', top: 200, left: 60, right: 60, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 18px', fontFamily: F.texto, fontSize: 58, color: '#f3ece6', textShadow: '0 4px 20px rgba(0,0,0,.9)'}}>
@@ -48,8 +64,8 @@ export const SubArriba: React.FC<{pal: Pal; claves: string[]}> = ({pal, claves})
   );
 };
 
-export const Escena: React.FC<{T: Tiempos; vz: VZ; id: string; claves: string[]; children?: React.ReactNode}> = ({T, vz, id, claves, children}) => (
-  <Sequence from={s2f(T.E[id].de)} durationInFrames={s2f(T.E[id].a - T.E[id].de)}>{children}<SubArriba pal={vz[id].palabras} claves={claves} /></Sequence>
+export const Escena: React.FC<{T: Tiempos; vz: VZ; id: string; claves: string[]; max?: number; fus?: Fus; children?: React.ReactNode}> = ({T, vz, id, claves, max, fus, children}) => (
+  <Sequence from={s2f(T.E[id].de)} durationInFrames={s2f(T.E[id].a - T.E[id].de)}>{children}<SubArriba pal={vz[id].palabras} claves={claves} max={max} fus={fus} /></Sequence>
 );
 
 /* chip del bucle: aparece al final del gancho, late cuando el guion lo recuerda y se resuelve en la revelación */
@@ -63,6 +79,25 @@ export const Bucle: React.FC<{txt: string; desde: number; hasta: number; late: n
   return (
     <div style={{position: 'absolute', top: 372, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
       <div style={{transform: `scale(${k * (1 + pulso)}) rotate(${-2 + tiembla * 0.3}deg)`, background: res ? B.resalta : '#000000bb', color: res ? '#0b0b0b' : '#fff', border: `3px solid ${res ? '#fff' : B.resalta}`, fontFamily: F.texto, fontWeight: 900, fontSize: 40, letterSpacing: '.04em', padding: '8px 26px', borderRadius: 14, boxShadow: `0 0 ${24 + pulso * 160}px ${B.resalta}88`}}>
+        {res ? resuelto : txt}
+      </div>
+    </div>
+  );
+};
+
+/* chip del bucle "fluido": es EL MISMO chip antes y después de la revelación (cambia texto y color en el cuadro exacto, con un golpe de escala
+   que parte de 1,35 y nunca de 0): no queda ningún cuadro intermedio ni "rayita". */
+export const BucleFluido: React.FC<{txt: string; hasta: number; late: number[]; resuelto: string; fin: number}> = ({txt, hasta, late, resuelto, fin}) => {
+  const f = useCurrentFrame();
+  if (f > fin) return null;
+  const res = f >= hasta;
+  const entra = sp(f, -12, 11, 0.5);
+  const golpe = res ? interpolate(f, [hasta, hasta + 9], [1.35, 1], {...cl, easing: Easing.out(Easing.back(2.2))}) : 1;
+  const pulso = late.reduce((a, l) => a + Math.max(0, 1 - Math.abs(f - l - 6) / 8) * 0.18, 0);
+  const tiembla = !res && pulso > 0 ? Math.sin(f / 2.2) * 1.2 : 0;
+  return (
+    <div style={{position: 'absolute', top: 372, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
+      <div style={{transform: `scale(${Math.min(1, entra) * golpe * (1 + pulso)}) rotate(${-2 + tiembla}deg)`, background: res ? B.resalta : '#000000bb', color: res ? '#0b0b0b' : '#fff', border: `3px solid ${res ? '#fff' : B.resalta}`, fontFamily: F.texto, fontWeight: 900, fontSize: 40, letterSpacing: '.04em', padding: '8px 26px', borderRadius: 14, boxShadow: `0 0 ${24 + pulso * 160 + (res ? (golpe - 1) * 300 : 0)}px ${B.resalta}88`}}>
         {res ? resuelto : txt}
       </div>
     </div>

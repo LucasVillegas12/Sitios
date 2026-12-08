@@ -5,9 +5,9 @@
  "color": "#30d158",
  "orden": 4,
  "estado": "listo",
- "haciendo": "Terminé: 2 reels aprobados y 1 devuelto",
- "ultimo": "Aprobé guita-error-diciembre y guita-tarjeta-o-invertir (este, actualizando las tasas antes de publicar). Devolví fit-10000-pasos: la respuesta llega al 68 % y el subtítulo del 47 % se lee como 7 %",
- "lecciones": 7,
- "leccion": "Mido en % el segundo de la revelación: umbral 80 %, hasta 2,5 s antes se tolera, más se devuelve",
- "t": 1796662800000
+ "haciendo": "Esperando el OK de Lucas para fit-10000-pasos (borrador). guita-tarjeta-o-invertir sigue devuelto, sin tocar.",
+ "ultimo": "fit-10000-pasos v2: cumple los 6 puntos devueltos (revelación 84,5 %, CTA 3,3 s con 2 pedidos, 47 % en un bloque, chip sin rayita, silencio final 0,34 s, ≤ 6 palabras) y las reglas de Lucas; datos verificados. Queda borrador.",
+ "lecciones": 14,
+ "leccion": "Reproduzco yo las 3 medidas clave (revelación, CTA, silencio final) con la voz y el mp4 final antes de aprobar; en Linux uso cuadros sueltos con el ffmpeg de Remotion y .wav en node",
+ "t": 1796692000000
 }

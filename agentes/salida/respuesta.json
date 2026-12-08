@@ -1,6 +1,6 @@
 {
-  "texto": "Anoche el equipo armó 3 reels: dos de Guita fácil (el error de diciembre y tarjeta o invertir el aguinaldo) y uno de FitCuenta (10.000 pasos). El Revisor aprobó los dos de Guita fácil, pero pidió actualizar las tasas del de tarjeta antes de publicar, y devolvió el de pasos porque la respuesta llega al 68 % y no al 80 %. No puse a nadie a trabajar.",
-  "opciones": ["Corregí el reel de pasos", "Armá el plan de esta noche"],
-  "correr": [],
-  "tarea": ""
+  "texto": "Dale, avanzo con lo que no está frenado. Pongo al equipo a corregir el reel de 10.000 pasos, que no depende de ningún dato bloqueado. El de tarjeta sigue en pausa hasta que me pases la tasa de diciembre o elijas una de las alternativas del mensaje anterior. Nada se publica sin tu OK.",
+  "opciones": ["Te paso la tasa de la tarjeta", "Usá el tope 80,54 % como referencia", "Cambiá el tema de la tarjeta"],
+  "correr": ["guionista", "video", "revisor"],
+  "tarea": "Rehacer fit-10000-pasos (FitCuenta, paleta pulso) según agentes/revision/fit-10000-pasos.md: revelación de la respuesta entre 80 y 85 % del video (tolerancia 2,5 s), CTA de 2 pedidos en 3,5 s o menos, '47 %' en un solo bloque de subtítulo, transición del chip sin rayita, silencio final de 0,5 s o menos, máximo 6 palabras en pantalla a la vez. Reglas de Lucas: sin bucle explícito, cortes rápidos, más movimiento y sonido, personajes solo en el medio, sin marca de agua, voz de Fernando, render con --gl=swangle. Cada dato con fuente verificable. El Guionista mide los tiempos antes del render. Revisor exigente. Dejar agentes/salida/video-fit-10000-pasos.json como borrador. No tocar guita-tarjeta-o-invertir."
 }

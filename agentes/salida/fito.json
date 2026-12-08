@@ -4,10 +4,10 @@
   "rol": "Orquestador: arma y aprueba el plan, reparte y decide (colores incluidos)",
   "color": "#2f8be6",
   "orden": 0,
-  "estado": "durmiendo",
-  "haciendo": "Noche cerrada: resumen en el chat y plan marcado",
-  "ultimo": "2 reels de Guita fácil aprobados (el de tarjeta espera tasas actuales) y fit-10000-pasos devuelto; pendientes anotados en el plan",
-  "lecciones": 8,
-  "leccion": "Poner en el plan los umbrales medibles del Revisor (revelación ≥ 80 %) y reservar una vuelta de corrección",
-  "t": 1796653538042
+  "estado": "listo",
+  "haciendo": "Equipo corrigiendo fit-10000-pasos; tarjeta en pausa hasta la tasa de Lucas",
+  "ultimo": "Respuesta a Lucas y orden de correr guionista, video y revisor",
+  "lecciones": 13,
+  "leccion": "Avanzar solo con lo no bloqueado y avisar lo que queda en pausa",
+  "t": 1796730000000
 }

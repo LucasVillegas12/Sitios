@@ -167,6 +167,6 @@ export const Progreso: React.FC<{total: number}> = ({total}) => {
 };
 
 /* Sonido: efectos en momentos dados (segundos) */
-export const SFX: React.FC<{tipo: 'whoosh' | 'pop' | 'stamp' | 'tick'; en: number; vol?: number}> = ({tipo, en, vol = 0.6}) => (
-  <Sequence from={s2f(en)} durationInFrames={s2f(1)} layout="none"><Audio src={staticFile(`sfx/${tipo}.wav`)} volume={vol} /></Sequence>
+export const SFX: React.FC<{tipo: 'whoosh' | 'pop' | 'stamp' | 'tick' | 'boom' | 'riser'; en: number; vol?: number}> = ({tipo, en, vol = 0.6}) => (
+  <Sequence from={s2f(en)} durationInFrames={s2f(tipo === 'riser' ? 2 : 1)} layout="none"><Audio src={staticFile(`sfx/${tipo}.wav`)} volume={vol} /></Sequence>
 );

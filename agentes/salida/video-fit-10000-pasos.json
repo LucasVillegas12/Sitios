@@ -1,19 +1,39 @@
 {
  "id": "fit-10000-pasos",
- "fecha": "2026-12-07",
+ "fecha": "2026-12-08",
+ "version": 2,
  "cuenta": "FitCuenta",
  "titulo": "10.000 pasos: ¿mito o verdad?",
- "mp4": "videos/fitcuenta/2026-12-07-fit-10000-pasos/fit-10000-pasos.mp4",
- "duracion": 33.7,
+ "estado": "borrador",
+ "duracion": 33,
+ "archivo": "videos/fitcuenta/2026-12-08-fit-10000-pasos/fit-10000-pasos.mp4",
+ "mp4": "videos/fitcuenta/2026-12-08-fit-10000-pasos/fit-10000-pasos.mp4",
  "formato": "1080x1920",
  "composicion": "FitPasos",
  "paleta": "pulso",
  "voz": "Fernando (ElevenLabs)",
- "guion": "videos/guiones/2026-12-07-fit-10000-pasos.json",
- "autoevaluacion": "videos/fitcuenta/2026-12-07-fit-10000-pasos/revision.md",
- "estado": "borrador",
- "revision": "devuelto: respuesta al 68 % y subtítulo '47 %' partido",
+ "guion": "videos/guiones/2026-12-08-fit-10000-pasos.json",
+ "autoevaluacion": "videos/fitcuenta/2026-12-08-fit-10000-pasos/revision.md",
+ "hoja": "videos/fitcuenta/2026-12-08-fit-10000-pasos/hoja-final.png",
+ "reemplaza": "videos/fitcuenta/2026-12-07-fit-10000-pasos/fit-10000-pasos.mp4",
+ "revision": "Revisor 2026-12-08: cumple los 6 puntos devueltos y las reglas de Lucas (medido sobre el mp4 final). Queda en borrador hasta el OK de Lucas; nada se publica sin ese OK.",
  "revision_md": "agentes/revision/fit-10000-pasos.md",
+ "medicion": {
+  "revelacion_s": 27.9,
+  "revelacion_pct": 84.5,
+  "cta_voz_s": 3.3,
+  "cta_pedidos": 2,
+  "silencio_final_s": 0.34,
+  "palabras_max_en_pantalla": 6,
+  "pico_dbfs": -2.1,
+  "medido_por": "revisor"
+ },
+ "fuentes": [
+  "Ding et al., The Lancet Public Health 2025 (57 estudios; 7.000 vs 2.000 pasos = 47 % menos riesgo de muerte) · https://www.sydney.edu.au/news-opinion/news/2025/07/24/rethink-the-10000-a-day-step-goal-study-suggests.html",
+  "Manpo-kei, Yamasa, Japón, 1965 · https://www.popsci.com/health/10000-steps-debunk-science/"
+ ],
  "hecho_por": "video",
- "t": 1796652986114
+ "revisado_por": "revisor",
+ "t": 1796691900000,
+ "url": "/_blob/mxdzogwr-fit-10000-pasos.mp4"
 }

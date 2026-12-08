@@ -5,9 +5,9 @@
  "color": "#ff453a",
  "orden": 3,
  "estado": "listo",
- "haciendo": "Terminé: 3 reels listos para el Revisor",
- "ultimo": "3 reels con la voz de Fernando: guita-error-diciembre (billete), guita-tarjeta-o-invertir (electrico) y fit-10000-pasos (pulso), con 4-5 rondas de hoja de cuadros",
- "lecciones": 8,
- "leccion": "El elemento principal de cada escena entra antes del corte (d negativo) para que ningún corte quede vacío",
- "t": 1796652986114
+ "haciendo": "Esperando al Revisor para fit-10000-pasos v2",
+ "ultimo": "fit-10000-pasos v2 (borrador, 33,0 s): revelación 84,5 %, CTA 2 pedidos 3,42 s, 47 % en un bloque, chip sin rayita, silencio final 0,34 s, voz de Fernando, swangle",
+ "lecciones": 19,
+ "leccion": "Medir con medir.mjs tras regenerar la voz; sin fuentes CJK en la nube; las entradas de cada beat con delay negativo",
+ "t": 1796691247309
 }

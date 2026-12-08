@@ -63,7 +63,7 @@ async function sync() {
 }
 
 // ---------- agents ----------
-const HERR = 'Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(git:*),Bash(npm:*),Bash(npx:*),Bash(node:*),Bash(ffmpeg:*),Bash(ffprobe:*),Bash(ls:*),Bash(mkdir:*),Bash(cp:*),Bash(mv:*)';
+const HERR = 'Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(git:*),Bash(npm:*),Bash(npx:*),Bash(node:*),Bash(ffmpeg:*),Bash(ffprobe:*),Bash(ls:*),Bash(mkdir:*),Bash(cp:*),Bash(mv:*),Bash(curl:*),Bash(wget:*),Bash(python3:*),Bash(pdftotext:*),Bash(cat:*),Bash(head:*),Bash(tail:*),Bash(grep:*),Bash(jq:*)';
 const BASE = `Trabajás en ${RAIZ} (una máquina Linux de GitHub Actions, sin pantalla). Seguí al pie de la letra el protocolo común de agentes/README.md: al empezar leé tus lecciones (agentes/lecciones/<tu id>.md) y aplicalas; mantené tu estado en agentes/salida/<tu id>.json (campos estado, haciendo, ultimo, leccion); al terminar escribí tus lecciones nuevas.
 Reglas de la nube: NO hagas git push (el sistema guarda todo al final). La clave de voz está en la variable ELEVENLABS_API_KEY: nunca la escribas en archivos ni logs; si falta, frená y dejá estado "error". Para renderizar con Remotion acá usá --gl=swangle (no angle). Cada video terminado: dejá agentes/salida/video-<id>.json con titulo, cuenta, estado ("borrador"|"aprobado"|"devuelto"), duracion y archivo (ruta relativa al .mp4); el sistema lo sube a la app. Nada se publica en redes sin OK de Lucas.`;
 
@@ -130,6 +130,11 @@ async function main() {
     correr('fito', 'Sos Fito. Cerrá la noche: leé agentes/salida/*.json y agentes/revision/, escribí tus lecciones y dejá en agentes/salida/respuesta.json {"texto": "<resumen para Lucas: qué se hizo, qué quedó aprobado para publicar, qué falló>"}.', MIN.fito);
     const r = leer(path.join(SAL, 'respuesta.json')); if (r?.texto) await decir(r.texto);
   }
+  // Close the requests from this run so the queue counter reflects reality
+  try {
+    const abiertos = (await api('GET', '/api/all?desde=0')).docs.filter(d => d.path.startsWith('chat/') && d.data.rol === 'u' && d.data.pedido && !d.data.hecho && d.data.respondido);
+    for (const d of abiertos) await patch(d.path, { hecho: true });
+  } catch (e) { log('cerrar pedidos', e.message); }
   await sync();
 }
 
