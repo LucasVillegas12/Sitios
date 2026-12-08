@@ -1,1 +1,13 @@
-{"id":"espia","nombre":"Espía","rol":"Busca lo más viral y los anuncios que escalan en cada nicho","color":"#8e5cf7","orden":1,"estado":"listo","haciendo":"Entregado: dosier de la hamburguesa con cuenta y fuentes","ultimo":"investigacion/dosier-hamburguesa-2026-12-08.md: 762 kcal (USDA 173320, 280 g) ÷ 266 kcal/h (3,8 MET × 70 kg) = 2,87 h ≈ 14 km. El gancho '9 km en 1 hora' no cierra: título corregido a 'casi 3 horas'","lecciones":13,"leccion":"Si el gancho de la idea no cierra con la cuenta, corrijo el título y lo aviso en el dosier; la API de USDA corta por límite de consultas: pedir lo necesario en una sola tanda","t":1796760200000}
+{
+ "id": "espia",
+ "nombre": "Espía",
+ "rol": "Busca lo más viral y los anuncios que escalan en cada nicho",
+ "color": "#8e5cf7",
+ "orden": 1,
+ "estado": "listo",
+ "haciendo": "Estilos de la hamburguesa investigados (investigacion/estilos-ham.md)",
+ "ultimo": "estilos-ham.md: 3 estilos con paleta, cámara y sonido; kcal 580 (redondeada) y 8 km (estimación propia, aclarada)",
+ "lecciones": 13,
+ "leccion": "Si un dato no tiene fuente (km), usar valor redondeado y aclararlo en pantalla, sin trabarse",
+ "t": 1796695758391
+}

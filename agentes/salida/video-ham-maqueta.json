@@ -1,0 +1,32 @@
+{
+ "id": "ham-maqueta",
+ "fecha": "2026-12-08",
+ "version": 1,
+ "cuenta": "FitCuenta",
+ "titulo": "Una hamburguesa = una caminata (maqueta)",
+ "estado": "devuelto",
+ "duracion": 40.3,
+ "archivo": "videos/fitcuenta/2026-12-08-ham/HamMaqueta-r3.mp4",
+ "mp4": "videos/fitcuenta/2026-12-08-ham/HamMaqueta-r3.mp4",
+ "formato": "270x480 (vista previa: falta el render final 1080x1920)",
+ "composicion": "HamMaqueta",
+ "voz": "Fernando (ElevenLabs)",
+ "guion": "videos/guiones/2026-12-08-ham.json",
+ "hoja": "videos/fitcuenta/2026-12-08-ham/hoja-HamMaqueta-r3.png",
+ "revision": "Revisor 2026-12-08: devuelto. Es la más clara y la mejor de las 3, pero solo existe la vista previa r3 (270x480): falta el render final 1080x1920. Además fondo durazno/crema arriba y 7-8 palabras en la revelación. Detalle en la revisión.",
+ "revision_md": "agentes/revision/ham.md",
+ "medicion": {
+  "revelacion_s": 34.66,
+  "revelacion_pct": 86,
+  "cta_voz_s": 2.4,
+  "cta_pedidos": 2,
+  "silencio_final_s": 0.4,
+  "palabras_max_en_pantalla": 8,
+  "pico_dbfs": 0,
+  "medido_por": "revisor"
+ },
+ "hecho_por": "video",
+ "revisado_por": "revisor",
+ "t": 1796732000000,
+ "url": "/_blob/mxe64wna-HamMaqueta-r3.mp4"
+}

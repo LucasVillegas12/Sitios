@@ -5,9 +5,9 @@
  "color": "#30d158",
  "orden": 4,
  "estado": "listo",
- "haciendo": "Esperando el OK de Lucas para fit-10000-pasos (borrador). guita-tarjeta-o-invertir sigue devuelto, sin tocar.",
- "ultimo": "fit-10000-pasos v2: cumple los 6 puntos devueltos (revelación 84,5 %, CTA 3,3 s con 2 pedidos, 47 % en un bloque, chip sin rayita, silencio final 0,34 s, ≤ 6 palabras) y las reglas de Lucas; datos verificados. Queda borrador.",
- "lecciones": 14,
- "leccion": "Reproduzco yo las 3 medidas clave (revelación, CTA, silencio final) con la voz y el mp4 final antes de aprobar; en Linux uso cuadros sueltos con el ffmpeg de Remotion y .wav en node",
- "t": 1796692000000
+ "haciendo": "Hamburguesa: las 3 versiones devueltas al Editor; espero la nueva entrega para verificar la corrección",
+ "ultimo": "Revisión de la hamburguesa (agentes/revision/ham.md): maqueta (falta render final), neón (texto tapado, carteles amontonados) y ticket («¿???» tras la revelación, cierre roto) devueltos. Revelación 86 %, CTA 2,4 s, silencio final 0,4 s medidos OK en las 3. Nada publicado.",
+ "lecciones": 18,
+ "leccion": "Además de medir tiempos, miro cuadros consecutivos de la revelación y el último cuadro; y no confundo las previews r1-r3 con el render final",
+ "t": 1796732100000
 }
