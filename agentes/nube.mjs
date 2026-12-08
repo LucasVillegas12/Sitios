@@ -130,6 +130,11 @@ async function main() {
     correr('fito', 'Sos Fito. Cerrá la noche: leé agentes/salida/*.json y agentes/revision/, escribí tus lecciones y dejá en agentes/salida/respuesta.json {"texto": "<resumen para Lucas: qué se hizo, qué quedó aprobado para publicar, qué falló>"}.', MIN.fito);
     const r = leer(path.join(SAL, 'respuesta.json')); if (r?.texto) await decir(r.texto);
   }
+  // Close the requests from this run so the queue counter reflects reality
+  try {
+    const abiertos = (await api('GET', '/api/all?desde=0')).docs.filter(d => d.path.startsWith('chat/') && d.data.rol === 'u' && d.data.pedido && !d.data.hecho && d.data.respondido);
+    for (const d of abiertos) await patch(d.path, { hecho: true });
+  } catch (e) { log('cerrar pedidos', e.message); }
   await sync();
 }
 
