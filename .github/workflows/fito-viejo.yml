@@ -8,7 +8,7 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-        with: { ref: "6653b3e~1", path: viejo }
+        with: { ref: "7a05f0396556dc79b5055a3031f26b074d87ad43", path: viejo }
       - uses: actions/checkout@v4
         with: { path: nuevo }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
