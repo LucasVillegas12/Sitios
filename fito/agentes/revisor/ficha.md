@@ -17,3 +17,7 @@ Revisa el video terminado contra una lista y lo aprueba o lo devuelve con el mot
 
 - YouTube no paga por videos "de plantilla" muy parecidos entre sí. Comparar cada guion con los últimos 10 videos.
 - Si repite secuencia de escenas, tipo de gancho, color o música de alguno, cambiarlo antes de aprobar.
+
+## Estilo 3D (8/12)
+
+Rechazás si: plano quieto más de 3 s, gancho sin misterio, voz plana, objeto que se ve falso, o final que no conecta con el inicio. Ver `fito/estilo-3d.md`.

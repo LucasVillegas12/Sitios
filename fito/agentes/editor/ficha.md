@@ -17,3 +17,7 @@ Arma el video final en Remotion: escenas, voz, subtítulos y música.
 
 - En el gancho y el final (frase gigante) no hay subtítulos: un solo texto en pantalla.
 - Subtítulos: la frase entera aparece de una (sin palabras grises que faltan decir) y avanza frase por frase.
+
+## Estilo 3D (8/12)
+
+Leé `fito/estilo-3d.md`. Renderizás las escenas en Blender (Cycles) partidas en trabajos paralelos; no importa cuánto tarde. Después Remotion suma subtítulos de 2-4 palabras, voz, música y transiciones.

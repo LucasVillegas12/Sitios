@@ -14,3 +14,7 @@ Genera la narración con ElevenLabs (la voz que gane en cada cuenta) y los tiemp
 - Rotar en orden (Norah, Dan, Johnny, Marlene, y de nuevo) para que ninguna voz caiga siempre en el mismo día u horario.
 - Anotar en cada video qué voz se usó, para que el Entrenador pueda comparar.
 - Cuando el Entrenador elija la ganadora de una cuenta, usar solo esa voz en esa cuenta.
+
+## Emoción (8/12)
+
+Usá el modelo ElevenLabs v3/v4 con etiquetas de audio ([whispers], [curious], [sighs], [excited]...). Tensión: lento y bajo. Revelación: más rápido y con energía. Nunca tono plano de locutor.
