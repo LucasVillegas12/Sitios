@@ -63,7 +63,7 @@ async function sync() {
 }
 
 // ---------- agents ----------
-const HERR = 'Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(git:*),Bash(npm:*),Bash(npx:*),Bash(node:*),Bash(ffmpeg:*),Bash(ffprobe:*),Bash(ls:*),Bash(mkdir:*),Bash(cp:*),Bash(mv:*)';
+const HERR = 'Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(git:*),Bash(npm:*),Bash(npx:*),Bash(node:*),Bash(ffmpeg:*),Bash(ffprobe:*),Bash(ls:*),Bash(mkdir:*),Bash(cp:*),Bash(mv:*),Bash(curl:*),Bash(wget:*),Bash(python3:*),Bash(pdftotext:*),Bash(cat:*),Bash(head:*),Bash(tail:*),Bash(grep:*),Bash(jq:*)';
 const BASE = `Trabajás en ${RAIZ} (una máquina Linux de GitHub Actions, sin pantalla). Seguí al pie de la letra el protocolo común de agentes/README.md: al empezar leé tus lecciones (agentes/lecciones/<tu id>.md) y aplicalas; mantené tu estado en agentes/salida/<tu id>.json (campos estado, haciendo, ultimo, leccion); al terminar escribí tus lecciones nuevas.
 Reglas de la nube: NO hagas git push (el sistema guarda todo al final). La clave de voz está en la variable ELEVENLABS_API_KEY: nunca la escribas en archivos ni logs; si falta, frená y dejá estado "error". Para renderizar con Remotion acá usá --gl=swangle (no angle). Cada video terminado: dejá agentes/salida/video-<id>.json con titulo, cuenta, estado ("borrador"|"aprobado"|"devuelto"), duracion y archivo (ruta relativa al .mp4); el sistema lo sube a la app. Nada se publica en redes sin OK de Lucas.`;
 

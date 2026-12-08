@@ -33,7 +33,7 @@ jobs:
       - name: Herramientas
         run: |
           npm i -g @anthropic-ai/claude-code
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji poppler-utils > /dev/null
           if [ -f videos/_motor/package.json ]; then (cd videos/_motor && npm install --no-audit --no-fund --loglevel=error); fi
       - name: Trabajar
         env:
