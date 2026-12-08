@@ -1,0 +1,18 @@
+{
+  "id": "mesera-3d",
+  "titulo": "La mesera que nunca anotaba nada",
+  "nicho": "psicologia",
+  "voz": "Dan", "voz_id": "9F4C8ztpNUmXkdDDbz3J",
+  "acento": [1.0, 0.55, 0.2],
+  "set": "cafe",
+  "partes": [
+    { "voz": "[whispers] Esta mesera nunca anotaba nada.", "texto": "Esta mesera nunca anotaba nada.", "clave": ["nunca"], "planos": ["mesa_baja", "mano"] },
+    { "voz": "[curious] Veinte mesas. Cincuenta pedidos... y no se olvidaba ni uno.", "texto": "Veinte mesas. Cincuenta pedidos. Y no se olvidaba ni uno.", "clave": ["Cincuenta", "ni uno"], "planos": ["general", "orbita", "taza"] },
+    { "voz": "Hasta que una estudiante le hizo una pregunta muy simple.", "texto": "Hasta que una estudiante le hizo una pregunta muy simple.", "clave": ["pregunta"], "planos": ["silla", "mesa_baja"] },
+    { "voz": "[serious] ¿Qué había pedido la mesa del fondo... la que ya se había ido?", "texto": "¿Qué había pedido la mesa del fondo, la que ya se había ido?", "clave": ["ya se había ido"], "planos": ["fondo", "empuje"] },
+    { "voz": "[sighs] Nada. No se acordaba de un solo plato.", "texto": "Nada. No se acordaba de un solo plato.", "clave": ["Nada"], "planos": ["taza", "arriba"] },
+    { "voz": "[excited] Su cabeza no guardaba los pedidos. ¡Guardaba lo que faltaba terminar!", "texto": "Su cabeza no guardaba los pedidos. Guardaba lo que faltaba terminar.", "clave": ["faltaba terminar"], "planos": ["orbita", "general", "empuje"] },
+    { "voz": "Apenas cobraba... lo borraba.", "texto": "Apenas cobraba, lo borraba.", "clave": ["borraba"], "planos": ["arriba"] },
+    { "voz": "[whispers] Por eso no podés soltar lo que dejaste a medias. Como esta mesera... que nunca anotaba nada.", "texto": "Por eso no podés soltar lo que dejaste a medias. Como esta mesera, que nunca anotaba nada.", "clave": ["a medias", "nunca"], "planos": ["fondo", "mesa_baja"] }
+  ]
+}

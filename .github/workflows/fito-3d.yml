@@ -1,0 +1,71 @@
+name: Fito · video 3D
+on:
+  workflow_dispatch:
+    inputs:
+      guion: { description: "ruta del guion (fito/videos3d/....json)", required: true }
+      partes: { description: "trabajos en paralelo", default: "20" }
+      muestras: { description: "muestras de Cycles", default: "96" }
+permissions:
+  contents: write
+env:
+  BLENDER: https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    outputs: { rangos: "${{ steps.r.outputs.rangos }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - env: { ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}" }
+        run: node fito/blender/voz.mjs "${{ inputs.guion }}" voz
+      - id: r
+        run: |
+          python3 -c "
+          import json; c=json.load(open('voz/plan.json'))['cuadros']; n=int('${{ inputs.partes }}'); p=-(-c//n)
+          print('rangos='+json.dumps([[i*p+1,min(c,(i+1)*p)] for i in range(n) if i*p<c]))" >> $GITHUB_OUTPUT
+      - uses: actions/upload-artifact@v4
+        with: { name: voz, path: voz }
+  render:
+    needs: voz
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix: { r: "${{ fromJson(needs.voz.outputs.rangos) }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxkbcommon0 libsm6 libgl1 libegl1 > /dev/null
+      - run: curl -sL $BLENDER | tar xJ -C /opt
+      - uses: actions/download-artifact@v4
+        with: { name: voz, path: voz }
+      - env: { MUESTRAS: "${{ inputs.muestras }}" }
+        run: /opt/blender-4.2.3-linux-x64/blender -b -noaudio -P fito/blender/escena.py -- voz/plan.json cuadros ${{ matrix.r[0] }} ${{ matrix.r[1] }} 2>&1 | grep -vE '^Fra:|Sample|Denois' | tail -30
+      - uses: actions/upload-artifact@v4
+        with: { name: "c-${{ matrix.r[0] }}", path: cuadros, retention-days: 3 }
+  armar:
+    needs: [voz, render]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-montserrat > /dev/null
+      - uses: actions/download-artifact@v4
+        with: { name: voz, path: voz }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "c-*", path: cuadros, merge-multiple: true }
+      - run: ls cuadros | wc -l && python3 fito/blender/armar.py voz/plan.json voz cuadros out.mp4
+      - name: Subir al dashboard y hoja
+        env: { FITO_URL: "${{ secrets.FITO_URL }}", FITO_KEY: "${{ secrets.FITO_KEY }}" }
+        run: |
+          ID=$(python3 -c "import json;print(json.load(open('voz/plan.json'))['id'])"); TIT=$(python3 -c "import json;print(json.load(open('voz/plan.json'))['titulo'])")
+          curl -sf -X PUT "$FITO_URL/_blob/videos-$ID.mp4" -H "authorization: Bearer $FITO_KEY" -H "content-type: video/mp4" --data-binary @out.mp4
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out.mp4 | cut -d. -f1)
+          curl -sf -X PATCH "$FITO_URL/api/doc/videos/$ID" -H "authorization: Bearer $FITO_KEY" -H "content-type: application/json" \
+            -d "{\"titulo\":\"$TIT (3D)\",\"estado\":\"Listo para revisar\",\"url\":\"/_blob/videos-$ID.mp4\",\"dur\":$D,\"t\":$(date +%s000)}"
+          mkdir -p fito/revision
+          ffmpeg -loglevel error -i out.mp4 -vf "fps=1/2,scale=216:-1,tile=6x3" -frames:v 1 fito/revision/$ID.png
+          git config user.name Fito && git config user.email fito@users.noreply.github.com
+          git add fito/revision && git commit -qm "Fito: hoja $ID" && git pull -q --rebase origin main && git push -q || true
+      - uses: actions/upload-artifact@v4
+        with: { name: video, path: out.mp4 }
