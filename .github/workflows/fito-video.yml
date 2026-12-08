@@ -1,0 +1,34 @@
+name: Fito · video
+on:
+  workflow_dispatch:
+    inputs:
+      guion:
+        description: ruta del guion (fito/videos/....json)
+        required: true
+  push:
+    branches: [main]
+    paths: ["fito/videos/*.json"]
+concurrency:
+  group: fito-video
+  cancel-in-progress: false
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: cd fito/fabrica && npm install --no-audit --no-fund --loglevel=error
+      - name: Hacer
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          FITO_URL: ${{ secrets.FITO_URL }}
+          FITO_KEY: ${{ secrets.FITO_KEY }}
+        run: |
+          if [ -n "${{ inputs.guion }}" ]; then L="${{ inputs.guion }}"; else L=$(git diff --name-only HEAD~1 HEAD -- 'fito/videos/*.json'); fi
+          for g in $L; do node fito/fabrica/hacer.mjs "$g"; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: videos, path: fito/fabrica/out/*.mp4, if-no-files-found: ignore }
