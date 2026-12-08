@@ -36,4 +36,13 @@ let seed = 1; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 21474836
     const kick = beat < 0.15 ? Math.sin(2 * Math.PI * (60 - beat * 200) * t) * Math.exp(-beat * 30) * 0.35 : 0;
     out[i] = (s + kick) * Math.min(1, t / 1, (dur - t) / 1.5); }
   wav('musica', Array.from(out)); }
+// boom: impacto grave largo (para las cifras clave)
+{ const n = SR * 0.7, out = []; let ph = 0;
+  for (let i = 0; i < n; i++) { const t = i / n; ph += (2 * Math.PI * (70 - 45 * t)) / SR; out.push((Math.sin(ph) * 0.95 + rnd() * 0.3 * Math.exp(-t * 40)) * Math.exp(-t * 5.5)); }
+  wav('boom', out); }
+// riser: subida de tensión de 1,6 s (ruido filtrado + tono que sube)
+{ const n = SR * 1.6, out = []; let lp = 0, ph = 0;
+  for (let i = 0; i < n; i++) { const t = i / n; lp += (rnd() - lp) * (0.03 + 0.5 * t * t); ph += (2 * Math.PI * (180 + 1400 * t * t)) / SR;
+    out.push((lp * 1.6 + Math.sin(ph) * 0.18) * (0.05 + 0.95 * t ** 1.8) * 0.8); }
+  wav('riser', out); }
 console.log('sfx ok');

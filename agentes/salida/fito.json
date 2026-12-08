@@ -4,10 +4,10 @@
   "rol": "Orquestador: arma y aprueba el plan, reparte y decide (colores incluidos)",
   "color": "#2f8be6",
   "orden": 0,
-  "estado": "esperando",
-  "haciendo": "Esperando que Lucas pase la tasa de tarjeta de diciembre o elija una alternativa",
-  "ultimo": "Intenté bajar la tasa: curl y lectura de PDF bloqueados en la nube; respondí a Lucas con opciones",
-  "lecciones": 12,
-  "leccion": "Si el entorno bloquea curl/PDF, no relanzar al Espía: pedir a Lucas la cifra o una decisión",
+  "estado": "listo",
+  "haciendo": "Equipo corrigiendo fit-10000-pasos; tarjeta en pausa hasta la tasa de Lucas",
+  "ultimo": "Respuesta a Lucas y orden de correr guionista, video y revisor",
+  "lecciones": 13,
+  "leccion": "Avanzar solo con lo no bloqueado y avisar lo que queda en pausa",
   "t": 1796730000000
 }

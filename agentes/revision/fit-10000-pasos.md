@@ -1,33 +1,41 @@
-# Revisión · fit-10000-pasos (Revisor, 2026-12-07)
+# Revisión · fit-10000-pasos v2 (Revisor, 2026-12-08)
 
-**Veredicto: DEVUELTO** → Guionista (bucle abierto) y Editor de video (subtítulo que cambia el dato).
+**Veredicto: APTO COMO BORRADOR** (pasa los 6 puntos devueltos el 2026-12-07 y las reglas de Lucas). Queda como `borrador` hasta el OK de Lucas; no se publica en redes sin ese OK.
 
-Video: `videos/fitcuenta/2026-12-07-fit-10000-pasos/fit-10000-pasos.mp4` · 33,7 s · 1080×1920 · 30 fps · AAC 48 kHz.
-Hoja de 6 cuadros: `agentes/revision/fit-10000-pasos-hoja.png` (0, 3, 15, 22, 25 y 32 s). Además revisé la hoja de 1 cuadro por segundo entera.
+Video: `videos/fitcuenta/2026-12-08-fit-10000-pasos/fit-10000-pasos.mp4` · 33,0 s · 1080×1920 · 30 fps · H.264 + AAC 48 kHz · paleta `pulso` · voz Fernando (ElevenLabs, `voces.json`).
+Medí yo, no copié la autoevaluación: tiempos de las palabras del audio (`src/voz-fpasos.json`) cruzados con los silencios del mp4 final, y cuadros sueltos del mp4 (0,1 / 1,5 / 3 / 5 / 8 / 11 / 14 / 17 / 20 / 22 / 24,6 / 25,3 / 27,3 / 27,8 / 27,95 / 28,6 / 30 / 32,5 s y los cuadros 834-838 de la revelación).
 
-## Checklist
-| Punto | Resultado |
+## Los 6 puntos devueltos
+| Punto | Medición | Resultado |
+|---|---|---|
+| Revelación entre 80-85 % (tolerancia 2,5 s) | "siete" de "Con siete mil ya alcanza" a los **27,9 s = 84,5 %** de 33,0 s (ventana 26,4-28,05 s). El 7.000 grande aparece recién en ese cuadro; antes solo hay "¿???" (27,8 s). Antes de la v1: 68 %. | ✅ (el margen al borde superior es de 0,15 s: no se puede estirar más) |
+| CTA de 2 pedidos en ≤ 3,5 s | "Calculalos en FitCuenta. En el próximo: lo que importa más." Voz de 29,4 a 32,66 s = **3,3 s**, 2 pedidos (calculadora + próximo video). | ✅ |
+| "47 %" en un solo bloque | Cuadros 24,6 y 25,3 s: "morir caía **47 %**" con el 47 % entero resaltado; el gráfico cuenta hasta "−47 %". Igual para 7.000, 8.400, 10.000, 2025 y 57. | ✅ |
+| Transición del chip sin rayita | Cuadros 834-838: "¿??? PASOS" → "ALCANZAN 7.000" es el mismo elemento; no hay cuadro intermedio ni rayita. | ✅ |
+| Silencio final ≤ 0,5 s | `silencedetect` −35 dB: la voz termina a los 32,66 s, el video a 33,0 s → **0,34 s**. | ✅ |
+| Máx. 6 palabras en pantalla a la vez | Peor caso 24,6-25,3 s: subtítulo 3 + chip 2 + cifra "−47 %" 1 = **6**. El resto, 4-5. Sin la línea de fuente del pie (ver observación 2). | ✅ (justo en el límite) |
+
+## Reglas de Lucas
+| Regla | Resultado |
 |---|---|
-| Gancho en 1 s | ✅ Cuadro 0: "10.000 · TU META DIARIA" + chip "¿??? PASOS ALCANZAN". |
-| Pregunta del bucle en los primeros 3 s | ✅ Chip desde el cuadro 0; "salió de una publicidad" tachando el 10.000 a los 3 s. Buena sorpresa. |
-| Recordatorio en el medio | ✅ "Y es bastante más bajo" con el personaje (22 s). |
-| Respuesta en el último 15-20 % | ❌ "7.000" entra a los **23 s = 68 %**. El umbral del 80 % es 27 s: llega **4 s antes** y deja 10,7 s después de la respuesta. Es la parte del video donde más gente se va. |
-| CTA después de la revelación | ✅ pero largo: 3 pedidos en ~5,7 s (calculá en FitCuenta + mandáselo + en el próximo). |
-| Subtítulos arriba, legibles, palabra clave resaltada | ❌ A los 25 s el subtítulo muestra "**siete** por ciento menos" (con "siete" resaltado): "cuarenta y" quedó en el renglón anterior. Leído sin audio dice 7 %, y el dato es 47 %. |
-| Sin etiqueta ni marca de agua abajo | ✅ Solo la línea de fuente al pie. |
-| Personaje no al inicio | ✅ Solo a los 22 s. |
-| Sin naranja/crema · paleta | ✅ `pulso` (magenta + cian). |
-| Cifras con fuente | ✅ Ding et al., The Lancet Public Health 2025 (+160.000 adultos, 7.000 contra 2.000 pasos, −47 % de mortalidad); manpo-kei 1965. La página de la calculadora existe (`fitcuenta/app/cardio/calorias-por-pasos`). |
-| Audio sin cortes | ✅ Sin huecos en el medio; pico −5,5 dBFS, sin saturar; 0,6 s de silencio al final (OK). |
-| Duración | ✅ 33,7 s. |
-| Reglas del plan | ✅ |
+| Sin bucle explícito | ✅ Nadie dice "al final te cuento". Solo el chip "¿??? PASOS" desde el cuadro 0 y la duda "¿Ocho mil? ¿Cinco mil?". |
+| Gancho en 1 s | ✅ Cuadro 0,1 s: 10.000 + chip; a los 3 s tacha el 10.000 ("salió de una publicidad"). |
+| Cortes rápidos | ✅ Cambio de pieza cada ~1,4 s (8 → 11 → 14 → 17 → 20 → 22 s: todo distinto). |
+| Más movimiento y sonido | ✅ Cámara, golpes de escala, rayos y contador en la revelación; pico −2,1 dBFS, 0 muestras recortadas. |
+| Personaje solo en el medio | ✅ Solo en "duda" (15,8-19,3 s = 48-59 %). No en el inicio ni en el CTA. |
+| Sin marca de agua | ✅ Solo la línea chica de fuente al pie. Sin Marca/Etiqueta. |
+| Voz de Fernando · swangle | ✅ `voces.json` (dlGxemPx…, Fernando); autoevaluación declara `--gl=swangle`. |
+| Paleta pulso, sin naranja/crema | ✅ Magenta + cian sobre oscuro. |
 
-## Qué corregir
-1. **Guionista** · Mover la revelación al 80-85 %:
-   - Estirar la tensión antes de "siete mil" con un tiempo más ("¿Ocho mil? ¿Cinco mil?" o "La mayoría del beneficio llega antes de lo que pensás") y
-   - CTA de 2 pedidos como máximo, ≤ 3,5 s: "Calculá los tuyos en FitCuenta. En el próximo: lo que importa más." (sacar "Mandáselo…" o el cierre de serie, no los dos).
-   - Meta: con ~34 s, "siete mil" no antes de los 27 s.
-2. **Editor de video** · Los números dichos en palabras van en un solo bloque de subtítulo: "cuarenta y siete por ciento" junto, o mostrar "47 %" en cifra. La palabra resaltada tiene que ser el dato entero, nunca una parte ("siete").
-3. **Editor de video** (menor) · A los 23 s el chip de la pregunta se va y queda una rayita cian suelta arriba del 7.000 (transición): que el chip se transforme en "ALCANZAN 7.000" sin ese cuadro intermedio.
+## Datos y fuentes (verificados en esta corrida)
+- **7.000 pasos vs 2.000 → 47 % menos riesgo de muerte; 57 estudios** — Ding et al., *The Lancet Public Health*, 2025. La nota de la Universidad de Sydney (https://www.sydney.edu.au/news-opinion/news/2025/07/24/rethink-the-10000-a-day-step-goal-study-suggests.html) lo confirma: 7.000 pasos = 47 % menos riesgo frente a 2.000; 57 estudios publicados entre 2014 y 2025. (PubMed me bloqueó con una verificación de cookies; no pude abrir el resumen directo.)
+- **Manpo-kei, Yamasa, 1965, "medidor de 10.000 pasos"; sin estudios detrás** — Popular Science (https://www.popsci.com/health/10000-steps-debunk-science/) lo confirma, con la cita de I-Min Lee (Harvard). Es el único origen con fuente: "marketing, no ciencia" es una síntesis razonable y no dice que 10.000 haga mal.
+- **Sacado y bien sacado:** "+160.000 adultos" (no verificado). No hay datos con fecha vieja ni tasas.
+- **Ejemplo ilustrativo:** "8.400 / 10.000", "¿8.000? ¿5.000?" y la historia en primera persona llevan el pie "ejemplo ilustrativo" (cuadros 5 y 17 s). Sin reseñas, expertos ni calificaciones inventados. Sin IA mencionada.
 
-Cuando vuelva, reviso de nuevo solo los puntos 1-3 y el checklist completo de la hoja.
+## Observaciones (no bloquean; para la próxima)
+1. **Editor de video** · Hay 7 pausas de silencio total de ~0,25-0,5 s entre escenas (3,3 · 6,8 · 10,3-10,7 · 15,5 · 19,0 · 22,8 · 29,2 s) sin un efecto abajo. Con "más sonido, cortes rápidos", un whoosh o un tick dentro de cada hueco lo llenaría.
+2. **Editor de video / Fito** · La línea de fuente al pie son ~5-8 palabras; no las conté (es el criterio de las revisiones anteriores). Si Lucas las cuenta, el peor caso (24-25 s) pasaría de 6 a ~12; habría que pasarla al epígrafe del post.
+3. **Guionista / Lucas** · "Calculalos" es voseo; `CLAUDE.md` pide español neutro para el contenido del sitio. La v1 aprobada y mi propia sugerencia del 12-07 ("Calculá los tuyos") también eran voseo, así que lo dejo pasar y lo marco para que Lucas decida si la voz de la cuenta es rioplatense o neutra.
+## Aprobación
+No tengo atribución para publicar: queda `estado: "borrador"` en `agentes/salida/video-fit-10000-pasos.json` esperando el OK de Lucas. Hoja de contactos de 1 cuadro por segundo: `videos/fitcuenta/2026-12-08-fit-10000-pasos/hoja-final.png`.

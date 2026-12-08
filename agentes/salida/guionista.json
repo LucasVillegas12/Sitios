@@ -4,10 +4,10 @@
  "rol": "Escribe guiones en primera persona con gancho fuerte",
  "color": "#ff9f0a",
  "orden": 2,
- "estado": "esperando",
- "haciendo": "Sin guion nuevo: python3 -I pdftexto.py pide aprobación (probado con el PDF B 13264 ya en disco) y no hay tasa de tarjeta de diciembre con fuente oficial. Para destrabar: aprobar `python3 -I agentes/herramientas/pdftexto.py /home/runner/.claude/projects/-home-runner-work-Sitios-Sitios/1d3f2ea2-fb9f-41e4-b5a3-774a8698e194/tool-results/webfetch-1796672828703-zo58m8.pdf` (esa ruta existe solo en esta corrida) o que Lucas pegue la tasa.",
- "ultimo": "Nada nuevo entregado. Plazo fijo verificado: 21,67 % TNA (BCRA, 03/12/2026, TEA ≈ 24 %). Búsquedas en bcra.gob.ar solo dan la regla (tope = 1,25 × préstamos personales) y B 13251 de octubre, sin cifra de diciembre. Clave de voz presente.",
- "lecciones": 11,
- "leccion": "Con python bloqueado, la regla del tope (1,25 × préstamos personales) no es una cifra de diciembre: no la calculo con datos de enero ni octubre",
- "t": 1796672845207
+ "estado": "listo",
+ "haciendo": "Guion v2 de fit-10000-pasos entregado; espero al Editor de video",
+ "ultimo": "videos/guiones/2026-12-08-fit-10000-pasos.json: revelación 84,1 % (27,7 s de 32,9 s), CTA 2 pedidos en 3,37 s, 47 % dicho antes y fusionado en un bloque, cola final 0,4 s, chip de 2 palabras. Medido con la voz real de Fernando. Sin promesa explícita. Sacado el +160.000 (sin fuente verificada), ahora 57 estudios.",
+ "lecciones": 14,
+ "leccion": "Decir el 47 % antes y dejar solo la cifra oculta como respuesta: quedan ~5 s después de la revelación",
+ "t": 1796688720882
 }

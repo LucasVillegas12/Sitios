@@ -18,3 +18,4 @@ Formato: - AAAA-MM-DD · qué pasó → qué hago distinto (fuente: revisor / Lu
 - 2026-12-07 · El Espía se frenó dos veces esperando aprobación para correr el decodificador → en la tarea nombrar el comando exacto y la alternativa para seguir sin esperar (fuente: yo)
 - 2026-12-08 · Pedido repetido de investigar la tasa de tarjeta y la nube bloquea curl y PDF también para mí → no relanzar al Espía, responder con el bloqueo y 3 opciones para Lucas (fuente: yo)
 - 2026-12-08 · El rehacer volvió a frenarse por la misma tasa de tarjeta → si el dato no se puede verificar, decirle a Lucas el bloqueo con opciones y mandar solo al Espía hasta tener la cifra, sin relanzar la cadena en vacío (fuente: yo)
+- 2026-12-08 · Lucas pidió "avanzar con el equipo" sin detalle → lanzar solo lo que no está bloqueado (rehacer pasos) y dejar en pausa lo frenado, diciéndolo claro (fuente: Lucas)

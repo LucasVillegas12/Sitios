@@ -4,10 +4,10 @@
  "rol": "Controla cada entrega contra las reglas y la devuelve si falla",
  "color": "#30d158",
  "orden": 4,
- "estado": "esperando",
- "haciendo": "Sigue devuelto guita-tarjeta-o-invertir: no hay guion ni mp4 nuevos. python3 -I pdftexto.py volvió a pedir aprobación (probado una vez con el PDF B 13264 de esta corrida); sin tasa de tarjeta de diciembre no hay nada que medir.",
- "ultimo": "Tercera pasada: Espía, Guionista y Video siguen en 'esperando'. No aprobé nada. Actualicé agentes/revision/guita-tarjeta-o-invertir.md con el comando exacto para destrabar y los umbrales que voy a medir.",
- "lecciones": 10,
- "leccion": "Pruebo python3 -I una sola vez y sin tuberías; si pide aprobación no lo rodeo con node ni cifras de blog: dejo 'esperando' y escribo el comando con la ruta",
- "t": 1796673000000
+ "estado": "listo",
+ "haciendo": "Esperando el OK de Lucas para fit-10000-pasos (borrador). guita-tarjeta-o-invertir sigue devuelto, sin tocar.",
+ "ultimo": "fit-10000-pasos v2: cumple los 6 puntos devueltos (revelación 84,5 %, CTA 3,3 s con 2 pedidos, 47 % en un bloque, chip sin rayita, silencio final 0,34 s, ≤ 6 palabras) y las reglas de Lucas; datos verificados. Queda borrador.",
+ "lecciones": 14,
+ "leccion": "Reproduzco yo las 3 medidas clave (revelación, CTA, silencio final) con la voz y el mp4 final antes de aprobar; en Linux uso cuadros sueltos con el ffmpeg de Remotion y .wav en node",
+ "t": 1796692000000
 }

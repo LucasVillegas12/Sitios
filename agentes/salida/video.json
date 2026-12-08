@@ -4,10 +4,10 @@
  "rol": "Arma los reels con el motor (estilo de referencia, voz de Fernando)",
  "color": "#ff453a",
  "orden": 3,
- "estado": "esperando",
- "haciendo": "FRENADO (3.ª vez): no hay guion nuevo ni tasa de tarjeta de diciembre 2026 con fuente oficial. python3 -I agentes/herramientas/pdftexto.py pide aprobación en la nube. Para destrabar, aprobar ese comando UNA vez con el PDF B 13264 (en esta corrida: /home/runner/.claude/projects/-home-runner-work-Sitios-Sitios/1d3f2ea2-fb9f-41e4-b5a3-774a8698e194/tool-results/webfetch-1796672828703-zo58m8.pdf) o que Lucas pegue la cifra de la hoja Tarjetas de diciembre. Plazo fijo ya verificado: 21,67 % TNA (~24 % TEA) al 3/12/2026.",
- "ultimo": "Sin render nuevo. Clave de voz presente. El borrador anterior sigue devuelto y no lo toqué (usa tasas de mayo y agosto: no se puede publicar).",
- "lecciones": 11,
- "leccion": "(x3) Si piden rehacer y el comando de lectura del PDF pide aprobación, cortar la cadena en el Espía: no usar otro intérprete ni cifras de blog, no renderizar el guion viejo",
- "t": 1796672876589
+ "estado": "listo",
+ "haciendo": "Esperando al Revisor para fit-10000-pasos v2",
+ "ultimo": "fit-10000-pasos v2 (borrador, 33,0 s): revelación 84,5 %, CTA 2 pedidos 3,42 s, 47 % en un bloque, chip sin rayita, silencio final 0,34 s, voz de Fernando, swangle",
+ "lecciones": 19,
+ "leccion": "Medir con medir.mjs tras regenerar la voz; sin fuentes CJK en la nube; las entradas de cada beat con delay negativo",
+ "t": 1796691247309
 }
