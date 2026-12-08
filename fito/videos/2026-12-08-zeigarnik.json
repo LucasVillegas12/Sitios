@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-08-zeigarnik",
+  "nicho": "psicologia",
+  "titulo": "Por qué tu cerebro no suelta lo que no terminaste",
+  "voz": "Norah",
+  "voz_id": "kcQkGnn0HAT2JRDQ4Ljp",
+  "color": "#c6ff3d",
+  "fuentes": ["Zeigarnik, B. (1927). Psychologische Forschung, 9", "Masicampo & Baumeister (2011). Journal of Personality and Social Psychology, 101(4)"],
+  "partes": [
+    { "voz": "Tu cerebro no te deja en paz con lo que no terminaste.", "etiqueta": "EFECTO ZEIGARNIK", "texto": "Lo que no terminás, no se va." },
+    { "voz": "En los años veinte, la psicóloga Bluma Zeigarnik notó algo raro en un café de Berlín.", "etiqueta": "BERLÍN · 1927", "texto": "Un café. Un mozo. Ningún papel." },
+    { "voz": "Los mozos recordaban perfecto los pedidos que todavía no habían cobrado. Apenas los cobraban, se los olvidaban.", "etiqueta": "PEDIDOS", "grande": "0", "texto": "anotados. Y no se olvidaban de ninguno… hasta cobrar." },
+    { "voz": "Lo llevó al laboratorio: la gente recordaba casi el doble las tareas interrumpidas que las terminadas.", "etiqueta": "EN EL LABORATORIO", "grande": "×2", "texto": "más recuerdo de lo que quedó a medias" },
+    { "voz": "Por eso una serie que corta en suspenso te deja pensando toda la noche.", "etiqueta": "POR ESO…", "texto": "El final abierto te persigue." },
+    { "voz": "Pero hay un truco para sacártelo de la cabeza: escribí un plan concreto de cuándo lo vas a terminar.", "etiqueta": "EL TRUCO", "texto": "Anotá cuándo lo vas a terminar." },
+    { "voz": "Un estudio de dos mil once mostró que con eso solo, tu mente lo suelta.", "etiqueta": "ESTUDIO 2011", "grande": "✓", "texto": "Tu mente lo suelta." }
+  ]
+}

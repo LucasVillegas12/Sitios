@@ -44,6 +44,7 @@ form button{border:0;background:var(--azul);color:#fff;font:inherit;font-weight:
 .regla.ab .t::after{transform:rotate(90deg)}
 .regla ul{margin:8px 0 0;padding-left:18px;font-size:14px;line-height:1.45;display:none}
 .regla.ab ul{display:block}
+.vid{background:var(--card);border-radius:20px;padding:12px}.vid video{width:100%;aspect-ratio:9/16;border-radius:14px;background:#000}.vid .nom{margin:10px 4px 4px;font-size:15px}.vid .sub{margin:0 4px}
 .chat{border-top:1px solid var(--line);margin-top:14px;padding-top:6px}
 .esc{display:block;width:170px;height:120px;margin:0 0 8px}
 .panelesc{margin:0 auto 10px}
@@ -67,7 +68,7 @@ form button{border:0;background:var(--azul);color:#fff;font:inherit;font-weight:
   <div class="sub">Tu equipo de videos cortos. Tocá un agente para hablarle y cambiar cómo trabaja.</div>
 
   <h2>Videos y números</h2>
-  <div class="vacio">Acá vas a ver tus videos, los gráficos de vistas y retención y los datos clave. Aparece cuando se publiquen los primeros videos.</div>
+  <div class="grid" id="videos"><div class="vacio">Todavía no hay videos.</div></div>
 
   <h2>Agentes</h2>
   <div class="grid" id="agentes"><div class="vacio">Cargando el equipo…</div></div>
@@ -95,7 +96,13 @@ async function traer() {
   } catch (e) {}
 }
 
+function pintarVideos() {
+  const v = Object.entries(docs).filter(([p]) => p.startsWith('videos/')).map(([p, d]) => ({ id: p.slice(7), ...d })).sort((a, b) => (b.t || 0) - (a.t || 0));
+  const el = document.getElementById('videos'); const f = JSON.stringify(v); if (el.dataset.f === f) return; el.dataset.f = f;
+  el.innerHTML = v.length ? v.map(x => `<div class="vid">${x.url ? `<video src="${esc(x.url)}" controls preload="metadata" playsinline></video>` : ''}<div class="nom">${esc(x.titulo)}</div><div class="sub">${esc(x.nicho || '')} · voz ${esc(x.voz || '')} · ${esc(x.estado || '')}</div></div>`).join('') : '<div class="vacio">Todavía no hay videos.</div>';
+}
 function pintar() {
+  pintarVideos();
   const ag = agentes();
   document.getElementById('agentes').innerHTML = ag.length ? ag.map(a => `
     <button class="card" onclick="abrir('${a.id}')">
