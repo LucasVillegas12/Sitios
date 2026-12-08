@@ -1,19 +1,18 @@
 name: Fito
 
-# The app (fito-nube) triggers this as soon as Lucas writes or presses "iniciar", and at 23:00 for the night shift.
+# La app avisa cuando Lucas le escribe a un agente. También se puede correr a mano.
 on:
   repository_dispatch:
     types: [fito]
   workflow_dispatch:
     inputs:
       motivo:
-        description: chat | iniciar | noche | manual
-        default: manual
-      tarea:
-        description: pedido para Fito
-        default: ""
+        description: chat | sync
+        default: sync
+  push:
+    branches: [main]
+    paths: ["fito/agentes/**"]
 
-# One run at a time; if another one comes in, it waits its turn (it doesn't cancel the one in progress)
 concurrency:
   group: fito
   cancel-in-progress: false
@@ -24,31 +23,24 @@ permissions:
 jobs:
   fito:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Herramientas
-        run: |
-          npm i -g @anthropic-ai/claude-code
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji poppler-utils > /dev/null
-          if [ -f videos/_motor/package.json ]; then (cd videos/_motor && npm install --no-audit --no-fund --loglevel=error); fi
+      - run: npm i -g @anthropic-ai/claude-code
       - name: Trabajar
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           FITO_URL: ${{ secrets.FITO_URL }}
           FITO_KEY: ${{ secrets.FITO_KEY }}
-          FITO_TAREA: ${{ github.event.client_payload.tarea || inputs.tarea }}
-        run: node agentes/nube.mjs "${{ github.event.client_payload.motivo || inputs.motivo || 'manual' }}"
+        run: node fito/correr.mjs "${{ github.event.client_payload.motivo || inputs.motivo || 'sync' }}"
       - name: Guardar
         if: always()
         run: |
           git config user.name "Fito"
           git config user.email "fito@users.noreply.github.com"
-          git add -A
-          git diff --cached --quiet || git commit -q -m "Fito: ${{ github.event.client_payload.motivo || inputs.motivo || 'manual' }} $(date -u +%F)"
-          git pull -q --rebase -X theirs origin main || true
-          git push -q origin HEAD:main || true
+          git add fito/agentes
+          git diff --cached --quiet || git commit -q -m "Fito: cambios pedidos por Lucas"
+          git pull -q --rebase origin main && git push -q origin HEAD:main || true

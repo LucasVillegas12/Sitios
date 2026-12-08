@@ -1,0 +1,70 @@
+{
+ "agentes": [
+  {
+   "id": "director",
+   "nombre": "Director",
+   "color": "#0a84ff",
+   "orden": 0
+  },
+  {
+   "id": "buscador",
+   "nombre": "Buscador de temas",
+   "color": "#5e5ce6",
+   "orden": 1
+  },
+  {
+   "id": "verificador",
+   "nombre": "Verificador",
+   "color": "#30b0c7",
+   "orden": 2
+  },
+  {
+   "id": "guionista",
+   "nombre": "Guionista",
+   "color": "#ff9f0a",
+   "orden": 3
+  },
+  {
+   "id": "arte",
+   "nombre": "Director de arte",
+   "color": "#ff375f",
+   "orden": 4
+  },
+  {
+   "id": "voz",
+   "nombre": "Voz",
+   "color": "#bf5af2",
+   "orden": 5
+  },
+  {
+   "id": "editor",
+   "nombre": "Editor",
+   "color": "#ff453a",
+   "orden": 6
+  },
+  {
+   "id": "revisor",
+   "nombre": "Revisor",
+   "color": "#34c759",
+   "orden": 7
+  },
+  {
+   "id": "publicador",
+   "nombre": "Publicador",
+   "color": "#64d2ff",
+   "orden": 8
+  },
+  {
+   "id": "entrenador",
+   "nombre": "Entrenador",
+   "color": "#ffd60a",
+   "orden": 9
+  },
+  {
+   "id": "guardian",
+   "nombre": "Guardián de la historia",
+   "color": "#ac8e68",
+   "orden": 10
+  }
+ ]
+}

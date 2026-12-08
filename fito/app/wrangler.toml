@@ -1,0 +1,25 @@
+name = "fito"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[vars]
+GH_REPO = "LucasVillegas12/Sitios"
+
+[[rules]]
+type = "Text"
+globs = ["**/*.html"]
+fallthrough = true
+
+# The ids are filled in by the setup (wrangler d1 create / kv namespace create)
+[[d1_databases]]
+binding = "DB"
+database_name = "fito"
+database_id = "218c185d-25a2-422f-90aa-4e2a8ba86e51"
+
+[[kv_namespaces]]
+binding = "BLOBS"
+id = "d7a83919c8f144099231e613a1e5b5d8"
+
+[ai]
+binding = "AI"

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fito</title>
+<style>
+:root{--bg:#f2f2f7;--card:#fff;--txt:#1c1c1e;--sub:#6e6e73;--line:#e5e5ea;--azul:#0a84ff}
+@media(prefers-color-scheme:dark){:root{--bg:#000;--card:#1c1c1e;--txt:#f2f2f7;--sub:#98989d;--line:#2c2c2e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:34px;margin:0 0 4px}
+h2{font-size:22px;margin:32px 0 12px}
+.sub{color:var(--sub);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{background:var(--card);border-radius:20px;padding:18px;cursor:pointer;transition:transform .2s,box-shadow .2s;border:0;text-align:left;color:inherit;font:inherit}
+.card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.punto{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
+.nom{font-weight:600;font-size:17px}
+.rol{color:var(--sub);font-size:14px;margin:8px 0 12px;line-height:1.35}
+.estado{font-size:13px;background:var(--bg);border-radius:10px;padding:4px 10px;display:inline-block}
+.vacio{background:var(--card);border-radius:20px;padding:22px;color:var(--sub)}
+aside{position:fixed;top:0;right:0;height:100dvh;width:min(460px,100vw);background:var(--card);box-shadow:-10px 0 40px rgba(0,0,0,.15);transform:translateX(105%);transition:transform .3s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;z-index:5}
+aside.abierto{transform:none}
+.cab{padding:18px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px}
+.cab .nom{flex:1}
+.x{border:0;background:var(--bg);color:var(--txt);border-radius:50%;width:32px;height:32px;font-size:16px;cursor:pointer}
+.cuerpo{flex:1;overflow:auto;padding:16px 18px}
+details{background:var(--bg);border-radius:14px;padding:10px 14px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600;font-size:15px}
+pre{white-space:pre-wrap;font:14px/1.45 inherit;margin:8px 0 0}
+.msg{max-width:85%;padding:10px 14px;border-radius:18px;margin:8px 0;line-height:1.4;font-size:15px;white-space:pre-wrap}
+.u{background:var(--azul);color:#fff;margin-left:auto;border-bottom-right-radius:6px}
+.a{background:var(--bg);border-bottom-left-radius:6px}
+.pensando{color:var(--sub);font-size:14px;margin:8px 0}
+form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
+textarea{flex:1;resize:none;font:inherit;padding:10px 14px;border:1px solid var(--line);border-radius:18px;background:var(--bg);color:var(--txt);height:44px}
+form button{border:0;background:var(--azul);color:#fff;font:inherit;font-weight:600;border-radius:18px;padding:0 16px;cursor:pointer}
+</style>
+</head>
+<body>
+<main>
+  <h1>Fito</h1>
+  <div class="sub">Tu equipo de videos cortos. Tocá un agente para hablarle y cambiar cómo trabaja.</div>
+
+  <h2>Videos y números</h2>
+  <div class="vacio">Acá vas a ver tus videos, los gráficos de vistas y retención y los datos clave. Aparece cuando se publiquen los primeros videos.</div>
+
+  <h2>Agentes</h2>
+  <div class="grid" id="agentes"><div class="vacio">Cargando el equipo…</div></div>
+</main>
+
+<aside id="panel">
+  <div class="cab"><span class="punto" id="pPunto"></span><span class="nom" id="pNom"></span><button class="x" onclick="cerrar()" aria-label="Cerrar">✕</button></div>
+  <div class="cuerpo" id="pCuerpo"></div>
+  <form id="f"><textarea id="t" placeholder="Decile cómo querés que trabaje…"></textarea><button>Enviar</button></form>
+</aside>
+
+<script>
+const docs = {}; let desde = 0, abierto = null;
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const agentes = () => Object.entries(docs).filter(([p]) => p.startsWith('agentes/')).map(([, d]) => d).sort((a, b) => a.orden - b.orden);
+const rol = a => (a.ficha || '').split('\n').find(l => l.trim() && !l.startsWith('#')) || '';
+const chats = id => Object.entries(docs).filter(([p, d]) => p.startsWith('chat/') && d.agente === id).map(([, d]) => d).sort((a, b) => a.t - b.t);
+
+async function traer() {
+  try {
+    const r = await fetch('/api/all?desde=' + desde); if (!r.ok) return;
+    const j = await r.json();
+    for (const d of j.docs) docs[d.path] = d.data;
+    desde = j.ahora; pintar();
+  } catch (e) {}
+}
+
+function pintar() {
+  const ag = agentes();
+  document.getElementById('agentes').innerHTML = ag.length ? ag.map(a => `
+    <button class="card" onclick="abrir('${a.id}')">
+      <div><span class="punto" style="background:${a.color}"></span><span class="nom">${esc(a.nombre)}</span></div>
+      <div class="rol">${esc(rol(a))}</div>
+      <span class="estado">${esc(a.estado || 'Esperando')}</span>
+    </button>`).join('') : '<div class="vacio">Todavía no se cargó el equipo.</div>';
+  if (abierto) pintarPanel();
+}
+
+function pintarPanel() {
+  const a = docs['agentes/' + abierto]; if (!a) return;
+  document.getElementById('pPunto').style.background = a.color;
+  document.getElementById('pNom').textContent = a.nombre;
+  const c = chats(a.id), esperando = c.some(m => m.rol === 'u' && !m.respondido);
+  const el = document.getElementById('pCuerpo');
+  el.innerHTML = `
+    <details><summary>Sus instrucciones</summary><pre>${esc(a.ficha)}</pre></details>
+    <details><summary>Lo que aprendió</summary><pre>${esc(a.lecciones)}</pre></details>
+    ${c.map(m => `<div class="msg ${m.rol}">${esc(m.texto)}</div>`).join('')}
+    ${esperando ? '<div class="pensando">Pensando… tarda uno o dos minutos.</div>' : ''}`;
+  el.scrollTop = el.scrollHeight;
+}
+
+function abrir(id) { abierto = id; pintarPanel(); document.getElementById('panel').classList.add('abierto'); document.getElementById('t').focus(); }
+function cerrar() { abierto = null; document.getElementById('panel').classList.remove('abierto'); }
+
+document.getElementById('f').onsubmit = async e => {
+  e.preventDefault();
+  const t = document.getElementById('t'), texto = t.value.trim(); if (!texto || !abierto) return;
+  t.value = '';
+  const ts = Date.now(), path = `chat/${abierto}.u${ts}`, data = { rol: 'u', agente: abierto, texto, t: ts };
+  docs[path] = data; pintarPanel();
+  await fetch('/api/doc/' + path, { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify(data) });
+};
+document.getElementById('t').onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); document.getElementById('f').requestSubmit(); } };
+
+traer(); setInterval(traer, 5000);
+</script>
+</body>
+</html>
