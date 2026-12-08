@@ -2,6 +2,12 @@
  {
   "sitio": "fitcuenta",
   "fecha": "2026-12-08",
+  "momento": "2026-12-08T08:09:02+00:00",
+  "mensaje": "FitCuenta: dosis de cafeína por peso"
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-08",
   "momento": "2026-12-08T07:09:14+00:00",
   "mensaje": "FitCuenta: calculadora de ayuno intermitente"
  },
@@ -136,11 +142,5 @@
   "fecha": "2026-12-06",
   "momento": "2026-12-06T21:51:49-03:00",
   "mensaje": "Backlog: 5 herramientas nuevas investigadas (cardio, TMB, masa magra)"
- },
- {
-  "sitio": "fitcuenta",
-  "fecha": "2026-12-06",
-  "momento": "2026-12-06T21:51:15-03:00",
-  "mensaje": "Tabla RPE: carga y 1RM estimado según RPE/RIR"
  }
 ]

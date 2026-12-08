@@ -114,7 +114,7 @@ export default function Discos() {
           <h2>Cómo se calcula</h2>
           <p>Al peso que querés se le resta la barra y las trabas, y lo que queda se divide en dos, porque cada lado lleva lo mismo. Después se reparte empezando por el disco más pesado.</p>
           <p className="formula">Por lado = (peso total − barra − trabas) ÷ 2</p>
-          <p>Si el resultado no se puede formar con los discos que hay, mostramos el peso posible más cercano por debajo y por arriba. Para saber qué peso poner en cada serie, calculá tu máximo con la <a href="/fuerza/calculadora-1rm/">calculadora de 1RM</a> y el porcentaje con la <a href="/fuerza/tabla-rpe/">tabla RPE</a>.</p>
+          <p>Si el resultado no se puede formar con los discos que hay, mostramos el peso posible más cercano por debajo y por arriba. Para saber qué peso poner en cada serie, calculá tu máximo con la <a href="/fuerza/calculadora-1rm/">calculadora de 1RM</a> y el porcentaje con la <a href="/fuerza/tabla-rpe/">tabla RPE</a>. Para comparar tu total, el <a href="/fuerza/puntaje-dots-wilks/">puntaje DOTS y Wilks</a>.</p>
           <p className="note">Pesos de barra, trabas y colores según el reglamento técnico de la IPF (Federación Internacional de Powerlifting): barra de 20 kg (15 kg la de mujeres), trabas de 2,5 kg y discos de 25 kg rojo, 20 azul, 15 amarillo, 10 verde, 5 blanco, 2,5 negro y 1,25 cromado. Suponemos discos de sobra de cada peso; los de hierro pueden pesar algo distinto de lo que marcan.</p>
         </div>
       </section>

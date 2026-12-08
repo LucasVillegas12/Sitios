@@ -1,6 +1,14 @@
 [
  {
   "sitio": "fitcuenta",
+  "fecha": "2026-12-09",
+  "corrida": "",
+  "hizo": "puntaje DOTS y Wilks de powerlifting (OpenPowerlifting 2019; Wilks 1994) con tabla de total necesario para 250-500 puntos. Enlazada desde inicio, 1RM y discos.",
+  "controles": "npm ci, typecheck, tests y build OK.",
+  "sigue": "backlog sin pendientes; próxima corrida investiga 5 herramientas nuevas."
+ },
+ {
+  "sitio": "fitcuenta",
   "fecha": "2026-12-08",
   "corrida": "corrida nocturna",
   "hizo": "herramienta 20, calculadora de sueño (ficha, lib/sueno.ts con tests, componente, página en /salud/, inicio y enlaces desde agua y zonas de FC). Publicada.",
