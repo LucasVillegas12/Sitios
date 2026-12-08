@@ -80,7 +80,7 @@ function Subtitulos({ palabras, clave, color, fps }) {
       <div style={{ fontFamily: F, fontSize: 96, fontWeight: 900, textAlign: 'center', maxWidth: 980, lineHeight: 1.1, textShadow: '0 6px 28px rgba(0,0,0,.9)' }}>
         {grupo.map(j => {
           const w = palabras[j].w, esClave = clave.has(limpio(w)), activa = j === i;
-          return <span key={j} style={{ color: esClave ? color : '#fff', opacity: j <= i ? 1 : 0.55, display: 'inline-block', transform: activa ? 'scale(1.08)' : 'none', margin: '0 12px' }}>{w}</span>;
+          return <span key={j} style={{ color: esClave ? color : '#fff', opacity: j <= i ? 1 : 0.55, display: 'inline-block', transform: activa ? 'scale(1.08)' : 'none', margin: '0 20px' }}>{w}</span>;
         })}
       </div>
     </AbsoluteFill>
