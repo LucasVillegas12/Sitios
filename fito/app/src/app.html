@@ -61,11 +61,32 @@ form button{border:0;background:var(--azul);color:#fff;font:inherit;font-weight:
 @keyframes tecla{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
 @keyframes brillo{50%{opacity:.55}}
 @keyframes zz{0%{opacity:0;transform:translate(0,4px)}40%{opacity:1}100%{opacity:0;transform:translate(8px,-12px)}}
+
+/* Estilo iPhone: título grande con barra que se desenfoca, tarjetas que entran escalonadas, rebote al tocar */
+header.barra{position:sticky;top:0;z-index:4;padding:14px 18px 10px;margin:0 -18px 6px;background:color-mix(in srgb,var(--bg) 72%,transparent);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:.5px solid transparent;transition:border-color .3s}
+header.barra.sombra{border-color:var(--line)}
+.card,.vid,.idea,.vacio{animation:entra .5s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0) * 45ms)}
+@keyframes entra{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.card,.idea button,form button,.regla,.x{transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,background .2s}
+.card:active,.idea button:active,form button:active,.regla:active,.x:active{transform:scale(.96)}
+.card{box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.estado{transition:background .3s,color .3s}
+.velo{position:fixed;inset:0;background:rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .3s;z-index:4}
+.velo.on{opacity:1;pointer-events:auto}
+aside{border-radius:22px 0 0 22px}
+@media(max-width:640px){aside{top:auto;bottom:0;height:88dvh;width:100vw;border-radius:22px 22px 0 0;transform:translateY(105%)}aside.abierto{transform:none}}
+.regla ul{display:block;max-height:0;overflow:hidden;opacity:0;transition:max-height .35s ease,opacity .25s,margin .3s;margin:0}
+.regla.ab ul{max-height:600px;opacity:1;margin-top:8px}
+.msg{animation:burbuja .35s cubic-bezier(.2,.8,.2,1) both}
+@keyframes burbuja{from{opacity:0;transform:translateY(8px) scale(.96)}}
+.pensando::after{content:"";display:inline-block;width:1.2em;animation:puntos 1.2s steps(4) infinite;overflow:hidden;vertical-align:bottom;white-space:nowrap}
+@keyframes puntos{from{width:0}to{width:1.2em}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <main>
-  <h1>Fito</h1>
+  <header class="barra"><h1>Fito</h1></header>
   <div class="sub">Tu equipo de videos cortos. Tocá un agente para hablarle y cambiar cómo trabaja.</div>
 
   <h2>Ideas para aprobar</h2>
@@ -78,6 +99,7 @@ form button{border:0;background:var(--azul);color:#fff;font:inherit;font-weight:
   <div class="grid" id="agentes"><div class="vacio">Cargando el equipo…</div></div>
 </main>
 
+<div class="velo" id="velo" onclick="cerrar()"></div>
 <aside id="panel">
   <div class="cab"><span class="punto" id="pPunto"></span><span class="nom" id="pNom"></span><button class="x" onclick="cerrar()" aria-label="Cerrar">✕</button></div>
   <div class="cuerpo" id="pCuerpo"></div>
@@ -103,12 +125,12 @@ async function traer() {
 function pintarVideos() {
   const v = Object.entries(docs).filter(([p]) => p.startsWith('videos/')).map(([p, d]) => ({ id: p.slice(7), ...d })).sort((a, b) => (b.t || 0) - (a.t || 0));
   const el = document.getElementById('videos'); const f = JSON.stringify(v); if (el.dataset.f === f) return; el.dataset.f = f;
-  el.innerHTML = v.length ? v.map(x => `<div class="vid">${x.url ? `<video src="${esc(x.url)}" controls preload="metadata" playsinline></video>` : ''}<div class="nom">${esc(x.titulo)}</div><div class="sub">${esc(x.nicho || '')} · voz ${esc(x.voz || '')} · ${esc(x.estado || '')}</div></div>`).join('') : '<div class="vacio">Todavía no hay videos.</div>';
+  el.innerHTML = v.length ? v.map((x, n) => `<div class="vid" style="--i:${n}">${x.url ? `<video src="${esc(x.url)}" controls preload="metadata" playsinline></video>` : ''}<div class="nom">${esc(x.titulo)}</div><div class="sub">${esc(x.nicho || '')} · voz ${esc(x.voz || '')} · ${esc(x.estado || '')}</div></div>`).join('') : '<div class="vacio">Todavía no hay videos.</div>';
 }
 function pintarIdeas() {
   const v = Object.entries(docs).filter(([p, d]) => p.startsWith('ideas/') && d.estado !== 'descartada' && d.estado !== 'hecha').map(([p, d]) => ({ p, ...d })).sort((a, b) => (b.t || 0) - (a.t || 0));
   const el = document.getElementById('ideas'); const f = JSON.stringify(v); if (el.dataset.f === f) return; el.dataset.f = f;
-  el.innerHTML = v.length ? v.map(x => `<div class="idea"><div class="sub">${esc(x.nicho)}</div><div class="nom">${esc(x.titulo)}</div><div class="g">"${esc(x.gancho)}"</div><div class="sub">${esc(x.angulo || '')}</div>
+  el.innerHTML = v.length ? v.map((x, n) => `<div class="idea" style="--i:${n}"><div class="sub">${esc(x.nicho)}</div><div class="nom">${esc(x.titulo)}</div><div class="g">"${esc(x.gancho)}"</div><div class="sub">${esc(x.angulo || '')}</div>
     ${x.estado === 'propuesta' ? `<div class="bts"><button class="si" onclick="idea('${x.p}','aprobada')">Aprobar</button><button class="no" onclick="idea('${x.p}','descartada')">Descartar</button></div>` : `<div class="estado" style="margin-top:10px">${esc(x.estado)}${x.motivo ? ': ' + esc(x.motivo) : ''}</div>`}</div>`).join('')
     : '<div class="vacio">No hay ideas pendientes. Pedíselas al Director o esperá a las 18 h.</div>';
 }
@@ -120,13 +142,14 @@ function pintar() {
   pintarIdeas();
   pintarVideos();
   const ag = agentes();
-  document.getElementById('agentes').innerHTML = ag.length ? ag.map(a => `
-    <button class="card" onclick="abrir('${a.id}')">
+  const fa = JSON.stringify(ag.map(a => [a.id, a.estado, a.ficha])); const elA = document.getElementById('agentes');
+  if (elA.dataset.f !== fa) { elA.dataset.f = fa; elA.innerHTML = ag.length ? ag.map(a => `
+    <button class="card" style="--i:${ag.indexOf(a)}" onclick="abrir('${a.id}')">
       ${persona(a, a.estado && a.estado !== 'Esperando')}
       <div class="nom">${esc(a.nombre)}</div>
       <div class="rol">${esc(rol(a))}</div>
       <span class="estado">${esc(a.estado || 'Esperando')}</span>
-    </button>`).join('') : '<div class="vacio">Todavía no se cargó el equipo.</div>';
+    </button>`).join('') : '<div class="vacio">Todavía no se cargó el equipo.</div>'; }
   if (abierto) pintarPanel();
 }
 
@@ -221,8 +244,8 @@ document.getElementById('pCuerpo').onclick = e => {
   firmaPanel = JSON.stringify([docs['agentes/' + abierto], chats(abierto), [...abiertas]]);
 };
 
-function abrir(id) { abierto = id; abiertas.clear(); firmaPanel = ''; pintarPanel(); document.getElementById('panel').classList.add('abierto'); document.getElementById('t').focus(); }
-function cerrar() { abierto = null; document.getElementById('panel').classList.remove('abierto'); }
+function abrir(id) { abierto = id; abiertas.clear(); firmaPanel = ''; pintarPanel(); document.getElementById('panel').classList.add('abierto'); document.getElementById('velo').classList.add('on'); document.getElementById('t').focus(); }
+function cerrar() { abierto = null; document.getElementById('panel').classList.remove('abierto'); document.getElementById('velo').classList.remove('on'); }
 
 document.getElementById('f').onsubmit = async e => {
   e.preventDefault();
@@ -234,7 +257,9 @@ document.getElementById('f').onsubmit = async e => {
 };
 document.getElementById('t').onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); document.getElementById('f').requestSubmit(); } };
 
-traer(); setInterval(traer, 5000);
+traer(); setInterval(() => { if (!document.hidden) traer(); }, 5000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) traer(); });
+addEventListener('scroll', () => document.querySelector('header.barra').classList.toggle('sombra', scrollY > 8), { passive: true });
 </script>
 </body>
 </html>
