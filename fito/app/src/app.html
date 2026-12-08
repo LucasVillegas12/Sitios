@@ -37,6 +37,32 @@ pre{white-space:pre-wrap;font:14px/1.45 inherit;margin:8px 0 0}
 form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
 textarea{flex:1;resize:none;font:inherit;padding:10px 14px;border:1px solid var(--line);border-radius:18px;background:var(--bg);color:var(--txt);height:44px}
 form button{border:0;background:var(--azul);color:#fff;font:inherit;font-weight:600;border-radius:18px;padding:0 16px;cursor:pointer}
+.persona{width:64px;height:78px;position:relative;margin:0 auto 10px;animation:flota 3s ease-in-out infinite}
+.persona .cabeza{position:absolute;left:14px;top:0;width:36px;height:36px;border-radius:50%;background:#ffd9b8;border:0;padding:0;box-shadow:inset 0 -3px 0 rgba(0,0,0,.08)}
+.persona .pelo{position:absolute;left:12px;top:-3px;width:40px;height:18px;border-radius:20px 20px 6px 6px}
+.persona .ojo{position:absolute;top:16px;width:5px;height:6px;border-radius:3px;background:#1c1c1e;animation:parpadeo 4s infinite}
+.persona .ojo.i{left:25px}.persona .ojo.d{left:35px}
+.persona .boca{position:absolute;left:28px;top:26px;width:9px;height:4px;border-radius:0 0 6px 6px;background:#c2410c}
+.persona .cuerpo{position:absolute;left:12px;top:36px;width:40px;height:34px;border-radius:14px 14px 8px 8px}
+.persona .brazo{position:absolute;top:40px;width:9px;height:24px;border-radius:5px;transform-origin:top center}
+.persona .brazo.i{left:5px}.persona .brazo.d{right:5px}
+.persona .pie{position:absolute;top:68px;width:12px;height:8px;border-radius:5px;background:#3a3a3c}
+.persona .pie.i{left:18px}.persona .pie.d{left:34px}
+.trabaja .brazo.i{animation:tipea .35s ease-in-out infinite alternate}
+.trabaja .brazo.d{animation:tipea .35s ease-in-out infinite alternate-reverse}
+.trabaja{animation:flota 1s ease-in-out infinite}
+@keyframes flota{50%{transform:translateY(-4px)}}
+@keyframes parpadeo{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes tipea{from{transform:rotate(-25deg)}to{transform:rotate(25deg)}}
+.card .persona{margin:0 0 10px}
+.seccion{font-size:13px;color:var(--sub);text-transform:uppercase;letter-spacing:.04em;margin:14px 0 6px}
+.regla{background:var(--bg);border-radius:14px;padding:12px 14px;margin-bottom:8px;cursor:pointer;transition:background .2s}
+.regla .t{font-weight:600;font-size:15px;display:flex;justify-content:space-between;gap:10px}
+.regla .t::after{content:"›";color:var(--sub);transition:transform .2s}
+.regla.ab .t::after{transform:rotate(90deg)}
+.regla ul{margin:8px 0 0;padding-left:18px;font-size:14px;line-height:1.45;display:none}
+.regla.ab ul{display:block}
+.chat{border-top:1px solid var(--line);margin-top:14px;padding-top:6px}
 </style>
 </head>
 <body>
@@ -77,28 +103,52 @@ function pintar() {
   const ag = agentes();
   document.getElementById('agentes').innerHTML = ag.length ? ag.map(a => `
     <button class="card" onclick="abrir('${a.id}')">
-      <div><span class="punto" style="background:${a.color}"></span><span class="nom">${esc(a.nombre)}</span></div>
+      ${persona(a, a.estado && a.estado !== 'Esperando')}
+      <div class="nom">${esc(a.nombre)}</div>
       <div class="rol">${esc(rol(a))}</div>
       <span class="estado">${esc(a.estado || 'Esperando')}</span>
     </button>`).join('') : '<div class="vacio">Todavía no se cargó el equipo.</div>';
   if (abierto) pintarPanel();
 }
 
+const abiertas = new Set(); let firmaPanel = '';
+function persona(a, trabaja) {
+  return `<div class="persona ${trabaja ? 'trabaja' : ''}"><div class="pelo" style="background:${a.color}"></div><div class="cabeza"></div><div class="ojo i"></div><div class="ojo d"></div><div class="boca"></div><div class="brazo i" style="background:${a.color}"></div><div class="brazo d" style="background:${a.color}"></div><div class="cuerpo" style="background:${a.color}"></div><div class="pie i"></div><div class="pie d"></div></div>`;
+}
+// Parte un .md en tarjetas: cada "## Título" con sus "- reglas".
+function tarjetas(md, pre) {
+  const out = []; let cur = null;
+  for (const l of String(md || '').split('\n')) {
+    if (l.startsWith('# ')) continue;
+    if (l.startsWith('## ')) { cur = { t: l.slice(3), r: [] }; out.push(cur); continue; }
+    const t = l.replace(/^- /, '').trim(); if (!t) continue;
+    if (!cur) { cur = { t: 'Qué hace', r: [] }; out.push(cur); }
+    cur.r.push(t);
+  }
+  return out.map((c, i) => { const k = pre + i; return `<div class="regla ${abiertas.has(k) ? 'ab' : ''}" data-k="${k}"><div class="t">${esc(c.t)}</div><ul>${c.r.map(r => `<li>${esc(r)}</li>`).join('')}</ul></div>`; }).join('');
+}
 function pintarPanel() {
   const a = docs['agentes/' + abierto]; if (!a) return;
+  const c = chats(a.id), esperando = c.some(m => m.rol === 'u' && !m.respondido);
+  const firma = JSON.stringify([a, c, [...abiertas]]);
+  if (firma === firmaPanel) return; // nada cambió: no redibujar (así no se cierra lo que abriste)
+  firmaPanel = firma;
   document.getElementById('pPunto').style.background = a.color;
   document.getElementById('pNom').textContent = a.nombre;
-  const c = chats(a.id), esperando = c.some(m => m.rol === 'u' && !m.respondido);
   const el = document.getElementById('pCuerpo');
-  el.innerHTML = `
-    <details><summary>Sus instrucciones</summary><pre>${esc(a.ficha)}</pre></details>
-    <details><summary>Lo que aprendió</summary><pre>${esc(a.lecciones)}</pre></details>
-    ${c.map(m => `<div class="msg ${m.rol}">${esc(m.texto)}</div>`).join('')}
-    ${esperando ? '<div class="pensando">Pensando… tarda uno o dos minutos.</div>' : ''}`;
-  el.scrollTop = el.scrollHeight;
+  el.innerHTML = `${persona(a, esperando)}
+    <div class="seccion">Instrucciones</div>${tarjetas(a.ficha, 'f')}
+    ${(a.lecciones || '').split('\n').some(l => l.startsWith('- ')) ? `<div class="seccion">Lo que aprendió</div>${tarjetas(a.lecciones, 'l')}` : ''}
+    <div class="chat">${c.map(m => `<div class="msg ${m.rol}">${esc(m.texto)}</div>`).join('')}
+    ${esperando ? '<div class="pensando">Pensando… tarda uno o dos minutos.</div>' : ''}</div>`;
 }
+document.getElementById('pCuerpo').onclick = e => {
+  const r = e.target.closest('.regla'); if (!r) return;
+  const k = r.dataset.k; abiertas.has(k) ? abiertas.delete(k) : abiertas.add(k); r.classList.toggle('ab');
+  firmaPanel = JSON.stringify([docs['agentes/' + abierto], chats(abierto), [...abiertas]]);
+};
 
-function abrir(id) { abierto = id; pintarPanel(); document.getElementById('panel').classList.add('abierto'); document.getElementById('t').focus(); }
+function abrir(id) { abierto = id; abiertas.clear(); firmaPanel = ''; pintarPanel(); document.getElementById('panel').classList.add('abierto'); document.getElementById('t').focus(); }
 function cerrar() { abierto = null; document.getElementById('panel').classList.remove('abierto'); }
 
 document.getElementById('f').onsubmit = async e => {
@@ -106,7 +156,7 @@ document.getElementById('f').onsubmit = async e => {
   const t = document.getElementById('t'), texto = t.value.trim(); if (!texto || !abierto) return;
   t.value = '';
   const ts = Date.now(), path = `chat/${abierto}.u${ts}`, data = { rol: 'u', agente: abierto, texto, t: ts };
-  docs[path] = data; pintarPanel();
+  docs[path] = data; firmaPanel = ''; pintarPanel();
   await fetch('/api/doc/' + path, { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify(data) });
 };
 document.getElementById('t').onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); document.getElementById('f').requestSubmit(); } };
