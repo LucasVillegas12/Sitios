@@ -1,81 +1,91 @@
 {
-  "fecha": "2026-12-07",
+  "fecha": "2026-12-08",
   "autor": "fito",
   "aprobado": true,
   "aprobadoPor": "fito",
-  "t": 1796616000000,
-  "contexto": "Sin métricas todavía (metricas/ vacío, no hay resumen del Analista) ni cuentas publicadas. Base: dosier del Espía 2026-12-07 (aguinaldo de diciembre es el tema caliente) y lecciones del equipo.",
+  "t": 1796763000000,
+  "contexto": "Sin métricas ni resumen del Analista (nada publicado todavía) y sin acceso al chat desde la corrida de la nube. Base: pedido de Lucas del 08/12 (hamburguesa en 3 estilos), dosier-hamburguesa-2026-12-08.md, revisiones y lecciones del equipo. La clave de voz está disponible. Estado de partida: guion de la hamburguesa entregado (8 escenas, 41 s); el Editor tiene HamBrasa, HamNoche y HamPapel escritas y revisadas en 3 rondas, falta el render final; fit-10000-pasos v2 aprobado y en borrador esperando el OK de Lucas; guita-error-diciembre aprobado, en borrador.",
   "reels": [
     {
-      "id": "guita-error-diciembre",
-      "cuenta": "Guita fácil (@guitafacil.oficial)",
-      "tema": "El error de diciembre que pagás en marzo (cuotas de fin de año contra el aguinaldo)",
-      "paleta": "billete",
-      "porque": "Paleta principal de la cuenta; gancho de indignación/sorpresa."
-    },
-    {
-      "id": "guita-tarjeta-o-invertir",
-      "cuenta": "Guita fácil (@guitafacil.oficial)",
-      "tema": "Pagar la tarjeta o invertir el aguinaldo: la cuenta que nadie hace (interés de la tarjeta vs plazo fijo)",
-      "paleta": "electrico",
-      "porque": "Alternar la paleta de la cuenta para que no canse (regla 6 de colores-y-atencion.md)."
-    },
-    {
-      "id": "fit-10000-pasos",
+      "id": "fit-hamburguesa-brasa",
       "cuenta": "FitCuenta",
-      "tema": "10.000 pasos: ¿mito o verdad? (de dónde salió el número y cuánto alcanza), con cierre a la calculadora de calorías por pasos",
+      "tema": "Una hamburguesa = casi 3 horas de caminata (762 kcal ÷ 266 kcal/h = 2,87 h ≈ 14 km)",
+      "estilo": "brasa (3D con personaje)",
       "paleta": "pulso",
-      "porque": "Paleta por defecto de FitCuenta; la herramienta de pasos se publicó hoy."
+      "porque": "Paleta por defecto de FitCuenta; es el estilo base de la cuenta."
+    },
+    {
+      "id": "fit-hamburguesa-noche",
+      "cuenta": "FitCuenta",
+      "tema": "Mismo guion: fondo negro, paneles de app, números gigantes, subtítulos de 1-2 palabras",
+      "estilo": "noche",
+      "paleta": "pulso",
+      "porque": "Lucas pidió comparar 3 estilos con el mismo guion; la paleta no cambia para que la comparación sea solo de montaje."
+    },
+    {
+      "id": "fit-hamburguesa-papel",
+      "cuenta": "FitCuenta",
+      "tema": "Mismo guion: estilo papel/editorial (lib.tsx)",
+      "estilo": "papel",
+      "paleta": "la propia del estilo papel",
+      "porque": "Tercera variante de la comparación pedida por Lucas."
     }
   ],
   "reglas": [
     "Nombre de la cuenta de finanzas: Guita fácil, nunca Plata clara.",
-    "Gancho en los primeros 3 s con una pregunta que se responde recién al final; indignación o sorpresa, primera persona.",
-    "Personajes solo en el medio del video, nunca al inicio.",
-    "Sin marca de agua ni etiqueta abajo.",
-    "Voz de Fernando; no elegir otro voice_id sin que Lucas escuche muestras.",
-    "Cada dato con fuente verificable; si no hay número, no se inventa.",
-    "No publicar: solo borradores. Publicar lo decide Lucas."
+    "Español neutro en todo lo que se ve y se dice (CTA: 'Calcula', no 'Calculá').",
+    "Gancho implícito, sin pregunta explícita ni bucle explícito; desarrollo real; el título sigue a la cuenta: casi 3 horas, no 1 hora.",
+    "Medibles del Revisor: revelación >= 80 % (tolerancia 2,5 s), CTA <= 3,5 s con 2 pedidos, silencio final <= 0,5 s, <= 6 palabras en pantalla a la vez, sin marca de agua ni etiqueta abajo. El Guionista y el Editor los miden con la voz real antes del render final; el Revisor los vuelve a medir sobre el mp4.",
+    "Personajes solo en el medio del video, nunca al inicio. Nada de naranja y crema.",
+    "Voz de Fernando; no cambiar voice_id sin que Lucas escuche muestras. Clave solo por variable de entorno: nunca en archivos ni logs.",
+    "Cada dato con fuente leída (USDA 173320 y 172796, Compendium 17190, FDA 2.000 kcal); aclarar que 70 kg es un supuesto y que es un promedio, no una orden de no comer.",
+    "Render con --gl=swangle; hoja de cuadros con el ffmpeg de Linux; en la nube editar con Edit/Write y scripts .mjs (python3, sed -i y mkdir fuera del repo piden aprobación).",
+    "Revisor exigente. Si devuelve algo, hay una vuelta de corrección antes de Social.",
+    "guita-tarjeta-o-invertir sigue en pausa: falta la tasa de tarjeta de diciembre con fuente oficial y la nube no puede leer el PDF. No se relanza al Espía ni la cadena hasta que Lucas pegue la cifra o elija una opción.",
+    "No publicar nada: solo borradores. Publicar lo decide Lucas."
   ],
   "pasos": [
     {
       "agente": "espia",
-      "tarea": "Completar el dosier de hoy: verificar fuentes para los 3 temas (cuotas sin interés y su costo real, TNA de tarjeta vs plazo fijo actual, origen del número 10.000 pasos y estudios de 7.000-8.000). Probar la biblioteca de anuncios de Meta para ver anuncios que escalan en finanzas personales y fitness; si no anda, anotarlo.",
-      "hecho": true
-    },
-    {
-      "agente": "guionista",
-      "tarea": "3 guiones en videos/guiones/ (uno por reel del plan, con el id indicado): primera persona, gancho de indignación o sorpresa, pregunta en los primeros 3 s respondida al final, fuentes en guion.json.",
+      "tarea": "Sin relanzar el dosier de la hamburguesa (ya está verificado). Solo dos cosas, sin esperar aprobaciones: (1) anotar en un párrafo del dosier el horario de publicación del nicho fitness (Reels, Argentina) con fuente, para Social; (2) si puede bajar algún dato fresco de la semana sobre formatos de 'comida = tiempo de ejercicio' que retengan, resumirlo. Nada de tasas de tarjeta.",
       "hecho": true
     },
     {
       "agente": "video",
-      "tarea": "Renderizar los 3 reels sobre brasa.tsx con la paleta indicada en cada uno (billete, electrico, pulso), voz de Fernando, render --gl=angle, mínimo 3 rondas de autoevaluación con hoja de cuadros. Dejar agentes/salida/video-<id>.json con la ruta del mp4.",
-      "hecho": true
+      "tarea": "Terminar el render final de HamBrasa, HamNoche y HamPapel a 1080x1920 con --gl=swangle, partiendo de la ronda 3 ya corregida. Cada estilo con su propia composición y montaje, cortes cada 1-2 s, SFX y música. Correr medir.mjs con la voz real y confirmar los medibles. Dejar agentes/salida/video-<id>.json (titulo, cuenta FitCuenta, estado borrador, duracion, archivo mp4 relativo) por cada uno de los 3 ids.",
+      "hecho": false
     },
     {
       "agente": "revisor",
-      "tarea": "Hoja de cuadros de cada reel y checklist (reglas de este plan incluidas). Aprobar o devolver con motivos en agentes/revision/<id>.md.",
+      "tarea": "Revisión exigente de los 3 mp4: medir por cuenta propia revelación, CTA y silencio final, palabras en pantalla, personas al inicio, marca/etiqueta, español neutro y fuentes. Aprobar o devolver cada uno con motivos en agentes/revision/<id>.md. Además comparar los 3 estilos y decir cuál retiene mejor y por qué, para que Lucas elija.",
+      "hecho": false
+    },
+    {
+      "agente": "guionista",
+      "tarea": "Corrección: solo si el Revisor devolvió algo, ajustar el guion (medido con la voz real) y avisar al Editor. Si no hay devoluciones, dejar el estado en esperando sin tocar nada.",
       "hecho": true,
-      "resultado": "Aprobados: guita-error-diciembre y guita-tarjeta-o-invertir (este con condición: actualizar tasas antes de publicar). Devuelto: fit-10000-pasos (respuesta al 68 %, subtítulo de 47 % partido)."
+      "nota": "Sin devoluciones del Revisor para las 3 hamburguesas (no hay agentes/revision/fit-hamburguesa-*.md): guion sin cambios. Si el Revisor devuelve algo después, se reabre."
+    },
+    {
+      "agente": "video",
+      "tarea": "Corrección: re-render solo de lo devuelto, con los puntos del Revisor, y nueva ronda con hoja de cuadros. Si no hay devoluciones, no hacer nada.",
+      "hecho": false
     },
     {
       "agente": "social",
-      "tarea": "Para cada reel aprobado: descripción, hashtags y texto de portada en videos/publicar/<id>.md y agentes/salida/video-<id>.json. No publicar.",
-      "hecho": true,
-      "resultado": "Descripción, hashtags y portada de guita-error-diciembre y guita-tarjeta-o-invertir en videos/publicar/. El de tarjeta queda marcado \"no publicar\" hasta actualizar las tasas. fit-10000-pasos no, porque fue devuelto. Horario: el dosier no lo trae; propuse 20-22 h para probar."
+      "tarea": "Para cada hamburguesa aprobada: descripción sin cifras que cambien, hashtags y texto de portada (repite la pregunta implícita, nunca la respuesta) en videos/publicar/<id>.md y en el video-<id>.json. Usar el horario del Espía como propuesta para probar. No publicar.",
+      "hecho": false
     },
     {
       "agente": "fito",
-      "tarea": "Resumen de la mañana en el chat, marcar el plan como hecho y escribir lecciones de coordinación.",
-      "hecho": true,
-      "resultado": "Resumen en el chat (chat-1796653538042.json) con opciones para Lucas. Pendiente para la próxima noche: actualizar tasas de guita-tarjeta-o-invertir y rehacer fit-10000-pasos (puntos 1-3 del Revisor)."
+      "tarea": "Resumen de la mañana en el chat (qué quedó aprobado, cuál de los 3 estilos recomienda el Revisor, qué espera el OK de Lucas), marcar el plan como hecho y escribir lecciones de coordinación.",
+      "hecho": false
     }
   ],
-  "terminado": true,
+  "terminado": false,
   "pendientes": [
-    "guita-tarjeta-o-invertir: tasas actuales del mismo mes (BCRA plazo fijo + 2-3 emisores de tarjeta); re-render si deja de dar unos $40.000.",
-    "fit-10000-pasos: revelación al 80-85 %, CTA de 2 pedidos ≤ 3,5 s, '47 %' en un solo bloque de subtítulo, transición del chip sin rayita.",
-    "Editor de video: silencio final ≤ 0,5 s y ≤ 6 palabras en pantalla a la vez (observaciones de los reels aprobados)."
+    "guita-tarjeta-o-invertir: en pausa; necesita que Lucas pegue la tasa de tarjeta de diciembre (hoja Tarjetas del BCRA) o elija: usar solo plazo fijo, cambiar el tema, o dar el tope BCRA.",
+    "fit-10000-pasos v2 y guita-error-diciembre: aprobados en borrador, esperan el OK de Lucas para publicar (guita-error-diciembre conviene antes del 18/12).",
+    "Analista: sumarlo al plan apenas haya algo publicado."
   ]
 }

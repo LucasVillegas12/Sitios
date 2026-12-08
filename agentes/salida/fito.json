@@ -5,9 +5,9 @@
   "color": "#2f8be6",
   "orden": 0,
   "estado": "listo",
-  "haciendo": "Equipo armando los 3 reels de la hamburguesa",
-  "ultimo": "Respuesta a Lucas; orden espia, guionista, video, revisor",
+  "haciendo": "Plan de la noche aprobado: terminar y revisar la hamburguesa en 3 estilos",
+  "ultimo": "plan.json 2026-12-08 con 7 pasos; el reel de tarjeta sigue en pausa por la tasa sin verificar",
   "lecciones": 14,
-  "leccion": "Verificar que existan guion y voz que el pedido da por hechos antes de repartir",
-  "t": 1796730000000
+  "leccion": "Partir del estado real de salida/*.json: terminar lo hecho a medias, no repetir pasos",
+  "t": 1796763000000
 }

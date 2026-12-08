@@ -1,13 +1,1 @@
-{
- "id": "video",
- "nombre": "Editor de video",
- "rol": "Arma los reels con el motor (estilo de referencia, voz de Fernando)",
- "color": "#ff453a",
- "orden": 3,
- "estado": "trabajando",
- "haciendo": "Ronda 3 de autoevaluación de las 3 versiones de la hamburguesa (cortes vacíos, carteles cortados, texto)",
- "ultimo": "fit-10000-pasos v2 (borrador, 33,0 s): revelación 84,5 %, CTA 2 pedidos 3,42 s, 47 % en un bloque, chip sin rayita, silencio final 0,34 s, voz de Fernando, swangle",
- "lecciones": 19,
- "leccion": "Medir con medir.mjs tras regenerar la voz; sin fuentes CJK en la nube; las entradas de cada beat con delay negativo",
- "t": 1796699649955
-}
+{"id":"video","nombre":"Editor de video","rol":"Arma los reels con el motor (estilo de referencia, voz de Fernando)","color":"#ff453a","orden":3,"estado":"trabajando","haciendo":"Render final 1080x1920 de HamBrasa, HamNoche y HamPapel (swangle). Medibles con la voz real: revelación 83,7 %, CTA 2,93 s, silencio final 0,4 s","ultimo":"Voz ElevenLabs de Fernando generada (41,1 s); composiciones HamBrasa, HamNoche y HamPapel escritas y revisadas en 3 rondas","lecciones":14,"leccion":"Render con --gl=swangle; hoja de cuadros con ffmpeg de Linux (hojalinux.mjs)","t":1796764000000}

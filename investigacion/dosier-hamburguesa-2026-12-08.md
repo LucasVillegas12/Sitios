@@ -33,3 +33,8 @@ La idea decía «9 km / 1 hora». Con datos oficiales una hamburguesa doble con 
 
 ## Pendiente de verificar a mano (honestidad)
 - La API de USDA cortó por límite de consultas al buscar carne y queso por separado: por eso los tramos son pan / resto. No hay desglose carne-queso inventado.
+
+## Anexo para Social: horario y formato (08/12/2026)
+**Horario (Reels, Argentina).** No hay estudio de fitness en Argentina; ninguna fuente lo separa por nicho. Lo más específico: SchedPilot da para Buenos Aires dos franjas, **13:00–14:30** y **21:30–23:30** (no aclara si es solo Reels) — https://schedpilot.com/mejor-hora-para-publicar-en-instagram/ . Tiendanube dice que los Reels rinden mejor entre **12 y 15 h** — https://www.tiendanube.com/blog/consejo-rapido-mejor-horario-instagram/ . Las fuentes (Buffer, Metricool, etc.) no coinciden entre sí y recomiendan mirar la cuenta propia. **Propuesta para probar:** un reel a las 13:00 y otro a las 21:30, medir a 24 h; es una hipótesis, no un dato del nicho.
+
+**Formato «comida = tiempo de ejercicio».** No encontré reels concretos de esta semana ni vistas (sin número). Solo hay notas del formato: Marie Claire España convierte snacks en minutos de caminata (p. ej. ~38 min por palomitas) y El Tiempo planteó «¿se comería una pizza si supiera que tiene que caminar 4 horas?» (https://www.eltiempo.com/cultura/gente/se-comeria-una-pizza-si-supiera-que-tiene-que-caminar-4-horas-para-quemarla-442590 ; fecha no verificada). Aprendizaje: el formato funciona por el contraste entre comida cotidiana y tiempo largo; nuestra cuenta (casi 3 h, 14 km) es más fuerte que los ejemplos vistos. Cifras de calculadoras (alfajor ≈ 1 h) son estimaciones sin fuente primaria: NO USAR.
