@@ -13,3 +13,10 @@ Escribe el guion de cada video: gancho, desarrollo y giro final.
 
 - Nunca terminar con "calculalo en FitCuenta" ni con una invitación al sitio en la voz.
 - El video termina con el giro o el dato final. El sitio va solo en la descripción o el link de la bio.
+
+## Lecciones del primer video (Lucas, 8/12)
+
+- Gancho: una frase corta y gigante, sin términos técnicos. El nombre del concepto (ej. "efecto Zeigarnik") va al final, no al principio.
+- Copy del panel claro y corto: "0 papeles. 0 olvidos." en vez de frases enredadas.
+- Final fuerte: una frase corta que obligue a volver a verlo o un "parte 2". Nunca terminar plano.
+- Marcar en cada parte 1 o 2 palabras clave ("clave") para resaltar en los subtítulos.

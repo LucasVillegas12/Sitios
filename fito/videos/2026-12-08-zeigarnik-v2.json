@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-08-zeigarnik-v2",
+  "nicho": "psicologia",
+  "titulo": "Por qué tu cerebro no suelta lo que no terminaste (v2)",
+  "voz": "Norah",
+  "voz_id": "kcQkGnn0HAT2JRDQ4Ljp",
+  "color": "#c6ff3d",
+  "musica": "dark minimal suspense background, soft pulsing synth and light ticking clock, no vocals",
+  "fuentes": ["Zeigarnik, B. (1927). Psychologische Forschung, 9", "Masicampo & Baumeister (2011). Journal of Personality and Social Psychology, 101(4)"],
+  "partes": [
+    { "voz": "Tu cerebro no te suelta lo que dejaste a medias.", "frase": "Tu cerebro no te suelta", "clave": ["cerebro", "medias"] },
+    { "voz": "En un café de Berlín, una psicóloga notó algo raro en los mozos.", "etiqueta": "BERLÍN · 1927", "iconos": ["☕", "🧑‍🍳", "👀"], "clave": ["Berlín", "raro"] },
+    { "voz": "No anotaban nada, y aun así no se olvidaban de ningún pedido sin cobrar.", "etiqueta": "PEDIDOS", "grande": "0 papeles", "iconos": ["📝", "❌", "🧠"], "clave": ["nada", "ningún"] },
+    { "voz": "Pero apenas lo cobraban, lo borraban de la cabeza.", "etiqueta": "COBRADO", "grande": "0 recuerdos", "iconos": ["💵", "💨"], "clave": ["borraban"] },
+    { "voz": "En el laboratorio pasó lo mismo: recordamos casi el doble lo que quedó sin terminar.", "etiqueta": "LABORATORIO", "grande": "×2", "iconos": ["🧪", "📊", "⏸️"], "clave": ["doble", "terminar"] },
+    { "voz": "Por eso una serie que corta en suspenso te deja pensando toda la noche.", "etiqueta": "POR ESO…", "iconos": ["📺", "🌙", "😵‍💫"], "clave": ["suspenso", "noche"] },
+    { "voz": "El truco para soltarlo: anotá cuándo lo vas a terminar. Un estudio de 2011 mostró que con eso alcanza.", "etiqueta": "EL TRUCO", "grande": "✓", "iconos": ["🗓️", "✍️", "😌"], "clave": ["anotá", "cuándo", "alcanza"] },
+    { "voz": "Se llama efecto Zeigarnik. Y ahora que lo sabés, no vas a poder dejar de verlo.", "frase": "Ya no vas a dejar de verlo", "clave": ["Zeigarnik", "verlo"] }
+  ]
+}

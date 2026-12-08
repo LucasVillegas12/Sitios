@@ -34,10 +34,22 @@ let pos = 0;
 const escenas = g.partes.map((p, k) => {
   const a = pos, b = pos + p.voz.length - 1; pos += p.voz.length + 1;
   const sig = k < g.partes.length - 1 ? ini[Math.min(pos, ini.length - 1)] : fin[fin.length - 1] + 0.8;
-  return { desde: ini[a], hasta: sig, etiqueta: p.etiqueta, grande: p.grande, texto: p.texto };
+  return { desde: ini[a], hasta: sig, etiqueta: p.etiqueta, grande: p.grande, iconos: p.iconos, frase: p.frase };
 });
 const dur = fin[fin.length - 1];
-fs.writeFileSync(`${DIR}/props.json`, JSON.stringify({ palabras, escenas, dur, color: g.color }));
+
+// Música y whoosh (ElevenLabs). Si fallan, el video sale igual.
+async function sonido(url, body, archivo) {
+  try {
+    const r = await fetch(url, { method: 'POST', headers: { 'xi-api-key': KEY, 'content-type': 'application/json' }, body: JSON.stringify(body) });
+    if (!r.ok) { console.log('sonido', archivo, r.status, (await r.text()).slice(0, 200)); return false; }
+    fs.writeFileSync(`${DIR}/public/${archivo}`, Buffer.from(await r.arrayBuffer())); return true;
+  } catch (e) { console.log('sonido', archivo, e.message); return false; }
+}
+const musica = await sonido('https://api.elevenlabs.io/v1/music', { prompt: g.musica || 'dark minimal suspense background, soft pulsing synth, no vocals, steady tension', music_length_ms: Math.ceil(dur + 2) * 1000 }, 'musica.mp3');
+const whoosh = await sonido('https://api.elevenlabs.io/v1/sound-generation', { text: 'quick soft cinematic whoosh transition', duration_seconds: 0.8 }, 'whoosh.mp3');
+const clave = g.partes.flatMap(p => p.clave || []);
+fs.writeFileSync(`${DIR}/props.json`, JSON.stringify({ palabras, escenas, dur, color: g.color, clave, musica, whoosh }));
 
 await estado('Armando el video');
 const out = `out/${g.id}.mp4`;
@@ -46,6 +58,6 @@ execSync(`npx remotion render src/index.jsx Reel ${out} --props=props.json --con
 if (URL_) {
   await estado('Subiendo');
   const up = await fetch(`${URL_}/_blob/videos-${g.id}.mp4`, { method: 'PUT', headers: { authorization: 'Bearer ' + FK, 'content-type': 'video/mp4' }, body: fs.readFileSync(`${DIR}/${out}`) });
-  await estado(up.ok ? 'Listo para revisar' : 'Falló: subida', { url: '/_blob/videos-' + g.id + '.mp4', dur: Math.round(dur), fuentes: g.fuentes, t: Date.now() });
+  await estado(up.ok ? 'Listo para revisar' : 'Falló: subida', { musica, whoosh, url: '/_blob/videos-' + g.id + '.mp4', dur: Math.round(dur), fuentes: g.fuentes, t: Date.now() });
 }
 console.log('Listo', out, Math.round(dur) + 's');

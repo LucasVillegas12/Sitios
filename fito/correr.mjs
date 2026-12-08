@@ -77,7 +77,7 @@ async function videos() {
     try {
       await api('PATCH', '/api/doc/' + path, { estado: 'en producción' });
       await estadoAg('guionista', `Escribiendo "${i.titulo}"`);
-      const ej = leer('fito/videos/2026-12-08-zeigarnik.json');
+      const ej = leer('fito/videos/2026-12-08-zeigarnik-v2.json');
       const g = json(claude(`Sos el Guionista. Leé fito/agentes/guionista/ (ficha y lecciones), fito/agentes/verificador/ficha.md y fito/nichos/${i.nicho}.md.
 Escribí el guion de este video: título "${i.titulo}", gancho "${i.gancho}", ángulo: ${i.angulo}.
 Verificá cada dato con una fuente seria (podés buscar en la web). Si un dato no tiene fuente, no lo uses.
