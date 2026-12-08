@@ -34,7 +34,8 @@ let pos = 0;
 const escenas = g.partes.map((p, k) => {
   const a = pos, b = pos + p.voz.length - 1; pos += p.voz.length + 1;
   const sig = k < g.partes.length - 1 ? ini[Math.min(pos, ini.length - 1)] : fin[fin.length - 1] + 0.8;
-  return { desde: ini[a], hasta: sig, etiqueta: p.etiqueta, grande: p.grande, iconos: p.iconos, frase: p.frase };
+  const { voz, clave, ...vis } = p;
+  return { desde: ini[a], hasta: sig, ...vis };
 });
 const dur = fin[fin.length - 1];
 
