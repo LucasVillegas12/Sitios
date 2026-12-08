@@ -20,3 +20,8 @@ Escribe el guion de cada video: gancho, desarrollo y giro final.
 - Copy del panel claro y corto: "0 papeles. 0 olvidos." en vez de frases enredadas.
 - Final fuerte: una frase corta que obligue a volver a verlo o un "parte 2". Nunca terminar plano.
 - Marcar en cada parte 1 o 2 palabras clave ("clave") para resaltar en los subtítulos.
+
+## Lecciones del video v2 (Lucas, 8/12)
+
+- Duración objetivo: unos 30 segundos. Sacar partes que repiten la misma idea.
+- El final empalma con el principio (loop): la última frase lleva naturalmente a la primera, para que se vea dos veces.

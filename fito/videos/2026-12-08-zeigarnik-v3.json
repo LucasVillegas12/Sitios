@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-08-zeigarnik-v3",
+  "nicho": "psicologia",
+  "titulo": "Por qué tu cerebro no suelta lo que no terminaste (v3)",
+  "voz": "Norah",
+  "voz_id": "kcQkGnn0HAT2JRDQ4Ljp",
+  "color": "#c6ff3d",
+  "musica": "dark minimal suspense background, soft pulsing synth and light ticking clock, no vocals, seamless loop",
+  "fuentes": ["Zeigarnik, B. (1927). Psychologische Forschung, 9", "Masicampo & Baumeister (2011). Journal of Personality and Social Psychology, 101(4)"],
+  "partes": [
+    { "voz": "Tu cerebro no te suelta lo que dejaste a medias.", "frase": "Tu cerebro no te suelta", "tipo": "barra", "valor": 99, "titulo": "Tarea pendiente", "clave": ["cerebro"] },
+    { "voz": "En un café de Berlín, los mozos no anotaban nada y no se olvidaban de ningún pedido sin cobrar.", "tipo": "lista", "titulo": "Mesa 4 · sin cobrar", "items": ["2 cafés", "1 medialuna", "1 agua"], "clave": ["nada", "ningún"] },
+    { "voz": "Pero apenas cobraban, lo borraban de la cabeza.", "tipo": "lista", "titulo": "Mesa 4 · cobrado", "items": ["2 cafés", "1 medialuna", "1 agua"], "tachar": true, "clave": ["borraban"] },
+    { "voz": "En el laboratorio, la gente recordó casi el doble lo que quedó sin terminar.", "tipo": "comparar", "items": ["Terminado", "A medias"], "valores": [50, 90], "clave": ["doble"] },
+    { "voz": "Por eso una serie que corta en suspenso no te deja dormir.", "tipo": "app", "titulo": "Episodio 7", "valor": 5, "clave": ["suspenso", "dormir"] },
+    { "voz": "El truco: anotá cuándo lo vas a terminar, y tu mente lo suelta.", "tipo": "check", "titulo": "Terminar informe · jueves 18 h", "clave": ["anotá", "suelta"] },
+    { "voz": "Se llama efecto Zeigarnik, y por eso este video no terminó: tu cerebro no te suelta…", "frase": "Por eso este video no terminó", "tipo": "barra", "valor": 99, "titulo": "Efecto Zeigarnik", "clave": ["Zeigarnik"] }
+  ]
+}
