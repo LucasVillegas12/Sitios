@@ -1,13 +1,1 @@
-{
- "id": "video",
- "nombre": "Editor de video",
- "rol": "Arma los reels con el motor (estilo de referencia, voz de Fernando)",
- "color": "#ff453a",
- "orden": 3,
- "estado": "listo",
- "haciendo": "Esperando al Revisor para fit-10000-pasos v2",
- "ultimo": "fit-10000-pasos v2 (borrador, 33,0 s): revelación 84,5 %, CTA 2 pedidos 3,42 s, 47 % en un bloque, chip sin rayita, silencio final 0,34 s, voz de Fernando, swangle",
- "lecciones": 19,
- "leccion": "Medir con medir.mjs tras regenerar la voz; sin fuentes CJK en la nube; las entradas de cada beat con delay negativo",
- "t": 1796691247309
-}
+{"id":"video","nombre":"Editor de video","rol":"Arma los reels con el motor (estilo de referencia, voz de Fernando)","color":"#ff453a","orden":3,"estado":"trabajando","haciendo":"Ronda 3 hecha y corregida (sin personas al inicio, sin pie de fuentes, '4 de 10'); render final de los 3 estilos a 1080x1920","ultimo":"Voz ElevenLabs de Fernando generada (41,1 s); composiciones HamBrasa, HamNoche y HamPapel escritas y revisadas en 3 rondas","lecciones":14,"leccion":"Render con --gl=swangle; hoja de cuadros con ffmpeg de Linux (hojalinux.mjs)","t":1796761500000}

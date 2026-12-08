@@ -1,0 +1,514 @@
+{
+ "gancho": {
+  "dur": 3.892245,
+  "texto": "Una hamburguesa doble con queso: setecientas sesenta y dos calorías.",
+  "palabras": [
+   {
+    "p": "Una",
+    "t": 0
+   },
+   {
+    "p": "hamburguesa",
+    "t": 0.221
+   },
+   {
+    "p": "doble",
+    "t": 0.801
+   },
+   {
+    "p": "con",
+    "t": 1.161
+   },
+   {
+    "p": "queso:",
+    "t": 1.37
+   },
+   {
+    "p": "setecientas",
+    "t": 1.765
+   },
+   {
+    "p": "sesenta",
+    "t": 2.461
+   },
+   {
+    "p": "y",
+    "t": 2.856
+   },
+   {
+    "p": "dos",
+    "t": 2.937
+   },
+   {
+    "p": "calorías.",
+    "t": 3.135
+   }
+  ]
+ },
+ "pan": {
+  "dur": 4.858776,
+  "texto": "Empecemos por abajo. El pan solo: ciento veintitrés calorías. Media hora de camino.",
+  "palabras": [
+   {
+    "p": "Empecemos",
+    "t": 0
+   },
+   {
+    "p": "por",
+    "t": 0.557
+   },
+   {
+    "p": "abajo.",
+    "t": 0.72
+   },
+   {
+    "p": "El",
+    "t": 1.231
+   },
+   {
+    "p": "pan",
+    "t": 1.428
+   },
+   {
+    "p": "solo:",
+    "t": 1.625
+   },
+   {
+    "p": "ciento",
+    "t": 2.078
+   },
+   {
+    "p": "veintitrés",
+    "t": 2.473
+   },
+   {
+    "p": "calorías.",
+    "t": 2.995
+   },
+   {
+    "p": "Media",
+    "t": 3.622
+   },
+   {
+    "p": "hora",
+    "t": 3.924
+   },
+   {
+    "p": "de",
+    "t": 4.133
+   },
+   {
+    "p": "camino.",
+    "t": 4.238
+   }
+  ]
+ },
+ "relleno": {
+  "dur": 6.347755,
+  "texto": "Sigue la carne doble, el queso y la salsa: seiscientas treinta y nueve más. Esa es la parte larga.",
+  "palabras": [
+   {
+    "p": "Sigue",
+    "t": 0
+   },
+   {
+    "p": "la",
+    "t": 0.418
+   },
+   {
+    "p": "carne",
+    "t": 0.546
+   },
+   {
+    "p": "doble,",
+    "t": 0.824
+   },
+   {
+    "p": "el",
+    "t": 1.289
+   },
+   {
+    "p": "queso",
+    "t": 1.474
+   },
+   {
+    "p": "y",
+    "t": 1.765
+   },
+   {
+    "p": "la",
+    "t": 1.846
+   },
+   {
+    "p": "salsa:",
+    "t": 1.962
+   },
+   {
+    "p": "seiscientas",
+    "t": 2.763
+   },
+   {
+    "p": "treinta",
+    "t": 3.39
+   },
+   {
+    "p": "y",
+    "t": 3.715
+   },
+   {
+    "p": "nueve",
+    "t": 3.773
+   },
+   {
+    "p": "más.",
+    "t": 4.075
+   },
+   {
+    "p": "Esa",
+    "t": 4.528
+   },
+   {
+    "p": "es",
+    "t": 4.923
+   },
+   {
+    "p": "la",
+    "t": 5.085
+   },
+   {
+    "p": "parte",
+    "t": 5.224
+   },
+   {
+    "p": "larga.",
+    "t": 5.526
+   }
+  ]
+ },
+ "vida": {
+  "dur": 4.310204,
+  "texto": "Son casi cuatro de cada diez calorías de un día de dos mil. En un solo plato.",
+  "palabras": [
+   {
+    "p": "Son",
+    "t": 0
+   },
+   {
+    "p": "casi",
+    "t": 0.232
+   },
+   {
+    "p": "cuatro",
+    "t": 0.522
+   },
+   {
+    "p": "de",
+    "t": 0.859
+   },
+   {
+    "p": "cada",
+    "t": 0.964
+   },
+   {
+    "p": "diez",
+    "t": 1.184
+   },
+   {
+    "p": "calorías",
+    "t": 1.416
+   },
+   {
+    "p": "de",
+    "t": 1.858
+   },
+   {
+    "p": "un",
+    "t": 1.962
+   },
+   {
+    "p": "día",
+    "t": 2.09
+   },
+   {
+    "p": "de",
+    "t": 2.357
+   },
+   {
+    "p": "dos",
+    "t": 2.485
+   },
+   {
+    "p": "mil.",
+    "t": 2.705
+   },
+   {
+    "p": "En",
+    "t": 3.1
+   },
+   {
+    "p": "un",
+    "t": 3.309
+   },
+   {
+    "p": "solo",
+    "t": 3.425
+   },
+   {
+    "p": "plato.",
+    "t": 3.669
+   }
+  ]
+ },
+ "cuenta": {
+  "dur": 6.765714,
+  "texto": "Ahora la cuenta. Una persona de setenta kilos, caminando a cinco por hora, gasta doscientas sesenta y seis calorías cada hora.",
+  "palabras": [
+   {
+    "p": "Ahora",
+    "t": 0
+   },
+   {
+    "p": "la",
+    "t": 0.36
+   },
+   {
+    "p": "cuenta.",
+    "t": 0.464
+   },
+   {
+    "p": "Una",
+    "t": 0.987
+   },
+   {
+    "p": "persona",
+    "t": 1.207
+   },
+   {
+    "p": "de",
+    "t": 1.567
+   },
+   {
+    "p": "setenta",
+    "t": 1.695
+   },
+   {
+    "p": "kilos,",
+    "t": 2.113
+   },
+   {
+    "p": "caminando",
+    "t": 2.508
+   },
+   {
+    "p": "a",
+    "t": 2.972
+   },
+   {
+    "p": "cinco",
+    "t": 3.03
+   },
+   {
+    "p": "por",
+    "t": 3.379
+   },
+   {
+    "p": "hora,",
+    "t": 3.553
+   },
+   {
+    "p": "gasta",
+    "t": 3.866
+   },
+   {
+    "p": "doscientas",
+    "t": 4.261
+   },
+   {
+    "p": "sesenta",
+    "t": 4.818
+   },
+   {
+    "p": "y",
+    "t": 5.213
+   },
+   {
+    "p": "seis",
+    "t": 5.294
+   },
+   {
+    "p": "calorías",
+    "t": 5.526
+   },
+   {
+    "p": "cada",
+    "t": 6.002
+   },
+   {
+    "p": "hora.",
+    "t": 6.258
+   }
+  ]
+ },
+ "aclara": {
+  "dur": 3.422041,
+  "texto": "Es un promedio, no una orden: comer una hamburguesa está bien.",
+  "palabras": [
+   {
+    "p": "Es",
+    "t": 0
+   },
+   {
+    "p": "un",
+    "t": 0.232
+   },
+   {
+    "p": "promedio,",
+    "t": 0.325
+   },
+   {
+    "p": "no",
+    "t": 0.801
+   },
+   {
+    "p": "una",
+    "t": 0.964
+   },
+   {
+    "p": "orden:",
+    "t": 1.161
+   },
+   {
+    "p": "comer",
+    "t": 1.672
+   },
+   {
+    "p": "una",
+    "t": 1.962
+   },
+   {
+    "p": "hamburguesa",
+    "t": 2.113
+   },
+   {
+    "p": "está",
+    "t": 2.659
+   },
+   {
+    "p": "bien.",
+    "t": 2.926
+   }
+  ]
+ },
+ "revela": {
+  "dur": 6.452245,
+  "texto": "Setecientas sesenta y dos entre doscientas sesenta y seis: casi tres horas de camino. Catorce kilómetros.",
+  "palabras": [
+   {
+    "p": "Setecientas",
+    "t": 0
+   },
+   {
+    "p": "sesenta",
+    "t": 0.766
+   },
+   {
+    "p": "y",
+    "t": 1.173
+   },
+   {
+    "p": "dos",
+    "t": 1.254
+   },
+   {
+    "p": "entre",
+    "t": 1.544
+   },
+   {
+    "p": "doscientas",
+    "t": 1.823
+   },
+   {
+    "p": "sesenta",
+    "t": 2.322
+   },
+   {
+    "p": "y",
+    "t": 2.694
+   },
+   {
+    "p": "seis:",
+    "t": 2.786
+   },
+   {
+    "p": "casi",
+    "t": 3.32
+   },
+   {
+    "p": "tres",
+    "t": 3.669
+   },
+   {
+    "p": "horas",
+    "t": 3.947
+   },
+   {
+    "p": "de",
+    "t": 4.214
+   },
+   {
+    "p": "camino.",
+    "t": 4.331
+   },
+   {
+    "p": "Catorce",
+    "t": 4.841
+   },
+   {
+    "p": "kilómetros.",
+    "t": 5.341
+   }
+  ]
+ },
+ "cta": {
+  "dur": 2.925714,
+  "texto": "Calcula la tuya en FitCuenta. Mándaselo a un amigo.",
+  "palabras": [
+   {
+    "p": "Calcula",
+    "t": 0
+   },
+   {
+    "p": "la",
+    "t": 0.464
+   },
+   {
+    "p": "tuya",
+    "t": 0.58
+   },
+   {
+    "p": "en",
+    "t": 0.824
+   },
+   {
+    "p": "FitCuenta.",
+    "t": 0.929
+   },
+   {
+    "p": "Mándaselo",
+    "t": 1.695
+   },
+   {
+    "p": "a",
+    "t": 2.136
+   },
+   {
+    "p": "un",
+    "t": 2.194
+   },
+   {
+    "p": "amigo.",
+    "t": 2.322
+   }
+  ]
+ }
+}

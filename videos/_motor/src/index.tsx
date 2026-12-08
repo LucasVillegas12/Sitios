@@ -14,6 +14,10 @@ import {Hoja} from './hoja';
 import {GuitaDiciembre, DUR_GDIC} from './guitadic';
 import {GuitaTarjeta, DUR_GTAR} from './guitatar';
 import {FitPasos, DUR_FPASOS} from './fitpasos';
+import {HamBrasa} from './hambrasa';
+import {HamNoche} from './hamnoche';
+import {HamPapel} from './hampapel';
+import {DUR_HAM} from './hamlib';
 type Esc = {de: number; a: number};
 const ORDEN = ['gancho', 'recibo', 'descuentos', 'total', 'aguinaldo', 'calcu', 'cta'] as const;
 const E: Record<string, Esc> = {};
@@ -205,4 +209,7 @@ registerRoot(() => <><Composition id="SueldoNeto" component={SueldoNeto} width={
       <Composition id="GuitaDiciembre" component={GuitaDiciembre} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_GDIC)} />
       <Composition id="GuitaTarjeta" component={GuitaTarjeta} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_GTAR)} />
       <Composition id="FitPasos" component={FitPasos} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_FPASOS)} />
+      <Composition id="HamBrasa" component={HamBrasa} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_HAM)} />
+      <Composition id="HamNoche" component={HamNoche} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_HAM)} />
+      <Composition id="HamPapel" component={HamPapel} width={1080} height={1920} fps={FPS} durationInFrames={s2f(DUR_HAM)} />
       <Composition id="Hoja" component={Hoja} width={2160} height={1920} fps={FPS} durationInFrames={1} defaultProps={{n: 32, desde: 1, cols: 8}} /></>);

@@ -1,13 +1,1 @@
-{
- "id": "guionista",
- "nombre": "Guionista",
- "rol": "Escribe guiones en primera persona con gancho fuerte",
- "color": "#ff9f0a",
- "orden": 2,
- "estado": "listo",
- "haciendo": "Guion v2 de fit-10000-pasos entregado; espero al Editor de video",
- "ultimo": "videos/guiones/2026-12-08-fit-10000-pasos.json: revelación 84,1 % (27,7 s de 32,9 s), CTA 2 pedidos en 3,37 s, 47 % dicho antes y fusionado en un bloque, cola final 0,4 s, chip de 2 palabras. Medido con la voz real de Fernando. Sin promesa explícita. Sacado el +160.000 (sin fuente verificada), ahora 57 estudios.",
- "lecciones": 14,
- "leccion": "Decir el 47 % antes y dejar solo la cifra oculta como respuesta: quedan ~5 s después de la revelación",
- "t": 1796688720882
-}
+{"id":"guionista","nombre":"Guionista","rol":"Escribe guiones en primera persona con gancho fuerte","color":"#ff9f0a","orden":2,"estado":"listo","haciendo":"Entregado: guion de la hamburguesa (8 escenas, 41 s)","ultimo":"videos/guiones/2026-12-08-fit-hamburguesa.json: gancho implícito (hamburguesa + 762 kcal), capas pan/resto a tramos, comparación 38 % del día, aclaración de promedio, revelación al 83,7 %, CTA 2,9 s con 2 pedidos","lecciones":12,"leccion":"Medir con la voz real: la primera versión con 'cuadras' dejaba la revelación en 79,9 %; recortar después de la respuesta, no antes","t":1796760300000}
