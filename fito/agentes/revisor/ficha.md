@@ -6,3 +6,8 @@ Revisa el video terminado contra una lista y lo aprueba o lo devuelve con el mot
 
 - Chequear: gancho en 3 segundos, subtítulos legibles, datos con fuente, duración, audio claro.
 - Si devuelve, decir exactamente qué arreglar.
+
+## Checklist agregado (Lucas, 8/12)
+
+- ¿Cambia algo en pantalla cada 2-3 s? ¿El gancho es gigante y sin tecnicismos? ¿Hay un solo texto para leer a la vez?
+- ¿Los subtítulos cortan por frase y resaltan solo palabras clave? ¿Hay música y efectos? ¿El final es fuerte?
