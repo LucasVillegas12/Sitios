@@ -60,6 +60,14 @@ Respondé SOLO un JSON: [{"titulo": "...", "gancho": "frase de los primeros 3 se
   await estadoAg('buscador', 'Esperando');
 }
 
+// Tip 2: resumen de los últimos videos para no repetir formato (regla de YouTube contra contenido "de plantilla").
+function recientes(n = 10) {
+  return fs.readdirSync('fito/videos').filter(f => f.endsWith('.json')).sort().slice(-n).map(f => {
+    const g = JSON.parse(leer('fito/videos/' + f));
+    return { titulo: g.titulo, nicho: g.nicho, color: g.color, musica: g.musica, gancho: g.partes?.[0]?.voz, escenas: (g.partes || []).map(p => p.tipo || p.escena).join('>') };
+  });
+}
+
 function vozPara(nicho) {
   const v = JSON.parse(leer('fito/voces.json'));
   if (v.fija[nicho]) return v.fija[nicho];
@@ -78,13 +86,19 @@ async function videos() {
       await api('PATCH', '/api/doc/' + path, { estado: 'en producción' });
       await estadoAg('guionista', `Escribiendo "${i.titulo}"`);
       const ej = leer('fito/videos/2026-12-08-zeigarnik-v3.json');
+      const prev = JSON.stringify(recientes(), null, 1);
+      const variar = `Últimos videos hechos (NO repetir): ${prev}
+Este video tiene que verse distinto: otro tipo de gancho, otra secuencia de escenas, otro color y otra música que los anteriores.`;
       const g = json(claude(`Sos el Guionista. Leé fito/agentes/guionista/ (ficha y lecciones), fito/agentes/verificador/ficha.md y fito/nichos/${i.nicho}.md.
 Escribí el guion de este video: título "${i.titulo}", gancho "${i.gancho}", ángulo: ${i.angulo}.
 Verificá cada dato con una fuente seria (podés buscar en la web). Si un dato no tiene fuente, no lo uses.
-Leé también fito/agentes/arte/ficha.md (tipos de escena). Respondé SOLO un JSON con el mismo formato que este ejemplo (cada parte: voz, tipo de escena y sus datos, clave; 6 a 8 partes; unos 30 segundos; la primera y la última con "frase"; final en loop):
+Leé también fito/agentes/arte/ficha.md (tipos de escena). Respondé SOLO un JSON con el mismo formato que este ejemplo (cada parte: voz, tipo de escena y sus datos, clave; 6 a 8 partes; unos 30 segundos; la primera y la última con "frase"; final en loop). El ejemplo es solo de formato, no copies su estructura.
+${variar}
 ${ej}`));
       await estadoAg('guionista', 'Esperando'); await estadoAg('revisor', `Revisando "${i.titulo}"`);
       const rev = json(claude(`Sos el Revisor. Leé fito/agentes/revisor/ y fito/agentes/guionista/ficha.md. Revisá este guion: gancho en los primeros 3 segundos, frases cortas, datos con fuente, sin cierre que invite al sitio, 30 a 45 segundos.
+Revisá también el parecido: si la secuencia de escenas, el tipo de gancho, el color o la música se parecen a alguno de estos, cambialos.
+${variar}
 Si hay que corregir, corregilo vos. Respondé SOLO el JSON final del guion, mismo formato:
 ${JSON.stringify(g)}`));
       await estadoAg('revisor', 'Esperando');
