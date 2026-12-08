@@ -113,7 +113,7 @@ export default {
         let desperto = null;
         // From the app: a new message from Lucas or "iniciar" wakes Fito up straight away
         if (yo && !bot) {
-          if (path.startsWith('ideas/') && data.estado === 'aprobada') { await setConf(env, 'despertado', '0'); desperto = await despertar(env, 'video'); }
+          // Aprobar solo deja la idea en cola: la producción corre a las 2 AM (cron) o cuando Lucas se lo pide al Director.
           if (path.startsWith('chat/') && data.rol === 'u' && !data.respondido) {
             const a = await leerDoc(env, 'agentes/' + data.agente);
             if (a) await putDoc(env, 'agentes/' + data.agente, { ...a, estado: 'Leyó tu mensaje' });
