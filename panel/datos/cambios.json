@@ -1,6 +1,12 @@
 [
  {
   "sitio": "fitcuenta",
+  "fecha": "2026-12-08",
+  "momento": "2026-12-08T05:08:54+00:00",
+  "mensaje": "FitCuenta: dosis de creatina por peso"
+ },
+ {
+  "sitio": "fitcuenta",
   "fecha": "2026-12-07",
   "momento": "2026-12-07T22:44:31+00:00",
   "mensaje": "FitCuenta: calculadora de superávit calórico"
@@ -136,11 +142,5 @@
   "fecha": "2026-12-06",
   "momento": "2026-12-06T21:49:06-03:00",
   "mensaje": "Calculadora de discos para la barra publicada"
- },
- {
-  "sitio": "fitcuenta",
-  "fecha": "2026-12-06",
-  "momento": "2026-12-06T21:30:15-03:00",
-  "mensaje": "Merge branch 'main' of https://github.com/LucasVillegas12/Sitios"
  }
 ]

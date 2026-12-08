@@ -25,6 +25,14 @@
  },
  {
   "sitio": "fitcuenta",
+  "fecha": "2026-12-08",
+  "corrida": "",
+  "hizo": "calculadora de ayuno intermitente (12/12 a 20/4) desde primera o última comida, con tabla, fuentes y contraindicaciones. Enlazada desde inicio, déficit y sueño.",
+  "controles": "npm ci, typecheck, tests y build OK.",
+  "sigue": "#26 cafeína por peso (ISSN, EFSA)."
+ },
+ {
+  "sitio": "fitcuenta",
   "fecha": "2026-12-07",
   "corrida": "corrida Vigía",
   "hizo": "enlacé calorías quemadas desde calorías, déficit y agua; la marqué publicada.",

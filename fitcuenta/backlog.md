@@ -29,7 +29,7 @@ Orden = prioridad (según Google Trends del 5 dic 2026 y encaje con el sitio).
 | 22 | Volumen de entrenamiento semanal (series por músculo) — 6/10 | fuerza | publicada |
 | 23 | Superávit calórico para ganar masa muscular — 7/10 | nutricion | publicada |
 | 24 | Dosis de creatina por peso (carga y mantenimiento, ISSN) — 7/10 | nutricion | publicada |
-| 25 | Horarios de ayuno intermitente (16/8, 18/6, 20/4) — 7/10 | nutricion | pendiente |
+| 25 | Horarios de ayuno intermitente (16/8, 18/6, 20/4) — 7/10 | nutricion | publicada |
 | 26 | Cafeína: dosis por peso y tope diario (ISSN, EFSA) — 6/10 | nutricion | pendiente |
 | 27 | Puntaje DOTS/Wilks de powerlifting — 6/10 | fuerza | pendiente |
 

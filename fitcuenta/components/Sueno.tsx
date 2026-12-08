@@ -58,7 +58,7 @@ export default function Sueno() {
             <thead><tr><th>Edad</th><th className="n">Recomendado</th></tr></thead>
             <tbody>{EDADES.map((x) => <tr key={x.id} className={x.id === edad ? "on" : ""}><td>{x.label}</td><td className="n">{RECOMENDADO[x.id][0]} a {RECOMENDADO[x.id][1]} h</td></tr>)}</tbody>
           </table>
-          <p className="note">Dormir bien también ayuda a recuperarte del entrenamiento y a controlar el apetito. Revisá tus <a href="/nutricion/calculadora-de-calorias/">calorías diarias</a> y tus <a href="/cardio/zonas-frecuencia-cardiaca/">zonas de frecuencia cardíaca</a>.</p>
+          <p className="note">Dormir bien también ayuda a recuperarte del entrenamiento y a controlar el apetito. Revisá tus <a href="/nutricion/calculadora-de-calorias/">calorías diarias</a>, el <a href="/nutricion/ayuno-intermitente/">ayuno intermitente</a> y tus <a href="/cardio/zonas-frecuencia-cardiaca/">zonas de frecuencia cardíaca</a>.</p>
         </div>
         <div className="card">
           <h2>Cómo se calcula</h2>
