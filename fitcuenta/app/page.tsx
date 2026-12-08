@@ -18,6 +18,7 @@ export default function Home() {
     ["/nutricion/calculadora-de-agua/", "Calculadora de agua", "Cuántos litros y vasos tomar por día."],
     ["/nutricion/ayuno-intermitente/", "Ayuno intermitente", "Tu ventana para comer con 16/8, 18/6 o 20/4."],
     ["/nutricion/dosis-de-creatina/", "Dosis de creatina", "Cuánta creatina tomar por día según tu peso."],
+    ["/nutricion/dosis-de-cafeina/", "Dosis de cafeína", "Cuánta cafeína tomar antes de entrenar y el tope diario."],
     ["/nutricion/calculadora-de-imc/", "Calculadora de IMC", "Tu índice de masa corporal y tu peso saludable."],
     ["/nutricion/aumento-de-peso-embarazo/", "Aumento de peso en el embarazo", "Cuántos kilos aumentar según tu IMC previo."],
     ["/salud/calculadora-de-sueno/", "Calculadora de sueño", "A qué hora dormir para despertar entre ciclos."],

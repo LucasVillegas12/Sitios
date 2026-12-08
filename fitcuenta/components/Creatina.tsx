@@ -61,7 +61,7 @@ export default function Creatina() {
           <h2>Cómo se calcula</h2>
           <p className="formula">carga = peso × 0,3 g/kg (5 a 7 días, en 4 tomas) · mantenimiento = peso × 0,03 g/kg, mínimo 3 g</p>
           <p>La Sociedad Internacional de Nutrición Deportiva (ISSN) indica que la forma más rápida de llenar los depósitos del músculo es una carga de 0,3 g por kilo por día durante 5 a 7 días, seguida de 3 a 5 g por día; los deportistas más grandes pueden necesitar algo más (Kreider y colaboradores, 2017). Sin carga, 3 g por día durante unas 4 semanas llegan al mismo nivel (Hultman y colaboradores, 1996). Las dosis valen para creatina monohidrato.</p>
-          <p>Para el resto de tu dieta, usá la <a href="/nutricion/calculadora-de-proteinas/">calculadora de proteínas</a> o la <a href="/nutricion/calculadora-superavit-calorico/">calculadora de superávit calórico</a>.</p>
+          <p>Si también usás cafeína, mirá la <a href="/nutricion/dosis-de-cafeina/">dosis de cafeína por peso</a>. Para el resto de tu dieta, usá la <a href="/nutricion/calculadora-de-proteinas/">calculadora de proteínas</a> o la <a href="/nutricion/calculadora-superavit-calorico/">calculadora de superávit calórico</a>.</p>
           <p className="note">Es una guía general para adultos sanos. Consultá a un profesional si tenés enfermedad renal, si estás embarazada o en lactancia, o antes de los 18 años.</p>
         </div>
       </section>

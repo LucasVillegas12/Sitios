@@ -33,6 +33,14 @@
  },
  {
   "sitio": "fitcuenta",
+  "fecha": "2026-12-08",
+  "corrida": "",
+  "hizo": "dosis de cafeína por peso (3-6 mg/kg, ISSN 2021) con tope diario de EFSA (400 mg; 200 en embarazo y lactancia), aviso si la dosis pasa el tope y tabla. Enlazada desde inicio, creatina y sueño.",
+  "controles": "npm ci, typecheck, tests y build OK.",
+  "sigue": "#27 puntaje DOTS/Wilks."
+ },
+ {
+  "sitio": "fitcuenta",
   "fecha": "2026-12-07",
   "corrida": "corrida Vigía",
   "hizo": "enlacé calorías quemadas desde calorías, déficit y agua; la marqué publicada.",

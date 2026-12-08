@@ -2,6 +2,12 @@
  {
   "sitio": "fitcuenta",
   "fecha": "2026-12-08",
+  "momento": "2026-12-08T07:09:14+00:00",
+  "mensaje": "FitCuenta: calculadora de ayuno intermitente"
+ },
+ {
+  "sitio": "fitcuenta",
+  "fecha": "2026-12-08",
   "momento": "2026-12-08T05:08:54+00:00",
   "mensaje": "FitCuenta: dosis de creatina por peso"
  },
@@ -136,11 +142,5 @@
   "fecha": "2026-12-06",
   "momento": "2026-12-06T21:51:15-03:00",
   "mensaje": "Tabla RPE: carga y 1RM estimado según RPE/RIR"
- },
- {
-  "sitio": "fitcuenta",
-  "fecha": "2026-12-06",
-  "momento": "2026-12-06T21:49:06-03:00",
-  "mensaje": "Calculadora de discos para la barra publicada"
  }
 ]
