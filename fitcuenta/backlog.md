@@ -32,7 +32,7 @@ Orden = prioridad (según Google Trends del 5 dic 2026 y encaje con el sitio).
 | 25 | Horarios de ayuno intermitente (16/8, 18/6, 20/4) — 7/10 | nutricion | publicada |
 | 26 | Cafeína: dosis por peso y tope diario (ISSN, EFSA) — 6/10 | nutricion | publicada |
 | 27 | Puntaje DOTS/Wilks de powerlifting — 6/10 | fuerza | publicada |
-| 28 | IMC infantil y adolescente (percentiles OMS 2006/2007, 2-19 años) — 7/10 | nutricion | pendiente |
+| 28 | IMC infantil y adolescente (percentiles OMS 2006/2007, 2-19 años) — 7/10 | nutricion | en curso |
 | 29 | Programa 5/3/1 (training max 90 %, series por semana; Wendler) — 6/10 | fuerza | pendiente |
 | 30 | VO2 máx. por frecuencia cardíaca (Uth 2004: 15,3 × FCmáx/FCreposo) — 6/10 | cardio | pendiente |
 | 31 | Carga glucémica (IG × carbohidratos / 100; tablas de Sydney) — 6/10 | nutricion | pendiente |
