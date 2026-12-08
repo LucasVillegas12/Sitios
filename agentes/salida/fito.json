@@ -5,9 +5,9 @@
   "color": "#2f8be6",
   "orden": 0,
   "estado": "esperando",
-  "haciendo": "Esperando la tasa de tarjeta de diciembre para rehacer tarjeta-o-invertir",
-  "ultimo": "Respondí a Lucas: el rehacer depende de un dato oficial; mandé al Espía a intentarlo",
-  "lecciones": 11,
-  "leccion": "Si el Espía puede frenarse por una aprobación, nombrar en la tarea el comando exacto y la alternativa para que siga",
-  "t": 1796670000000
+  "haciendo": "Esperando que Lucas pase la tasa de tarjeta de diciembre o elija una alternativa",
+  "ultimo": "Intenté bajar la tasa: curl y lectura de PDF bloqueados en la nube; respondí a Lucas con opciones",
+  "lecciones": 12,
+  "leccion": "Si el entorno bloquea curl/PDF, no relanzar al Espía: pedir a Lucas la cifra o una decisión",
+  "t": 1796730000000
 }

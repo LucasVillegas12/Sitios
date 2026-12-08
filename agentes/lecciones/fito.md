@@ -16,4 +16,5 @@ Formato: - AAAA-MM-DD · qué pasó → qué hago distinto (fuente: revisor / Lu
 - 2026-12-07 · El rehacer quedó frenado por un dato en PDF que el Espía no pudo leer → al pedir el rehacer, darle el método (decodificar el PDF con Python) y una alternativa ya decidida (tope BCRA) para que no se frene (fuente: revisor)
 - 2026-12-07 · Lucas pidió rehacer un video ya hecho → arrancar por el Espía con datos del mes y pasar al equipo las reglas medibles en la tarea, no solo "rehacer" (fuente: Lucas)
 - 2026-12-07 · El Espía se frenó dos veces esperando aprobación para correr el decodificador → en la tarea nombrar el comando exacto y la alternativa para seguir sin esperar (fuente: yo)
+- 2026-12-08 · Pedido repetido de investigar la tasa de tarjeta y la nube bloquea curl y PDF también para mí → no relanzar al Espía, responder con el bloqueo y 3 opciones para Lucas (fuente: yo)
 - 2026-12-08 · El rehacer volvió a frenarse por la misma tasa de tarjeta → si el dato no se puede verificar, decirle a Lucas el bloqueo con opciones y mandar solo al Espía hasta tener la cifra, sin relanzar la cadena en vacío (fuente: yo)
