@@ -6,3 +6,11 @@ Genera la narración con ElevenLabs (voz Fernando) y los tiempos de cada palabra
 
 - Voz Fernando de ElevenLabs.
 - Controlar los caracteres usados del plan Starter.
+
+## Prueba de voces (pedido de Lucas, 8/12)
+
+- Probar 4 voces de ElevenLabs: Norah, Dan, Johnny y Marlene.
+- En cada cuenta (FitCuenta, Historias, Psicología), cada voz se usa en 3 videos: 12 videos por cuenta.
+- Rotar en orden (Norah, Dan, Johnny, Marlene, y de nuevo) para que ninguna voz caiga siempre en el mismo día u horario.
+- Anotar en cada video qué voz se usó, para que el Entrenador pueda comparar.
+- Cuando el Entrenador elija la ganadora de una cuenta, usar solo esa voz en esa cuenta.
