@@ -1,0 +1,36 @@
+name: Fito · rescatar video viejo
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  maqueta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "6653b3e~1", path: viejo }
+      - uses: actions/checkout@v4
+        with: { path: nuevo }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: cd viejo/videos/_motor && npm install --no-audit --no-fund --loglevel=error
+      - run: cd viejo/videos/_motor && npx remotion render src/index.tsx HamMaqueta out.mp4 --gl=swangle --concurrency=2 --crf=18 --log=warn
+      - name: Subir al dashboard
+        env:
+          FITO_URL: ${{ secrets.FITO_URL }}
+          FITO_KEY: ${{ secrets.FITO_KEY }}
+        run: |
+          V=viejo/videos/_motor/out.mp4
+          curl -sf -X PUT "$FITO_URL/_blob/videos-ham-maqueta.mp4" -H "authorization: Bearer $FITO_KEY" -H "content-type: video/mp4" --data-binary @$V
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $V | cut -d. -f1)
+          curl -sf -X PATCH "$FITO_URL/api/doc/videos/ham-maqueta" -H "authorization: Bearer $FITO_KEY" -H "content-type: application/json" \
+            -d "{\"titulo\":\"Una hamburguesa = una caminata (maqueta, Fito viejo)\",\"nicho\":\"fitcuenta\",\"voz\":\"Fernando\",\"estado\":\"Listo para revisar\",\"url\":\"/_blob/videos-ham-maqueta.mp4\",\"dur\":$D,\"t\":$(date +%s000)}"
+      - name: Hoja de fotogramas
+        run: |
+          cd nuevo && mkdir -p fito/revision
+          ffmpeg -loglevel error -i ../viejo/videos/_motor/out.mp4 -vf "fps=1/3,scale=216:-1,tile=5x3" -frames:v 1 fito/revision/ham-maqueta.png
+          git config user.name Fito && git config user.email fito@users.noreply.github.com
+          git add fito/revision && git commit -qm "Fito: hoja de la maqueta" && git pull -q --rebase origin main && git push -q || true
+      - uses: actions/upload-artifact@v4
+        with: { name: ham-maqueta, path: viejo/videos/_motor/out.mp4 }
